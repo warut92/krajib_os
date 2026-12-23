@@ -1,0 +1,14 @@
+Use_Label=true
+Show_Values=false
+Show_Bars=true
+Colorize_Values=true
+Color_In=rgb(46,194,126)
+Color_Out=rgb(224,27,36)
+Text=📶🤖
+Network_Device=
+Max_In=4096
+Max_Out=4096
+Auto_Max=true
+Update_Interval=250
+Values_As_Bits=true
+

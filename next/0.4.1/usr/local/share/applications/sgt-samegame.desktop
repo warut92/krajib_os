@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Same Game
+Name[th]=ลบสีเหมือน
+Comment=Same Game
+Comment[th]=ลบกลุ่มช่องสีเดียวกันให้หมดกระดาน
+Exec=sgt-samegame
+TryExec=sgt-samegame
+Icon=sgt-samegame
+Categories=Game;LogicGame;
+Terminal=false

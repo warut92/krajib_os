@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=How to Play
+Name[th]=วิธีเล่นเกม
+Comment=Rules and controls
+Comment[th]=กติกาและปุ่มที่ใช้ในเกมลับสมอง
+Exec=exo-open --launch WebBrowser file:///usr/share/sgt-puzzles/help/th/index.html
+TryExec=sgt-net
+Icon=help-browser
+Categories=Game;LogicGame;
+Terminal=false

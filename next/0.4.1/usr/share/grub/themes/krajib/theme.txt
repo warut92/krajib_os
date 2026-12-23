@@ -1,0 +1,48 @@
+# เมนูเปิดเครื่องของ Krajib OS: สร้างโดย next/0.4.1/tools/bootscreen.py
+desktop-image: "background.png"
+desktop-image-scale-method: "crop"
+desktop-color: "#0f2a2c"
+title-text: ""
+terminal-font: "GNU Unifont Regular 16"
+terminal-left: "0"
+terminal-top: "46%"
+terminal-width: "100%"
+terminal-height: "54%"
+terminal-border: "0"
+
++ boot_menu {
+    left = 50%-304
+    width = 608
+    top = 49%
+    height = 40%
+    item_font = "Lomaputta Bold 24"
+    selected_item_font = "Lomaputta Bold 24"
+    item_color = "#e4e8d8"
+    selected_item_color = "#ffffff"
+    selected_item_pixmap_style = "select_*.png"
+    item_height = 28
+    item_padding = 0
+    item_spacing = 26
+    icon_width = 0
+    icon_height = 0
+    item_icon_space = 0
+    scrollbar = false
+}
++ progress_bar {
+    id = "__timeout__"
+    left = 50%-130
+    top = 89%
+    width = 260
+    height = 24
+    font = "Lomaputta Regular 17"
+    text = "%d"
+    text_color = "#f4efdf"
+    fg_color = "#5d7a3a"
+    bg_color = "#1b4340"
+    border_color = "#1b4340"
+}
++ image {
+    left = 50%-172
+    top = 95%
+    file = "hint.png"
+}

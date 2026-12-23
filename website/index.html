@@ -22,11 +22,11 @@ p{margin:.6em 0 0;max-width:62ch}a{color:inherit}img{display:block;max-width:100
 nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px}
 nav b{display:flex;align-items:center;gap:10px;font-size:20px;margin-right:auto}nav img{width:36px}
 nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
-#lang{min-height:44px;padding:0 10px;border:1px solid #ffffff80;border-radius:8px;background:#1f4a43;color:#fff;font:16px "IBM Plex Sans Thai Looped","Noto Sans JP",sans-serif}:lang(ja) :is(h1,h2,h3,p,li,dd,.nums div,footer div){word-break:auto-phrase}:lang(ja) :is(h1,h2,h3,.big){font-weight:600}.hero>div{padding:24px 0}
+#lang{min-height:44px;padding:0 10px;border:1px solid #ffffff80;border-radius:8px;background:#1f4a43;color:#fff;font:16px "IBM Plex Sans Thai Looped","Noto Sans JP",sans-serif}:lang(ja) :is(h1,h2,h3,p,li,dd,.nums div,footer div){word-break:auto-phrase}:lang(ja) :is(h1,h2,h3,.big){font-weight:600}.hero>div{padding:24px 0;position:relative;z-index:1}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:20px}
 .hero p{color:#dbe8dd;font-size:19px}
 .scene{display:block;width:100%;overflow:visible}
-.go{display:inline-flex;align-items:center;min-height:50px;margin-top:26px;padding:0 26px;border-radius:25px;background:#c04f1c;color:#fff;font-weight:600;text-decoration:none}.go:hover{background:#a84215}
+.go{display:inline-flex;align-items:center;min-height:50px;margin-top:26px;padding:0 26px;border-radius:25px;background:#c04f1c;color:#fff;font-weight:600;text-decoration:none}.go:hover{background:#a84215}.go+.go{margin-left:10px}.go.alt{background:none;border:2px solid #ffffff80}.go.alt:hover{background:#ffffff1f}
 :focus-visible{outline:3px solid #f0935f;outline-offset:3px}
 .nums{background:#c04f1c;color:#fff;padding-block:26px}
 .nums .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
@@ -61,7 +61,7 @@ footer{padding:30px max(5vw,16px);font-size:15px;color:var(--soft)}
 <body>
 <header class="band top"><div class="in">
 <nav aria-label="เมนูหลัก" data-a="menu"><b><img src="img/logo.png" alt="" width="36" height="36">Krajib OS</b><a href="#thai" data-t="nThai">ภาษาไทย</a><a href="#desk" data-t="nDesk">หน้าตา</a><a href="#keys" data-t="nKeys">แป้นพิมพ์</a><a href="#install" data-t="nInst">การติดตั้ง</a><a href="#apps" data-t="nApps">โปรแกรม</a><a href="#try" data-t="nTry">ลองใช้</a><select id="lang" aria-label="ภาษา / Language"><option value="th" lang="th">ไทย</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="eo" lang="eo">Esperanto</option></select></nav>
-<div class="hero"><div><h1 data-t="h1">นกกระจิบ <span>ระบบปฏิบัติการ</span>ที่พูดไทยตั้งแต่เปิดเครื่อง</h1><p data-t="lead">Krajib OS เป็นลินุกซ์ขนาดเล็กสำหรับพีซีและโน้ตบุ๊ก ลองจาก USB ได้ก่อน ถ้าชอบค่อยติดตั้ง</p><a class="go" href="#try" data-t="go">ดูวิธีลองใช้</a></div>
+<div class="hero"><div><h1 data-t="h1">นกกระจิบ <span>ระบบปฏิบัติการ</span>ที่พูดไทยตั้งแต่เปิดเครื่อง</h1><p data-t="lead">Krajib OS เป็นลินุกซ์ขนาดเล็กสำหรับพีซีและโน้ตบุ๊ก ลองจาก USB ได้ก่อน ถ้าชอบค่อยติดตั้ง</p><a class="go" href="https://github.com/warut92/krajib_os/releases" data-t="dl">ดาวน์โหลดรุ่น 0.4.1</a> <a class="go alt" href="#try" data-t="go">ดูวิธีลองใช้</a></div>
 <svg class="scene" viewBox="0 0 1000 760" role="img" aria-label="นกกระจิบหัวสีส้มแดงเกาะบนกิ่งไม้" data-a="bird"><circle cx="560" cy="330" r="300" fill="#2b6257"/><path d="M-20 660C330 600 700 640 1400 500" stroke="#6b4a33" stroke-width="20" fill="none" stroke-linecap="round"/><path transform="translate(130 636) rotate(-62) scale(1)" d="M0 0C40-60 150-70 230 0 150 50 50 50 0 0ZM0 0H225" fill="#3f7a55" stroke="#fff" stroke-opacity=".12" stroke-width="3"/><path transform="translate(250 622) rotate(38) scale(0.8)" d="M0 0C40-60 150-70 230 0 150 50 50 50 0 0ZM0 0H225" fill="#2f6448" stroke="#fff" stroke-opacity=".12" stroke-width="3"/><path transform="translate(800 606) rotate(-42) scale(1.05)" d="M0 0C40-60 150-70 230 0 150 50 50 50 0 0ZM0 0H225" fill="#3f7a55" stroke="#fff" stroke-opacity=".12" stroke-width="3"/><path transform="translate(880 594) rotate(32) scale(0.9)" d="M0 0C40-60 150-70 230 0 150 50 50 50 0 0ZM0 0H225" fill="#2f6448" stroke="#fff" stroke-opacity=".12" stroke-width="3"/><path transform="translate(0 656) rotate(172) scale(0.6)" d="M0 0C40-60 150-70 230 0 150 50 50 50 0 0ZM0 0H225" fill="#4d8c5e" stroke="#fff" stroke-opacity=".12" stroke-width="3"/><g transform="translate(310 166) scale(2)"><g stroke-linecap="round" stroke-linejoin="round">
 <path d="M118 118 L40 28 L58 22 L146 96 Z" fill="#5d7a3a"/><path d="M58 22 L74 20 L156 92 L140 100 Z" fill="#7c9a4b"/>
 <path d="M168 186 l-8 34 m-12 4 l12 -4 l14 5 M200 188 l2 33 m-13 4 l13 -4 l13 5" stroke="#b9773f" stroke-width="6" fill="none"/>
@@ -71,11 +71,11 @@ footer{padding:30px max(5vw,16px);font-size:15px;color:var(--soft)}
 <circle cx="222" cy="86" r="42" fill="#f4efdf"/><path d="M181 80 C184 36 246 30 262 74 C240 66 214 82 181 92 Z" fill="#c8602d"/>
 <path d="M260 80 L312 88 L261 97 Z" fill="#4a3b32"/><circle cx="236" cy="84" r="8" fill="#22262a"/><circle cx="239" cy="81" r="2.6" fill="#fff"/></g></g></svg></div></div></header>
 <section class="band nums" aria-label="ตัวเลขสำคัญ" data-a="numsL"><div class="in">
-<div data-t="n1"><span class="big">ราว 1 GB</span>ขนาดไฟล์ติดตั้ง</div><div data-t="n2"><span class="big">ราว 520 MB</span>RAM ที่ใช้หลังเข้า<span class="nb">เดสก์ท็อป</span></div><div data-t="n3"><span class="big">ราว 3 GB</span>พื้นที่ดิสก์หลังติดตั้ง</div><div data-t="n4"><span class="big">ราว 5 นาที</span>เวลาคัดลอกและติดตั้ง</div></div></section>
+<div data-t="n1"><span class="big">ราว 1.1 GB</span>ขนาดไฟล์ติดตั้ง</div><div data-t="n2"><span class="big">ราว 520 MB</span>RAM ที่ใช้หลังเข้า<span class="nb">เดสก์ท็อป</span></div><div data-t="n3"><span class="big">ราว 3 GB</span>พื้นที่ดิสก์หลังติดตั้ง</div><div data-t="n4"><span class="big">ราว 5 นาที</span>เวลาคัดลอกและติดตั้ง</div></div></section>
 <main>
 <section class="band tint" id="name"><div class="in"><h2 data-t="h2Name">ทำไมถึงชื่อ “กระจิบ”</h2><p data-t="nameP">นกกระจิบเป็นนกตัวเล็กที่คนไทยคุ้นเคย พบได้ตามสวนและพุ่มไม้ใกล้บ้าน ชื่อนี้จึงบอกได้ทั้งความเป็นไทยและแบบของระบบที่เราอยากทำ</p>
 <div class="thai">
-<div><h3 data-t="w1">ตัวเล็ก</h3><p data-t="w1p">ระบบก็เล็กเหมือนกัน ไฟล์ติดตั้งราว 1 GB และใส่มาเฉพาะโปรแกรมที่ใช้บ่อย</p></div>
+<div><h3 data-t="w1">ตัวเล็ก</h3><p data-t="w1p">ระบบก็เล็กเหมือนกัน ไฟล์ติดตั้งราว 1.1 GB และใส่มาเฉพาะโปรแกรมที่ใช้บ่อย</p></div>
 <div><h3 data-t="w2">คล่องแคล่ว</h3><p data-t="w2p">นกกระจิบกระโดดไปมาอย่างว่องไว ระบบก็ตั้งใจให้เบา ใช้ RAM น้อย และไม่มีขั้นตอนเกินจำเป็น</p></div>
 <div><h3 data-t="w3">เย็บรังเอง</h3><p data-t="w3p">นกกระจิบหลายชนิดเย็บใบไม้เข้าด้วยกันเพื่อทำรัง ใบไม้และกิ่งไม้ในภาพของเราก็มาจากบ้านของนกตัวนี้</p></div>
 </div></div></section>
@@ -85,15 +85,19 @@ footer{padding:30px max(5vw,16px);font-size:15px;color:var(--soft)}
 <div><h3 data-t="t2">อ่านและตัดคำ</h3><p data-t="t2p">ใช้ฟอนต์ Lomaputta ทั้งระบบ และตัดบรรทัดตามคำไทย ไม่ตัดกลางคำ</p></div>
 <div><h3 data-t="t3">วันที่แบบไทย</h3><p data-t="t3p">นาฬิกาแสดงวัน เดือน และปี พ.ศ. ตั้งเขตเวลากรุงเทพฯ ไว้แล้ว</p></div>
 </div></div></section>
-<section class="band tint" id="desk"><div class="in"><h2 data-t="h2Desk">ธีมมืด สบายตา ใช้ได้ทันที</h2><p data-t="deskP">แถบงานอยู่ด้านบน ไอคอนเป็นชุด Papirus และบนเดสก์ท็อปมีบ้าน ถังขยะ Mousepad และเขียนครับวางไว้ให้แล้ว</p>
+<section class="band tint" id="desk"><div class="in"><h2 data-t="h2Desk">ธีมมืด สบายตา ใช้ได้ทันที</h2><p data-t="deskP">แถบงานอยู่ด้านบน ไอคอนเป็นชุด Papirus และบนเดสก์ท็อปมีบ้าน ถังขยะ Mousepad และเขียนครับวางไว้ให้แล้ว รุ่น 0.4.1 เพิ่มหน้าเปิดเครื่องภาษาไทย เกมลับสมอง และวอลเปเปอร์นกกระจิบ</p>
 <div class="shots">
 <figure><img src="img/desktop.png" width="1024" height="768" alt="เดสก์ท็อป Krajib OS ธีมมืด แถบงานด้านบน และไอคอนบ้าน ถังขยะ เขียนครับ Mousepad" data-a="p1a"><figcaption><h3 data-t="p1">เดสก์ท็อปพร้อมใช้</h3></figcaption></figure>
 <figure><img src="img/office.png" width="1024" height="768" alt="เมนูหลักหมวดสำนักงาน แสดงแอปในชุดครับออฟฟิศ" data-a="p2a"><figcaption><h3 data-t="p2">ครับออฟฟิศในหมวดสำนักงาน</h3></figcaption></figure>
+<figure><img src="img/boot.png" width="1024" height="768" alt="หน้าเปิดเครื่อง มีนกกระจิบเกาะบนคำว่า กระจิบ OS และเมนูภาษาไทยสองรายการ" data-a="p3a"><figcaption><h3 data-t="p3">หน้าเปิดเครื่องภาษาไทย</h3><p data-t="p3p">เมนูและหน้าโหลดเป็นภาษาไทย ถ้าภาพไม่ขึ้น เลือกโหมดปลอดภัยได้</p></figcaption></figure>
+<figure><img src="img/games.png" width="1024" height="768" alt="เมนูหลักหมวดเกม แสดงชื่อเกมภาษาไทย" data-a="p4a"><figcaption><h3 data-t="p4">เกมลับสมอง 12 เกม</h3><p data-t="p4p">เช่น ซูโดกุ กับระเบิด และเลื่อนเลข 15 มีคู่มือวิธีเล่นภาษาไทยทุกเกม</p></figcaption></figure>
+<figure><img src="img/wallpapers.png" width="1024" height="768" alt="หน้าเลือกพื้นหลัง แสดงภาพนกกระจิบหลายแบบ" data-a="p5a"><figcaption><h3 data-t="p5">วอลเปเปอร์นกกระจิบ 20 แบบ</h3><p data-t="p5p">มีทั้งลายไทย ทุ่งนา อวกาศ และพิกเซล</p></figcaption></figure>
+<figure><img src="img/neofetch.png" width="1024" height="768" alt="เทอร์มินัลแสดงนกกระจิบแบบพิกเซลและข้อมูลเครื่องภาษาไทย" data-a="p6a"><figcaption><h3 data-t="p6">ดูข้อมูลเครื่องด้วย neofetch</h3><p data-t="p6p">พิมพ์ <code>neofetch</code> ในเทอร์มินัล จะเห็นรุ่นระบบ ซีพียู และหน่วยความจำเป็นภาษาไทย</p></figcaption></figure>
 </div></div></section>
 <section class="band" id="keys"><div class="in"><h2 data-t="h2Keys">เลือกได้ทั้ง<span>เกษมณี</span>และ<span>มนูญชัย</span></h2><p data-t="keysP">สลับไทย/อังกฤษด้วยปุ่ม <kbd>~</kbd> หรือ <kbd>Win</kbd> + <kbd>Space</kbd> แถบด้านบนมีธงชาติบอกว่ากำลังพิมพ์ภาษาไหน เลือกแป้นได้ตอนติดตั้ง และเปลี่ยนทีหลังได้จากเมนู “แป้นพิมพ์ไทย”</p>
 <div class="pick"><button id="k" aria-pressed="false" data-t="k">เกษมณี</button><button id="m" aria-pressed="true" data-t="m">มนูญชัย</button></div>
 <div class="kb" id="kb" lang="th" role="img" aria-label="ผังแป้นพิมพ์"></div><p id="about" aria-live="polite">แป้นสมัยใหม่ที่ออกแบบให้พิมพ์สบายขึ้น ตำแหน่งไม่ตรงกับตัวอักษรที่พิมพ์บนปุ่ม</p></div></section>
-<section class="band tint" id="install"><div class="in"><h2 data-t="h2Inst">ติดตั้งเป็นภาษาไทย โดยไม่ต้องต่อเน็ต</h2><p data-t="instP">ตอบคำถามไม่กี่หน้า แล้วระบบจะเตรียมส่วนที่เหลือให้ ภาพหน้าจอบนเว็บนี้ถ่ายจากรุ่น 0.4 ระหว่างพัฒนา</p>
+<section class="band tint" id="install"><div class="in"><h2 data-t="h2Inst">ติดตั้งเป็นภาษาไทย โดยไม่ต้องต่อเน็ต</h2><p data-t="instP">ตอบคำถามไม่กี่หน้า แล้วระบบจะเตรียมส่วนที่เหลือให้ ภาพตัวติดตั้งด้านล่างถ่ายจากรุ่น 0.4 ระหว่างพัฒนา</p>
 <div class="shots">
 <figure><img src="img/welcome.png" width="1024" height="768" alt="หน้าต้อนรับของตัวติดตั้ง Krajib OS 0.4 เป็นภาษาไทย" data-a="s1a"><figcaption><h3 data-t="s1">เปิดตัวติดตั้งจากเดสก์ท็อป</h3></figcaption></figure>
 <figure><img src="img/keyboard.png" width="1024" height="768" alt="หน้าเลือกแป้นพิมพ์ไทย แสดงผังมนูญชัย" data-a="s2a"><figcaption><h3 data-t="s2">เลือกแป้น โดยดูผังก่อนได้</h3></figcaption></figure>
@@ -111,11 +115,11 @@ footer{padding:30px max(5vw,16px);font-size:15px;color:var(--soft)}
 <p><code>sudo apt update &amp;&amp; sudo apt install libreoffice libreoffice-l10n-th</code></p></div></section>
 <section class="band try" id="try"><div class="in two"><div><h2 data-t="h2Try">ลองจาก USB ก่อนติดตั้ง</h2>
 <ol><li data-t="l1"><b>เตรียม USB</b> ขนาด 2 GB ขึ้นไป ข้อมูลเดิมใน USB จะหายทั้งหมด</li><li data-t="l2"><b>เขียนไฟล์ ISO ลง USB</b> ด้วย balenaEtcher หรือโหมด DD ของ Rufus</li><li data-t="l3"><b>เปิดเครื่องจาก USB</b> แล้วลอง Wi-Fi เสียง และการพิมพ์</li><li data-t="l4"><b>สำรองข้อมูล</b> แล้วเปิด “ติดตั้ง Krajib OS” บนเดสก์ท็อป</li></ol></div>
-<div class="box"><h3 data-t="file">ไฟล์รุ่น 0.4</h3><dl><dt data-t="d1">ชื่อไฟล์</dt><dd><code>krajib-0.4-amd64.iso</code></dd><dt data-t="d2">เครื่อง</dt><dd data-t="d2v">พีซี 64 บิต (Intel หรือ AMD)</dd><dt>RAM</dt><dd data-t="d3v">อย่างน้อย 1 GB</dd><dt data-t="d4">ดิสก์</dt><dd data-t="d4v">อย่างน้อย 8 GB</dd><dt>SHA-256</dt><dd data-t="shaV">ดูในไฟล์ .sha256 ที่มากับ ISO</dd></dl></div></div></section>
-<section class="band tint"><div class="in"><h2 data-t="h2Exp">รุ่น 0.4 ยังเป็นรุ่นทดลอง</h2><p data-t="expP">รุ่น 0.2 ผ่านการทดสอบติดตั้งทั้งแบบ BIOS และ UEFI ในเครื่องจำลอง ส่วนรุ่น 0.4 ยังไม่ได้ทดสอบการติดตั้ง ไม่ควรใช้กับเครื่องที่มีข้อมูลสำคัญ</p>
+<div class="box"><h3 data-t="file">ไฟล์รุ่น 0.4.1</h3><dl><dt data-t="d1">ชื่อไฟล์</dt><dd><code>krajib-0.4.1-amd64.iso</code></dd><dt data-t="d2">เครื่อง</dt><dd data-t="d2v">พีซี 64 บิต (Intel หรือ AMD)</dd><dt>RAM</dt><dd data-t="d3v">อย่างน้อย 1 GB</dd><dt data-t="d4">ดิสก์</dt><dd data-t="d4v">อย่างน้อย 8 GB</dd><dt>SHA-256</dt><dd data-t="shaV">ดูในไฟล์ .sha256 ในหน้าดาวน์โหลด</dd></dl><a class="go" href="https://github.com/warut92/krajib_os/releases" data-t="dl2">ไปหน้าดาวน์โหลดบน GitHub</a></div></div></section>
+<section class="band tint"><div class="in"><h2 data-t="h2Exp">รุ่น 0.4.1 ยังเป็นรุ่นทดลอง</h2><p data-t="expP">รุ่น 0.4.1 ผ่านการทดสอบติดตั้งแบบ BIOS ในเครื่องจำลอง ส่วนการติดตั้งแบบ UEFI ทดสอบล่าสุดกับรุ่น 0.2 ไม่ควรใช้กับเครื่องที่มีข้อมูลสำคัญ</p>
 <ul class="not"><li data-t="x1">ยังไม่ได้ทดสอบบนเครื่องจริง รวมถึง Wi-Fi เสียง และ Secure Boot</li><li data-t="x2">ยังไม่ได้ทดสอบการติดตั้งคู่กับ Windows</li><li data-t="x3">ตัวติดตั้งยังแบ่งพาร์ทิชันเองไม่ได้</li><li data-t="x4">ยังเข้ารหัสดิสก์ตอนติดตั้งไม่ได้</li></ul></div></section>
 </main>
-<footer><div class="in" data-t="foot">Krajib OS สร้างจาก Debian 13 และ Xfce แต่ไม่ใช่โครงการทางการของ Debian ผังมนูญชัยมาจากโครงการ Manoonchai ผ่าน xkeyboard-config<br>ตัวเลข RAM และเวลาวัดจากรุ่น 0.2 ในเครื่องจำลองที่มี RAM 1.8 GB ส่วนขนาดไฟล์และพื้นที่ดิสก์ของรุ่น 0.4 เป็นค่าประมาณ</div></footer>
+<footer><div class="in" data-t="foot">Krajib OS สร้างจาก Debian 13 และ Xfce แต่ไม่ใช่โครงการทางการของ Debian ผังมนูญชัยมาจากโครงการ Manoonchai ผ่าน xkeyboard-config<br>ตัวเลข RAM และเวลาวัดจากรุ่น 0.2 ในเครื่องจำลองที่มี RAM 1.8 GB ส่วนขนาดไฟล์และพื้นที่ดิสก์ของรุ่น 0.4.1 เป็นค่าประมาณ</div></footer>
 <script src="lang.js"></script>
 <script>
 {

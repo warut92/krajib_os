@@ -12,7 +12,7 @@ URL=https://cloud.debian.org/images/cloud/trixie/latest
 PORT=${KRAJIB_SSH_PORT:-22022}
 mkdir -p "$W" out
 
-for c in qemu-system-x86_64 genisoimage curl ssh; do
+for c in qemu-system-x86_64 genisoimage curl ssh python3; do
     command -v $c >/dev/null || { echo "ไม่พบ $c: ติดตั้งด้วย sudo apt install qemu-system-x86 genisoimage curl openssh-client"; exit 1; }
 done
 [ -w /dev/kvm ] || { echo "ใช้ /dev/kvm ไม่ได้: เปิด virtualization ใน BIOS หรือเพิ่มตัวเองในกลุ่ม kvm"; exit 1; }
@@ -97,11 +97,11 @@ N=$OS_ID-$OS_VERSION-amd64
 ok=
 for _ in 1 2 3; do
     "${SSH[@]}" "cat /root/work/out/$N.iso" > "out/$N.iso.part"
-    for _ in 1 2 3; do
-        [ "$(sha256sum < "out/$N.iso.part" | cut -d' ' -f1)" != "$(cut -d' ' -f1 "out/$N.iso.sha256")" ] || { ok=1; break 2; }
-    done
+    cp "out/$N.iso.sha256" "out/$N.iso.part.sha256"
+    # อ่านทั้งไฟล์รวดเดียวอาจเพี้ยนทุกรอบ จึงอ่านซ้ำทีละช่วงแทน
+    if builder/read-verified.py "out/$N.iso.part"; then ok=1; break; fi
 done
 [ -n "$ok" ] || { echo "คัดลอก ISO ออกมาแล้ว SHA-256 ไม่ตรง ลองรันใหม่ (ไฟล์อยู่ที่ out/$N.iso.part)"; exit 1; }
-mv "out/$N.iso.part" "out/$N.iso"
+mv "out/$N.iso.part" "out/$N.iso"; rm -f "out/$N.iso.part.sha256"
 "${SSH[@]}" "cat /root/work/out/$N.packages" > "out/$N.packages" || true
 ls -lh "out/$N.iso"

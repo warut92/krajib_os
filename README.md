@@ -8,21 +8,21 @@
 
 ![หน้าแรกของตัวติดตั้งภาษาไทย](website/img/welcome.png)
 
-> **รุ่น 0.4 เป็นรุ่นทดลอง** ลองแล้วบางส่วนในเครื่องเสมือน (VM) เท่านั้น ยังไม่เคยลองบนเครื่องจริง
+> **รุ่น 0.4.1 เป็นรุ่นทดลอง** ลองแล้วบางส่วนในเครื่องเสมือน (VM) เท่านั้น ยังไม่เคยลองบนเครื่องจริง
 
 | | |
 |---|---|
-| ขนาด ISO | ราว 1 GB (ประมาณ) |
+| ขนาด ISO | ราว 1.1 GB |
 | แรมที่ใช้หลังเปิดเครื่อง | ประมาณ 520 MB (วัดจากรุ่น 0.2) |
-| พื้นที่ดิสก์หลังติดตั้ง | ราว 3 GB (ประมาณ) |
+| พื้นที่ดิสก์หลังติดตั้ง | ราว 3.2 GB |
 | เครื่องที่ใช้ได้ | PC 64 บิต (amd64) แรม 1 GB และดิสก์ 8 GB ขึ้นไป |
 
-**โปรแกรมที่มีมาให้:** Firefox ESR, Thunar (ไฟล์), Mousepad (ข้อความ), Atril (PDF), Ristretto (รูปภาพ), VLC (เพลงและวิดีโอ), ครับออฟฟิศ (ลิงก์ไปโปรแกรมสำนักงานบนเว็บ ต้องต่อเน็ต), Xarchiver (แตกไฟล์), Xfce Terminal, เครื่องมือจับภาพหน้าจอ และตัวตั้งค่าเสียง Wi-Fi บลูทูธ ยังไม่มีโปรแกรมสำนักงานแบบออฟไลน์ เครื่องคิดเลข และร้านค้าแอป
+**โปรแกรมที่มีมาให้:** Firefox ESR, Thunar (ไฟล์), Mousepad (ข้อความ), Atril (PDF), Ristretto (รูปภาพ), VLC (เพลงและวิดีโอ), ครับออฟฟิศ (ลิงก์ไปโปรแกรมสำนักงานบนเว็บ ต้องต่อเน็ต), Xarchiver (แตกไฟล์), Xfce Terminal, เครื่องมือจับภาพหน้าจอ neofetch เกมลับสมอง 12 เกม (มีวิธีเล่นภาษาไทย) และตัวตั้งค่าเสียง Wi-Fi บลูทูธ ยังไม่มีโปรแกรมสำนักงานแบบออฟไลน์ เครื่องคิดเลข และร้านค้าแอป
 
 ## ลองใช้จาก USB
 
-1. สร้าง ISO ตามหัวข้อถัดไป (ยังไม่มีไฟล์ให้ดาวน์โหลด)
-2. ตรวจไฟล์: `cd out && sha256sum -c krajib-0.4-amd64.iso.sha256`
+1. ดาวน์โหลด ISO และไฟล์ `.sha256` จาก[หน้า Releases](https://github.com/warut92/krajib_os/releases) หรือสร้างเองตามหัวข้อถัดไป (ไฟล์จะอยู่ใน `out/`)
+2. ตรวจไฟล์ในโฟลเดอร์ที่เก็บ: `sha256sum -c krajib-0.4.1-amd64.iso.sha256`
 3. เขียนลง USB ด้วย balenaEtcher หรือ Rufus (เลือกโหมด DD) **ข้อมูลเดิมใน USB จะหายทั้งหมด**
 4. เปิดเครื่องจาก USB แล้วลองใช้ได้เลยโดยไม่แตะดิสก์ ถ้าจะติดตั้ง ให้เปิดตัวติดตั้งจากเดสก์ท็อป ไม่ต้องต่อเน็ต ใช้เวลาราว 5 นาทีใน VM
 
@@ -57,6 +57,8 @@ sudo apt install qemu-system-x86 genisoimage curl openssh-client
 ./test.sh --uefi    # UEFI (ต้องติดตั้งแพ็กเกจ ovmf)
 ```
 
+`test.sh` คัดลอก ISO ไปไว้ในแรม (ราว 1 GB) และตรวจ SHA-256 ก่อนเปิด เพราะถ้าดิสก์อ่านเพี้ยน โปรแกรมใหญ่อย่าง Firefox จะเปิดไม่ขึ้นทั้งที่ ISO ไม่เสีย
+
 `test.sh` ไม่ได้ต่อดิสก์เสมือนไว้ จึงลองได้เฉพาะแบบ live ติดตั้งไม่ได้
 
 ## แก้ตรงไหน
@@ -74,6 +76,8 @@ sudo apt install qemu-system-x86 genisoimage curl openssh-client
 | ขั้นตอนหลังคัดลอกระบบลงดิสก์ | `live/config/includes.chroot_after_packages/usr/local/sbin/krajib-finish` |
 | ขั้นตอนปรับระบบตอนสร้าง | `live/config/hooks/normal/5000-krajib.hook.chroot` |
 | เมนูตอนเปิดเครื่องจาก ISO | `live/config/bootloaders/grub-pc/grub.cfg` |
+| ภาพเมนูเปิดเครื่อง หน้าโหลด และวอลเปเปอร์ 20 แบบ | สคริปต์ใน `next/0.4.1/tools/` |
+| โลโก้และหัวข้อไทยของ neofetch | `usr/share/krajib/neofetch.txt` และ `etc/skel/.config/neofetch/config.conf` ใน `live/config/includes.chroot_after_packages/` |
 | ขั้นตอนสร้างใน VM | `builder/make-iso.sh` |
 | โลโก้ วอลเปเปอร์ ภาพผังแป้น | `art/make.py` (วิธีใช้อยู่ในไฟล์) |
 | หน้าเว็บแนะนำ (ข้อความไทยและหน้าตา) | `website/index.html` |
@@ -91,7 +95,7 @@ sudo apt install qemu-system-x86 genisoimage curl openssh-client
 - ธีมมืด Greybird-dark และไอคอน Papirus-Dark เปลี่ยนได้ที่ ตั้งค่า > รูปปรากฏ
 - เดสก์ท็อปมีบ้าน ถังขยะ Mousepad และเขียนครับ (รายการโปรแกรมอยู่ใน `krajib-desktop-icons`)
 - VLC ใช้ Lomaputta แสดงซับไตเติล และอ่านซับไทยเก่าแบบ Windows-874 (TIS-620) ได้เอง
-- ฟอนต์หลักคือ Lomaputta ส่วนเทอร์มินัลใช้ DejaVu Sans Mono เพราะต้องใช้ฟอนต์ความกว้างคงที่
+- ฟอนต์หลักคือ Lomaputta ขนาด 18 และเคอร์เซอร์คือ dotilt-black ขนาด 34 ส่วนเทอร์มินัลใช้ DejaVu Sans Mono เพราะต้องใช้ฟอนต์ความกว้างคงที่
 - `krajib-l10n` เติมคำแปลที่ Debian ยังไม่มี โดยไม่ทับคำแปลเดิม และ apt เรียกให้เองหลังอัปเดต
 - ปฏิทินและนาฬิกาใช้ปี พ.ศ.
 - console แบบข้อความใช้ภาษาอังกฤษ เพราะวาดสระและวรรณยุกต์ไทยไม่ได้
@@ -100,8 +104,8 @@ sudo apt install qemu-system-x86 genisoimage curl openssh-client
 
 ทดสอบผ่านแล้วใน VM:
 
-- [x] เปิดแบบ live ทั้ง BIOS และ UEFI
-- [x] ติดตั้งแบบไม่ต่อเน็ตจนจบ แล้วเปิดจากดิสก์ได้ ทั้ง BIOS และ UEFI
+- [x] เปิดแบบ live ทั้ง BIOS และ UEFI (รุ่น 0.4.1)
+- [x] ติดตั้งจนจบ แล้วเปิดจากดิสก์ได้: BIOS (รุ่น 0.4.1), UEFI และแบบไม่ต่อเน็ต (รุ่น 0.2)
 - [x] หน้าล็อกอินและเดสก์ท็อปภาษาไทย
 - [x] พิมพ์ไทยทั้งแป้นเกษมณีและมนูญชัย
 
@@ -123,6 +127,9 @@ sudo apt install qemu-system-x86 genisoimage curl openssh-client
 - แป้นมนูญชัยมาจาก xkeyboard-config (ผังโดย Manoonchai ผู้ทำไฟล์คือ Pawat Nakpiphatkul) ใส่มาเองเพราะ Debian 13 ยังไม่มี
 - `live/installer/calamares-krajib_th.ts` ดัดแปลงจาก Calamares ใช้ GPL-3.0-or-later
 - ไอคอนครับออฟฟิศ โดย KrubOffice contributors ใช้ MIT หรือ Apache-2.0 ตัดเงาออกเพื่อให้แสดงได้ทุกโปรแกรม
+- เคอร์เซอร์ dotilt-black ยังไม่ทราบผู้ทำและสัญญาอนุญาต ต้องหาให้ได้ก่อนเผยแพร่ ISO
+- neofetch 7.1.0 โดย Dylan Araps ใช้ MIT นำสคริปต์มาจาก Debian 12 เพราะ Debian 13 ไม่มีแล้ว จึงไม่อัปเดตผ่าน apt
+- คู่มือไทยของเกม SGT แปลจาก Simon Tatham's Portable Puzzle Collection ใช้ MIT
 - ฟอนต์ Lomaputta โดย NECTEC และ TLWG ใช้ GPL-2.0-or-later
 - `live/translations/` ใช้สัญญาเดียวกับโปรแกรมต้นทางของแต่ละไฟล์
 - ส่วนอื่นของโครงการยังไม่ได้เลือกสัญญาอนุญาต

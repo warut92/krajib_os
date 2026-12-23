@@ -2,6 +2,7 @@
 # เปิดตัวติดตั้ง: ซ่อน fstab ของระบบ live ชั่วคราว เพราะทำให้ตัวจัดการพาร์ทิชันสับสน
 [ ! -f /etc/fstab ] || sudo mv /etc/fstab /etc/fstab.live
 xhost +si:localuser:root >/dev/null
-pkexec calamares
+# gtk3 ทำให้ใช้ฟอนต์และสีเดียวกับเดสก์ท็อป
+sudo QT_QPA_PLATFORMTHEME=gtk3 calamares
 xhost -si:localuser:root >/dev/null
 [ ! -f /etc/fstab.live ] || sudo mv /etc/fstab.live /etc/fstab

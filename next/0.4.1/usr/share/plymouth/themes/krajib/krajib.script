@@ -1,0 +1,84 @@
+# หน้าโหลดของ Krajib OS: สร้างโดย next/0.4.1/tools/bootscreen.py
+Window.SetBackgroundTopColor(0.141, 0.345, 0.310);
+Window.SetBackgroundBottomColor(0.059, 0.165, 0.173);
+
+w = Window.GetWidth(); h = Window.GetHeight();
+k = h / 1080;                               # ย่อขยายตามความสูงจอ แต่ไม่ให้โลโก้ล้นจอแคบ
+if (k > w / 1100) k = w / 1100;
+
+fun load(name) {
+    img = Image(name);
+    if (k < 0.99 || k > 1.01) img = img.Scale(Math.Int(img.GetWidth() * k), Math.Int(img.GetHeight() * k));
+    return img;
+}
+fun put(image, x, y, z) {
+    s = Sprite(image); s.SetX(Math.Int(x)); s.SetY(Math.Int(y)); s.SetZ(z);
+    return s;
+}
+
+left = w / 2 - 500 * k; top = h * 0.2222;
+logo = put(load("logo.png"), left, top, 1);
+bird_open = load("bird.png"); bird_shut = load("blink.png");
+bird_x = left + 585.7 * k; bird_y = top + -142 * k;
+bird = put(bird_open, bird_x, bird_y, 2);
+
+vine_x = w / 2 - 380 * k; vine_y = top + 300 * k;
+base = put(load("vine-base.png"), vine_x, vine_y, 1);
+for (i = 1; i <= 8; i++) vines[i] = load("vine-" + i + ".png");
+vine = put(vines[1], vine_x, vine_y, 2); vine.SetOpacity(0);
+
+mode = Plymouth.GetMode();
+name = "t-boot.png";
+if (mode == "shutdown") name = "t-off.png";
+if (mode == "reboot") name = "t-reboot.png";
+text_y = vine_y + 170 * k;
+text_image = load(name);
+text = put(text_image, w / 2 - text_image.GetWidth() / 2, text_y, 2);
+
+tick = 0;
+fun refresh() {
+    global.tick++;
+    # ใบไม้งอกทีละใบ ค้างไว้ แล้วจางเพื่อเริ่มใหม่
+    c = tick % 260;
+    n = Math.Int(c / 20) + 1;
+    if (n > 8) n = 8;
+    if (n != global.shown) { vine.SetImage(vines[n]); global.shown = n; }
+    o = 1;
+    if (c < 10 && n == 1) o = c / 10;
+    if (c > 225) o = (260 - c) / 35;
+    if (global.asking) o = 0;
+    vine.SetOpacity(o);
+    # นกกระโดดสองที แล้วกะพริบตา
+    b = tick % 150;
+    y = 0;
+    if (b < 32) y = Math.Abs(Math.Sin(b / 16 * 3.14159)) * 16 * k;
+    bird.SetY(Math.Int(bird_y - y));
+    s = 0;
+    if ((b > 80 && b < 87) || (b > 94 && b < 101)) s = 1;
+    if (s != global.blinking) {
+        if (s) bird.SetImage(bird_shut); else bird.SetImage(bird_open);
+        global.blinking = s;
+    }
+}
+shown = 0; blinking = 0; asking = 0;
+Plymouth.SetRefreshFunction(refresh);
+
+# ดิสก์เข้ารหัส: ใบไม้หนึ่งใบต่อหนึ่งตัวอักษร
+leaf = load("leaf.png");
+pass_image = load("t-password.png");
+fun password(prompt, count) {
+    global.asking = 1; vine.SetOpacity(0); base.SetOpacity(0);
+    text.SetImage(pass_image); text.SetX(Math.Int(w / 2 - pass_image.GetWidth() / 2));
+    if (count > 24) count = 24;
+    for (i = 0; i < 24; i++) {
+        if (i < count) global.dots[i] = put(leaf, w / 2 + (i - count / 2) * leaf.GetWidth(), vine_y + 40 * k, 3);
+        else global.dots[i] = NULL;
+    }
+}
+fun normal() {
+    global.asking = 0; base.SetOpacity(1);
+    for (i = 0; i < 24; i++) global.dots[i] = NULL;
+    text.SetImage(text_image); text.SetX(Math.Int(w / 2 - text_image.GetWidth() / 2));
+}
+Plymouth.SetDisplayPasswordFunction(password);
+Plymouth.SetDisplayNormalFunction(normal);

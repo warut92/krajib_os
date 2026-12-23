@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Krajib
+Description=นกกระจิบ
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/krajib
+ScriptFile=/usr/share/plymouth/themes/krajib/krajib.script

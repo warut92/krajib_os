@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Pegs
+Name[th]=หมุดกระโดด
+Comment=Pegs
+Comment[th]=กระโดดข้ามหมุดจนเหลือตัวเดียว
+Exec=sgt-pegs
+TryExec=sgt-pegs
+Icon=sgt-pegs
+Categories=Game;LogicGame;
+Terminal=false

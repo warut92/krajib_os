@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Fifteen
+Name[th]=เลื่อนเลข 15
+Comment=Fifteen
+Comment[th]=เลื่อนแผ่นตัวเลขให้เรียงตามลำดับ
+Exec=sgt-fifteen
+TryExec=sgt-fifteen
+Icon=sgt-fifteen
+Categories=Game;LogicGame;
+Terminal=false

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Net
+Name[th]=ต่อเครือข่าย
+Comment=Net
+Comment[th]=หมุนชิ้นส่วนให้สายต่อถึงกันทั้งหมด
+Exec=sgt-net
+TryExec=sgt-net
+Icon=sgt-net
+Categories=Game;LogicGame;
+Terminal=false

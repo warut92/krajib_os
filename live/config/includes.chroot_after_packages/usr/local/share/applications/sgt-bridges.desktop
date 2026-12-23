@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Bridges
+Name[th]=สร้างสะพาน
+Comment=Bridges
+Comment[th]=ต่อสะพานเชื่อมเกาะให้ครบตามตัวเลข
+Exec=sgt-bridges
+TryExec=sgt-bridges
+Icon=sgt-bridges
+Categories=Game;LogicGame;
+Terminal=false

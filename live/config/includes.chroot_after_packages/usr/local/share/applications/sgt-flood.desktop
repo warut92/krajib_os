@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Flood
+Name[th]=เทสีให้เต็ม
+Comment=Flood
+Comment[th]=เปลี่ยนทั้งกระดานให้เป็นสีเดียวกัน
+Exec=sgt-flood
+TryExec=sgt-flood
+Icon=sgt-flood
+Categories=Game;LogicGame;
+Terminal=false

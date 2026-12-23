@@ -1,0 +1,6 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=sgt-blackbox
+Exec=sgt-blackbox
+NoDisplay=true

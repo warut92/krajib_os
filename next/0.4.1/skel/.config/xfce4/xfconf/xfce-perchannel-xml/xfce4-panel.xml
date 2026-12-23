@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- แถบงานของรุ่น 0.4.1 ลำดับและเลขปลั๊กอินตามเครื่องต้นแบบ แปลงเป็นค่าของ Xfce 4.20 แล้ว -->
+<channel name="xfce4-panel" version="1.0">
+  <property name="configver" type="int" value="2"/>
+  <property name="panels" type="array">
+    <value type="int" value="1"/>
+    <property name="dark-mode" type="bool" value="true"/>
+    <property name="panel-1" type="empty">
+      <property name="position" type="string" value="p=6;x=0;y=0"/>
+      <property name="position-locked" type="bool" value="true"/>
+      <property name="length" type="uint" value="100"/>
+      <property name="size" type="uint" value="47"/>
+      <property name="icon-size" type="uint" value="0"/>
+      <property name="nrows" type="uint" value="1"/>
+      <property name="plugin-ids" type="array">
+        <value type="int" value="8"/>
+        <value type="int" value="1"/>
+        <value type="int" value="5"/>
+        <value type="int" value="12"/>
+        <value type="int" value="7"/>
+        <value type="int" value="17"/>
+        <value type="int" value="14"/>
+        <value type="int" value="11"/>
+        <value type="int" value="15"/>
+        <value type="int" value="9"/>
+        <value type="int" value="13"/>
+      </property>
+    </property>
+  </property>
+  <property name="plugins" type="empty">
+    <property name="plugin-8" type="string" value="separator">
+      <property name="expand" type="bool" value="false"/>
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-1" type="string" value="whiskermenu">
+      <property name="button-icon" type="string" value="krajib"/>
+      <property name="button-single-row" type="bool" value="true"/>
+      <property name="show-button-icon" type="bool" value="true"/>
+      <property name="show-button-title" type="bool" value="false"/>
+      <property name="menu-width" type="int" value="538"/>
+      <property name="menu-height" type="int" value="754"/>
+      <property name="menu-opacity" type="int" value="100"/>
+      <property name="view-mode" type="int" value="2"/>
+      <property name="default-category" type="int" value="1"/>
+      <property name="recent-items-max" type="int" value="10"/>
+      <property name="favorites-in-recent" type="bool" value="true"/>
+      <property name="launcher-show-name" type="bool" value="false"/>
+      <property name="launcher-show-description" type="bool" value="false"/>
+      <property name="launcher-show-tooltip" type="bool" value="true"/>
+      <property name="launcher-icon-size" type="int" value="3"/>
+      <property name="hover-switch-category" type="bool" value="false"/>
+      <property name="category-show-name" type="bool" value="true"/>
+      <property name="category-icon-size" type="int" value="3"/>
+      <property name="sort-categories" type="bool" value="false"/>
+      <!-- ช่องค้นหาอยู่บน ชื่อผู้ใช้และปุ่มอยู่ล่าง (Whisker 2.9 สลับความหมายจากรุ่นในเครื่องต้นแบบ) -->
+      <property name="position-profile-alternate" type="bool" value="true"/>
+      <property name="position-search-alternate" type="bool" value="false"/>
+      <property name="favorites" type="array">
+        <value type="string" value="xfce4-file-manager.desktop"/>
+        <value type="string" value="xfce4-terminal-emulator.desktop"/>
+        <value type="string" value="firefox-esr.desktop"/>
+        <value type="string" value="org.xfce.mousepad.desktop"/>
+      </property>
+      <property name="command-switchuser" type="string" value="dm-tool switch-to-greeter"/>
+      <property name="show-command-settings" type="bool" value="true"/>
+      <property name="show-command-lockscreen" type="bool" value="true"/>
+      <property name="show-command-switchuser" type="bool" value="true"/>
+      <property name="show-command-shutdown" type="bool" value="true"/>
+      <property name="show-command-logout" type="bool" value="true"/>
+      <!-- ไม่ได้ติดตั้ง menulibre และ mugshot -->
+      <property name="show-command-menueditor" type="bool" value="false"/>
+      <property name="show-command-profile" type="bool" value="false"/>
+      <!-- ไม่มีค้นหาไฟล์ เพราะไม่ได้ติดตั้ง catfish -->
+      <property name="search-actions" type="int" value="4">
+        <property name="action-0" type="empty">
+          <property name="name" type="string" value="คู่มือคำสั่ง"/>
+          <property name="pattern" type="string" value="#"/>
+          <property name="command" type="string" value="exo-open --launch TerminalEmulator man %s"/>
+          <property name="regex" type="bool" value="false"/>
+        </property>
+        <property name="action-1" type="empty">
+          <property name="name" type="string" value="วิกิพีเดีย"/>
+          <property name="pattern" type="string" value="!w"/>
+          <property name="command" type="string" value="exo-open --launch WebBrowser https://en.wikipedia.org/wiki/%u"/>
+          <property name="regex" type="bool" value="false"/>
+        </property>
+        <property name="action-2" type="empty">
+          <property name="name" type="string" value="เรียกทำงานในเทอร์มินัล"/>
+          <property name="pattern" type="string" value="!"/>
+          <property name="command" type="string" value="exo-open --launch TerminalEmulator %s"/>
+          <property name="regex" type="bool" value="false"/>
+        </property>
+        <property name="action-3" type="empty">
+          <property name="name" type="string" value="เปิด URL"/>
+          <property name="pattern" type="string" value="^(file|http|https):\/\/(.*)$"/>
+          <property name="command" type="string" value="exo-open \0"/>
+          <property name="regex" type="bool" value="true"/>
+        </property>
+      </property>
+    </property>
+    <property name="plugin-5" type="string" value="tasklist">
+      <property name="flat-buttons" type="bool" value="true"/>
+      <property name="grouping" type="uint" value="1"/>
+      <property name="include-all-monitors" type="bool" value="true"/>
+      <property name="include-all-workspaces" type="bool" value="false"/>
+      <property name="middle-click" type="uint" value="0"/>
+      <property name="show-handle" type="bool" value="true"/>
+      <property name="show-labels" type="bool" value="true"/>
+      <property name="show-wireframes" type="bool" value="true"/>
+      <property name="sort-order" type="uint" value="0"/>
+      <property name="window-scrolling" type="bool" value="true"/>
+    </property>
+    <property name="plugin-12" type="string" value="separator">
+      <property name="expand" type="bool" value="true"/>
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-7" type="string" value="systray">
+      <property name="icon-size" type="int" value="22"/>
+      <property name="square-icons" type="bool" value="false"/>
+      <property name="symbolic-icons" type="bool" value="false"/>
+    </property>
+    <property name="plugin-17" type="string" value="pager">
+      <property name="rows" type="uint" value="1"/>
+      <property name="miniature-view" type="bool" value="true"/>
+      <property name="numbering" type="bool" value="false"/>
+      <property name="workspace-scrolling" type="bool" value="true"/>
+    </property>
+    <property name="plugin-14" type="string" value="clock">
+      <property name="mode" type="uint" value="2"/>
+      <property name="digital-layout" type="uint" value="3"/>
+      <property name="digital-time-font" type="string" value="Lomaputta 18"/>
+      <property name="digital-time-format" type="string" value="📅 %A %d-%m-%Ey ⌛ [%R]"/>
+      <property name="tooltip-format" type="string" value="%A %-d %B %EY"/>
+    </property>
+    <property name="plugin-11" type="string" value="power-manager-plugin"/>
+    <property name="plugin-15" type="string" value="xkb">
+      <property name="display-type" type="uint" value="0"/>
+      <property name="display-name" type="uint" value="1"/>
+      <property name="display-scale" type="uint" value="100"/>
+      <property name="display-tooltip-icon" type="bool" value="true"/>
+      <property name="group-policy" type="uint" value="0"/>
+    </property>
+    <property name="plugin-9" type="string" value="pulseaudio">
+      <property name="enable-keyboard-shortcuts" type="bool" value="true"/>
+      <property name="show-notifications" type="bool" value="false"/>
+    </property>
+    <property name="plugin-13" type="string" value="showdesktop"/>
+  </property>
+</channel>

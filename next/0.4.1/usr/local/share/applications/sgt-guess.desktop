@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Guess
+Name[th]=ทายลำดับสี
+Comment=Guess
+Comment[th]=ทายสีและตำแหน่งที่คอมพิวเตอร์ซ่อนไว้
+Exec=sgt-guess
+TryExec=sgt-guess
+Icon=sgt-guess
+Categories=Game;LogicGame;
+Terminal=false

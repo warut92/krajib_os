@@ -44,10 +44,15 @@ for deb in /usr/share/krajib/debs/*.deb; do
 done
 rm -f /usr/share/applications/calamares.desktop
 
+# เคอร์เซอร์ตั้งต้นของทั้งระบบ รวมถึงโปรแกรมที่ไม่อ่านค่าของ Xfce
+update-alternatives --install /usr/share/icons/default/index.theme x-cursor-theme /etc/X11/cursors/krajib.theme 200
+
 # วอลเปเปอร์ตั้งต้นของ Xfce และค่าตั้งต้นของโปรแกรม
 bg=/usr/share/backgrounds/xfce/xfce-x.svg
 dpkg-divert --quiet --local --rename --add $bg
 ln -s /usr/share/backgrounds/krajib/krajib.svg $bg
+# หน้าเลือกพื้นหลังเปิดที่โฟลเดอร์ xfce จึงลิงก์ภาพของเราไว้ที่นั่นให้เห็นทันที
+for f in /usr/share/backgrounds/krajib/[0-9]*.svg; do ln -s "$f" "/usr/share/backgrounds/xfce/krajib-${f##*/}"; done
 glib-compile-schemas /usr/share/glib-2.0/schemas
 gtk-update-icon-cache -qf /usr/share/icons/hicolor 2>/dev/null || true
 

@@ -44,6 +44,9 @@ adwaita-icon-theme
 papirus-icon-theme
 greybird-gtk-theme
 librsvg2-common
+# ให้โปรแกรม Qt (VLC และตัวติดตั้ง) ใช้ฟอนต์และธีมของ Xfce
+qt5-gtk-platformtheme
+qt6-gtk-platformtheme
 
 # ไฟล์และโปรแกรมประจำวัน
 thunar
@@ -76,3 +79,8 @@ wpasupplicant
 wireless-regdb
 bluez
 blueman
+gnome-mines
+gnome-sudoku
+sgt-puzzles
+plymouth
+pciutils

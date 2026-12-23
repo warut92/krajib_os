@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Untangle
+Name[th]=คลายเส้นพันกัน
+Comment=Untangle
+Comment[th]=ย้ายจุดจนไม่มีเส้นตัดกัน
+Exec=sgt-untangle
+TryExec=sgt-untangle
+Icon=sgt-untangle
+Categories=Game;LogicGame;
+Terminal=false

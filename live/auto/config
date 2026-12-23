@@ -29,5 +29,5 @@ lb config noauto \
   --iso-application "$OS_NAME" \
   --iso-publisher "$OS_NAME" \
   --iso-volume "KRAJIB_$(echo "$OS_VERSION" | tr . _)" \
-  --bootappend-live "boot=live components quiet username=$OS_ID user-fullname=$OS_ID hostname=$OS_ID locales=th_TH.UTF-8 timezone=Asia/Bangkok keyboard-layouts=us,th keyboard-options=grp:grave_toggle,grp:win_space_toggle" \
+  --bootappend-live "boot=live components quiet splash username=$OS_ID user-fullname=$OS_ID hostname=$OS_ID locales=th_TH.UTF-8 timezone=Asia/Bangkok keyboard-layouts=us,th keyboard-options=grp:grave_toggle,grp:win_space_toggle" \
   "$@"
