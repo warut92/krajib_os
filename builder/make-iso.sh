@@ -55,7 +55,7 @@ check_iso() {
     # ไฟล์ที่ Krajib ตั้งใจแก้ และไฟล์ที่ krajib-slim ไม่ได้ติดตั้ง ไม่นับ
     bad=$(cd $t/root && cat var/lib/dpkg/info/*.md5sums | LC_ALL=C md5sum -c --quiet --ignore-missing 2>&1 \
         | grep -E ': FAILED|Input/output' \
-        | grep -vE '^usr/(lib/os-release:|share/X11/xkb/rules/|share/applications/|share/polkit-1/actions/|share/backgrounds/xfce/|share/xsessions/|share/locale/.*/LC_MESSAGES/)' || true)
+        | grep -vE '^usr/(lib/os-release:|share/X11/xkb/rules/|share/applications/|share/polkit-1/actions/|share/backgrounds/xfce/|share/xsessions/|share/locale/.*/LC_MESSAGES/|share/X11/xkb/symbols/th:|share/desktop-directories/xfce-science\.directory:|share/xfce4/panel/plugins/whiskermenu\.desktop:)' || true)
     [ -z "$bad" ] || { echo "ตรวจ ISO: ไฟล์ไม่ตรงกับแพ็กเกจ"; echo "$bad"; return 1; }
     rm -rf $t; echo "ตรวจ ISO: ไฟล์ข้างในครบและตรงกับแพ็กเกจ"
 }
