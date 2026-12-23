@@ -1,0 +1,125 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mousepad\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Mousepad is a simple text editor for the Xfce desktop environment"
+msgstr "Mousepad เป็นโปรแกรมแก้ไขข้อความอย่างง่ายสำหรับเดสก์ท็อป Xfce"
+
+msgid "Unsupported character set"
+msgstr "ไม่รองรับชุดอักขระนี้"
+
+msgid "Save _As"
+msgstr "บันทึกเป็_น"
+
+msgid "History"
+msgstr "ประวัติ"
+
+#, c-format
+msgid "%d of %d match"
+msgid_plural "%d of %d matches"
+msgstr[0] "ตรงกันที่ %d จาก %d แห่ง"
+
+#, c-format
+msgid "%d match"
+msgid_plural "%d matches"
+msgstr[0] "ตรงกัน %d แห่ง"
+
+msgid "Preferences..."
+msgstr "ปรับแต่ง..."
+
+msgid "Highlight the search matches"
+msgstr "เน้นข้อความที่ค้นพบ"
+
+msgid "One Line _Up"
+msgstr "_ขึ้นหนึ่งบรรทัด"
+
+msgid "One Line _Down"
+msgstr "_ลงหนึ่งบรรทัด"
+
+msgid "One Word _Left"
+msgstr "ไปทาง_ซ้ายหนึ่งคำ"
+
+msgid "One Word _Right"
+msgstr "ไปทาง_ขวาหนึ่งคำ"
+
+msgid "<b>Color Scheme</b>"
+msgstr "<b>ชุดสี</b>"
+
+msgid "Tab: Indent selection (Shift+Tab: Unindent)"
+msgstr "Tab: เพิ่มย่อหน้าส่วนที่เลือก (Shift+Tab: ลดย่อหน้า)"
+
+msgid "Indent/unindent the currently selected text or the current line"
+msgstr "เพิ่มหรือลดย่อหน้าของข้อความที่เลือกหรือบรรทัดปัจจุบัน"
+
+msgid "<b>Notebook Tabs</b>"
+msgstr "<b>แท็บ</b>"
+
+msgid "<b>File Saving</b>"
+msgstr "<b>การบันทึกแฟ้ม</b>"
+
+msgid "Search history size:"
+msgstr "จำนวนประวัติการค้นหา:"
+
+msgid "Automatic reloading"
+msgstr "โหลดใหม่อัตโนมัติ"
+
+msgid ""
+"The default language for new documents is set here. It can then be changed "
+"per document via the context menu, where there are also spelling correction "
+"suggestions for underlined words."
+msgstr ""
+"ตั้งภาษาปริยายของเอกสารใหม่ได้ที่นี่ "
+"แล้วเปลี่ยนเป็นรายเอกสารได้จากเมนูคลิกขวา "
+"ซึ่งมีคำแนะนำการสะกดสำหรับคำที่ขีดเส้นใต้ด้วย"
+
+msgid "Shortcuts Editor"
+msgstr "ตัวแก้ไขปุ่มลัด"
+
+msgid ""
+"The shortcuts editor is available here as a popover or as a dialog below the"
+" preferences in the menu bar."
+msgstr "เปิดตัวแก้ไขปุ่มลัดได้จากที่นี่ หรือจากรายการใต้ \"ปรับแต่ง\" ในแถบเมนู"
+
+msgid "Application"
+msgstr "โปรแกรม"
+
+msgid "Menubar"
+msgstr "แถบเมนู"
+
+msgid "Preferences Dialog"
+msgstr "กล่องโต้ตอบปรับแต่ง"
+
+msgid "Mousepad Shortcuts"
+msgstr "ปุ่มลัดของ Mousepad"
+
+msgid "Shortcuts..."
+msgstr "ปุ่มลัด..."
+
+msgid "Show the shortcuts dialog"
+msgstr "แสดงกล่องโต้ตอบปุ่มลัด"
+
+msgid "Edit;Text;Simple;XFCE;Lightweight;Fast;"
+msgstr "Edit;Text;Simple;XFCE;Lightweight;Fast;แก้ไข;ข้อความ;"
+
+msgid "Text;Editor;Mousepad;Preferences;Settings;Configure;"
+msgstr ""
+"Text;Editor;Mousepad;Preferences;Settings;Configure;ข้อความ;ตั้งค่า;ปรับแต่ง;"
+
+msgid ""
+"On the other hand we try to use the latest GTK features available, which "
+"means that if GTK adds something new in a major release that is useful for "
+"the editor, we will likely bump the GTK dependency and integrate this new "
+"feature in Mousepad."
+msgstr ""
+"อีกด้านหนึ่ง เราพยายามใช้คุณสมบัติล่าสุดของ GTK ถ้า GTK "
+"รุ่นหลักใหม่เพิ่มสิ่งที่มีประโยชน์ต่อโปรแกรมแก้ไขข้อความ เราก็มักจะปรับไปใช้"
+" GTK รุ่นนั้นและนำคุณสมบัติใหม่มาใส่ใน Mousepad"
+
+msgid "The Mousepad developers"
+msgstr "ผู้พัฒนา Mousepad"

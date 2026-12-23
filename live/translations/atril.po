@@ -1,0 +1,228 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: atril\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#, c-format
+msgid ""
+"Error launching the command “%s” in order to decompress the comic book: %s"
+msgstr "เกิดข้อผิดพลาดขณะเรียกคำสั่ง “%s” เพื่อแตกข้อมูลหนังสือการ์ตูน: %s"
+
+#, c-format
+msgid "The command “%s” failed at decompressing the comic book."
+msgstr "คำสั่ง “%s” แตกข้อมูลหนังสือการ์ตูนไม่สำเร็จ"
+
+#, c-format
+msgid "The command “%s” did not end normally."
+msgstr "คำสั่ง “%s” ไม่ได้จบแบบปกติ"
+
+msgid ""
+"Can't find an appropriate command to decompress this type of comic book"
+msgstr "ไม่สามารถหาคำสั่งที่เหมาะสมสำหรับแตกข้อมูลหนังสือการ์ตูนชนิดนี้"
+
+#, c-format
+msgid "No images found in archive %s"
+msgstr "ไม่พบรูปภาพในแฟ้มจัดเก็บ %s"
+
+#, c-format
+msgid "Error %s"
+msgstr "ผิดพลาด: %s"
+
+#, c-format
+msgid "%s: Error: "
+msgstr "%s: ข้อผิดพลาด: "
+
+#, c-format
+msgid "%s: Warning: "
+msgstr "%s: คำเตือน: "
+
+msgid "Tiff Documents"
+msgstr "เอกสาร TIFF"
+
+msgid "XPS Documents"
+msgstr "เอกสาร XPS"
+
+msgid "Fit Page"
+msgstr "พอดีหน้า"
+
+msgid ""
+"Atril is a simple multi-page document viewer. It can display and print "
+"PostScript (PS), Encapsulated PostScript (EPS), DJVU, DVI, XPS and Portable "
+"Document Format (PDF) files, as well as comic book archive files. When "
+"supported by the document, it also allows searching for text, copying text "
+"to the clipboard, hypertext navigation and table-of-contents bookmarks."
+msgstr ""
+"Atril เป็นโปรแกรมดูเอกสารหลายหน้าที่ใช้ง่าย เปิดดูและพิมพ์แฟ้ม PostScript "
+"(PS), Encapsulated PostScript (EPS), DJVU, DVI, XPS และ PDF "
+"รวมถึงแฟ้มหนังสือการ์ตูนได้ และถ้าเอกสารรองรับ ก็ค้นหาข้อความ "
+"คัดลอกข้อความลงคลิปบอร์ด เปิดลิงก์ และใช้ที่คั่นหน้าจากสารบัญได้ด้วย"
+
+msgid ""
+"Atril is a fork of Evince and part of the MATE Desktop Environment. If you "
+"would like to know more about MATE and Atril, please visit the project's "
+"home page."
+msgstr ""
+"Atril พัฒนาต่อจาก Evince และเป็นส่วนหนึ่งของเดสก์ท็อป MATE "
+"ดูข้อมูลเพิ่มเติมเกี่ยวกับ MATE และ Atril ได้ที่หน้าเว็บของโครงการ"
+
+msgid "MATE;document;viewer;pdf;dvi;ps;xps;tiff;pixbuf;djvu;comics;"
+msgstr ""
+"MATE;document;viewer;pdf;dvi;ps;xps;tiff;pixbuf;djvu;comics;เอกสาร;ดูเอกสาร;การ์ตูน;"
+
+msgid "The URI of the directory last used to open or save a document."
+msgstr "URI ของไดเรกทอรีล่าสุดที่ใช้เปิดหรือบันทึกเอกสาร"
+
+msgid "Page cache size in MiB"
+msgstr "ขนาดแคชของหน้าเป็น MiB"
+
+msgid ""
+"The maximum size that will be used to cache rendered pages, limits maximum "
+"zoom level."
+msgstr "ขนาดสูงสุดที่ใช้แคชหน้าที่วาดแล้ว มีผลจำกัดระดับการซูมสูงสุด"
+
+msgid ""
+"Show a dialog to confirm that the user wants to activate the caret "
+"navigation."
+msgstr ""
+"แสดงกล่องโต้ตอบเพื่อยืนยันว่าผู้ใช้ต้องการเปิดใช้การเลื่อนด้วยเคอร์เซอร์"
+
+msgid "Reset zoom to 100%"
+msgstr "คืนการซูมเป็น 100%"
+
+msgid "Fit Pa_ge"
+msgstr "พอดี_หน้า"
+
+msgid "Fit _Width"
+msgstr "พอดี_ความกว้าง"
+
+msgid ""
+"Copyright (C) 2000, 2001 Eazel Inc.\n"
+"Copyright (C) 2003 Andrew Sobala <aes@gnome.org>\n"
+"Copyright (C) 2005 Bastien Nocera <hadess@hadess.net>\n"
+"Copyright (C) 2005 Red Hat, Inc\n"
+"Copyright (C) 2012–2021 The MATE developers"
+msgstr ""
+"สงวนลิขสิทธิ์ (C) 2000, 2001 Eazel Inc.\n"
+"สงวนลิขสิทธิ์ (C) 2003 Andrew Sobala <aes@gnome.org>\n"
+"สงวนลิขสิทธิ์ (C) 2005 Bastien Nocera <hadess@hadess.net>\n"
+"สงวนลิขสิทธิ์ (C) 2005 Red Hat, Inc\n"
+"สงวนลิขสิทธิ์ (C) 2012–2021 ผู้พัฒนา MATE"
+
+#, c-format
+msgid "Failed to render page %d"
+msgstr "วาดหน้า %d ไม่สำเร็จ"
+
+msgid "Cross"
+msgstr "กากบาท"
+
+msgid "Circle"
+msgstr "วงกลม"
+
+msgid "Opaque"
+msgstr "ทึบแสง"
+
+msgid "Hide sidebar"
+msgstr "ซ่อนแถบข้าง"
+
+msgid ""
+"Cannot enter presentation mode with ePub documents, use fullscreen mode "
+"instead."
+msgstr "เอกสาร ePub ใช้โหมดนำเสนอไม่ได้ กรุณาใช้โหมดเต็มจอแทน"
+
+#, c-format
+msgid "%lu pending job in queue"
+msgid_plural "%lu pending jobs in queue"
+msgstr[0] "มีงานรออยู่ในคิว %lu งาน"
+
+msgid "_Save As…"
+msgstr "_บันทึกเป็น…"
+
+#, c-format
+msgid ""
+"There is %d print job active. Wait until print finishes before closing?"
+msgid_plural ""
+"There are %d print jobs active. Wait until print finishes before closing?"
+msgstr[0] ""
+"มีงานพิมพ์ที่กำลังทำอยู่ %d งาน ต้องการรอให้พิมพ์เสร็จก่อนปิดหรือไม่?"
+
+#, c-format
+msgid ""
+"Atril is a simple multi-page document viewer,\n"
+"powered by SyncTex %s and %s %s."
+msgstr ""
+"Atril เป็นโปรแกรมดูเอกสารหลายหน้าที่ใช้ง่าย\n"
+"ทำงานด้วย SyncTex %s และ %s %s"
+
+msgid "Atril is a simple multi-page document viewer."
+msgstr "Atril เป็นโปรแกรมดูเอกสารหลายหน้าที่ใช้ง่าย"
+
+msgid "MATE Documentation Team"
+msgstr "ทีมเอกสารของ MATE"
+
+msgid "GNOME Documentation Team"
+msgstr "ทีมเอกสารของ GNOME"
+
+msgid "About Atril Document Viewer"
+msgstr "เกี่ยวกับโปรแกรมดูเอกสาร Atril"
+
+msgid ""
+"Copyright © 1996–2009 The Evince authors\n"
+"Copyright © 2012–2021 The MATE developers"
+msgstr ""
+"สงวนลิขสิทธิ์ © 1996–2009 ผู้พัฒนา Evince\n"
+"สงวนลิขสิทธิ์ © 2012–2021 ผู้พัฒนา MATE"
+
+#, c-format
+msgid "%d found on this page"
+msgid_plural "%d found on this page"
+msgstr[0] "พบ %d แห่งในหน้านี้"
+
+msgid "Enable caret navigation?"
+msgstr "เปิดใช้การเลื่อนด้วยเคอร์เซอร์หรือไม่?"
+
+msgid "_Enable"
+msgstr "เ_ปิดใช้งาน"
+
+msgid ""
+"Pressing F7 turns the caret navigation on or off. This feature places a "
+"movable cursor in text pages, allowing you to move around and select text "
+"with your keyboard. Do you want to enable the caret navigation?"
+msgstr ""
+"กด F7 เพื่อเปิดหรือปิดการเลื่อนด้วยเคอร์เซอร์ "
+"คุณสมบัตินี้จะวางเคอร์เซอร์ที่เลื่อนได้ลงในหน้าข้อความ "
+"เพื่อให้เลื่อนและเลือกข้อความด้วยแป้นพิมพ์ได้ ต้องการเปิดใช้หรือไม่?"
+
+msgid "Don't show this message again"
+msgstr "ไม่ต้องแสดงข้อความนี้อีก"
+
+msgid "_Reset Zoom"
+msgstr "_คืนการซูม"
+
+msgid "_Odd pages left"
+msgstr "หน้า_คี่อยู่ซ้าย"
+
+msgid "Show odd pages on the left in dual mode"
+msgstr "แสดงหน้าคี่ทางซ้ายในโหมดหน้าคู่"
+
+msgid "Inverted _Colors"
+msgstr "_กลับสี"
+
+msgid "Caret _Navigation"
+msgstr "เลื่อนด้วยเ_คอร์เซอร์"
+
+msgid "Activate or disable caret-navigation"
+msgstr "เปิดหรือปิดการเลื่อนด้วยเคอร์เซอร์"
+
+msgid "Remove Annot…"
+msgstr "ลบหมายเหตุ…"
+
+msgid "Reset Zoom"
+msgstr "คืนการซูม"
+
+msgid "DEST"
+msgstr "ปลายทาง"

@@ -1,0 +1,27 @@
+---
+componentName: krajib
+welcomeStyleCalamares: false
+welcomeExpandingLogo: true
+windowExpanding: normal
+windowSize: 860px,600px
+windowPlacement: center
+strings:
+  productName: "@OS_NAME@"
+  shortProductName: "@OS_NAME@"
+  version: "@OS_VERSION@"
+  shortVersion: "@OS_VERSION@"
+  versionedName: "@OS_NAME@ @OS_VERSION@"
+  shortVersionedName: "@OS_NAME@ @OS_VERSION@"
+  bootloaderEntryName: "Krajib"
+sidebar: widget
+navigation: widget
+images:
+  productLogo: "logo.png"
+  productIcon: "logo.png"
+  productWelcome: "welcome.png"
+slideshow: [ "slide.png" ]
+style:
+  SidebarBackground: "#1f4a43"
+  SidebarText: "#dfe9d8"
+  SidebarTextCurrent: "#ffffff"
+  SidebarBackgroundCurrent: "#c8602d"

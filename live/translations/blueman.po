@@ -1,0 +1,2397 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: blueman\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "<b>Visibility Setting</b>"
+msgstr "<b>การมองเห็น</b>"
+
+msgid "Hidden"
+msgstr "ซ่อน"
+
+msgid "Always visible"
+msgstr "มองเห็นได้เสมอ"
+
+msgid "Temporarily visible"
+msgstr "มองเห็นได้ชั่วคราว"
+
+msgid "<b>Name</b>"
+msgstr "<b>ชื่อ</b>"
+
+msgid "Pairing request"
+msgstr "คำขอจับคู่"
+
+msgid "Pairing request for device:"
+msgstr "คำขอจับคู่จากอุปกรณ์:"
+
+msgid "Show input"
+msgstr "แสดงรหัสที่พิมพ์"
+
+msgid "Bluetooth Devices"
+msgstr "อุปกรณ์บลูทูธ"
+
+msgid "_Adapter"
+msgstr "_อะแดปเตอร์"
+
+msgid "_Search"
+msgstr "_ค้นหา"
+
+msgid "_Preferences"
+msgstr "_ปรับแต่ง"
+
+msgid "_Exit"
+msgstr "_ออก"
+
+msgid "_Device"
+msgstr "อุ_ปกรณ์"
+
+msgid "_View"
+msgstr "มุ_มมอง"
+
+msgid "Show _Toolbar"
+msgstr "แสดงแถบเ_ครื่องมือ"
+
+msgid "Show _Statusbar"
+msgstr "แสดงแถบ_สถานะ"
+
+msgid "Hide _unnamed devices"
+msgstr "ซ่อนอุปกรณ์ที่ไ_ม่มีชื่อ"
+
+msgid "S_ort By"
+msgstr "เ_รียงตาม"
+
+msgid "_Name"
+msgstr "_ชื่อ"
+
+msgid "_Added"
+msgstr "เวลาที่เ_พิ่ม"
+
+msgid "_Descending"
+msgstr "_มากไปน้อย"
+
+msgid "_Plugins"
+msgstr "_ปลั๊กอิน"
+
+msgid "_Local Services"
+msgstr "_บริการในเครื่อง"
+
+msgid "_Help"
+msgstr "_วิธีใช้"
+
+msgid "_Report a Problem"
+msgstr "_รายงานปัญหา"
+
+msgid "Search for nearby devices"
+msgstr "ค้นหาอุปกรณ์ใกล้เคียง"
+
+msgid "Search"
+msgstr "ค้นหา"
+
+msgid "Create pairing with the device"
+msgstr "จับคู่กับอุปกรณ์"
+
+msgid "Pair"
+msgstr "จับคู่"
+
+msgid "Mark/Unmark this device as trusted"
+msgstr "ตั้งหรือยกเลิกการเชื่อถืออุปกรณ์นี้"
+
+msgid "Trust"
+msgstr "เชื่อถือ"
+
+msgid "Remove this device from the known devices list"
+msgstr "ลบอุปกรณ์นี้ออกจากรายชื่ออุปกรณ์ที่รู้จัก"
+
+msgid "Remove"
+msgstr "ถอดถอน"
+
+msgid "Send file(s) to the device"
+msgstr "ส่งแฟ้มไปยังอุปกรณ์"
+
+msgid "Send File"
+msgstr "ส่งแฟ้ม"
+
+msgid "Total data sent and rate of transmission"
+msgstr "ปริมาณข้อมูลที่ส่งทั้งหมดและความเร็ว"
+
+msgid "Total data received and rate of transmission"
+msgstr "ปริมาณข้อมูลที่รับทั้งหมดและความเร็ว"
+
+msgid "Data activity indication"
+msgstr "สัญญาณแสดงการรับส่งข้อมูล"
+
+msgid "More"
+msgstr "เพิ่มเติม"
+
+msgid "Rename device"
+msgstr "เปลี่ยนชื่ออุปกรณ์"
+
+msgid "_Reset"
+msgstr "_ล้างค่า"
+
+msgid "_Cancel"
+msgstr "_ยกเลิก"
+
+msgid "_OK"
+msgstr "_ตกลง"
+
+msgid "DHCP server type:"
+msgstr "ชนิดของเซิร์ฟเวอร์ DHCP:"
+
+msgid "Recommended"
+msgstr "แนะนำ"
+
+msgid "<b>No DHCP servers installed</b>"
+msgstr "<b>ไม่มีเซิร์ฟเวอร์ DHCP ติดตั้งอยู่</b>"
+
+msgid "IP Address:"
+msgstr "ที่อยู่ IP:"
+
+msgid "<b>NAP Settings</b>"
+msgstr "<b>ค่าตั้ง NAP</b>"
+
+msgid "Personal Area Network"
+msgstr "เครือข่ายส่วนบุคคล (PAN)"
+
+msgid "<b>PAN Support</b>"
+msgstr "<b>การรองรับ PAN</b>"
+
+msgid "Dial-up Networking"
+msgstr "เครือข่ายแบบโทรเข้า (DUN)"
+
+msgid "<b>DUN Support</b>"
+msgstr "<b>การรองรับ DUN</b>"
+
+msgid "Network Access Point (NAP)"
+msgstr "จุดเชื่อมต่อเครือข่าย (NAP)"
+
+msgid "<b>NAP Support</b>"
+msgstr "<b>การรองรับ NAP</b>"
+
+msgid "<b>File Receiving (Object Push)</b>"
+msgstr "<b>การรับแฟ้ม (Object Push)</b>"
+
+msgid "Incoming Folder:"
+msgstr "โฟลเดอร์รับแฟ้ม:"
+
+msgid "Select folder for incoming file transfers"
+msgstr "เลือกโฟลเดอร์สำหรับเก็บแฟ้มที่รับเข้ามา"
+
+msgid "Accept files from trusted devices"
+msgstr "รับแฟ้มจากอุปกรณ์ที่เชื่อถือ"
+
+msgid "<span weight=\"bold\" size=\"large\">Sending files via Bluetooth</span>"
+msgstr "<span weight=\"bold\" size=\"large\">กำลังส่งแฟ้มผ่านบลูทูธ</span>"
+
+msgid "<b>To:</b>"
+msgstr "<b>ถึง:</b>"
+
+msgid "<b>File:</b>"
+msgstr "<b>แฟ้ม:</b>"
+
+msgid "Configuration"
+msgstr "การตั้งค่า"
+
+msgid "Configure selected plugin's preferences"
+msgstr "ปรับแต่งปลั๊กอินที่เลือก"
+
+msgid "Not specified"
+msgstr "ไม่ได้ระบุ"
+
+msgid "<b>Author:</b>"
+msgstr "<b>ผู้พัฒนา:</b>"
+
+msgid "Unknown"
+msgstr "ไม่ทราบ"
+
+msgid "<b>Depends on:</b>"
+msgstr "<b>ต้องใช้:</b>"
+
+msgid "<b>Conflicts with:</b>"
+msgstr "<b>ขัดแย้งกับ:</b>"
+
+msgid "<b>GSM settings</b>"
+msgstr "<b>ค่าตั้ง GSM</b>"
+
+msgid "Number:"
+msgstr "หมายเลข:"
+
+msgid "Traffic statistics"
+msgstr "สถิติการรับส่งข้อมูล"
+
+msgid "_Close"
+msgstr "ปิ_ด"
+
+msgid "<b>Downloaded:</b>"
+msgstr "<b>ดาวน์โหลด:</b>"
+
+msgid "<b>Uploaded:</b>"
+msgstr "<b>อัปโหลด:</b>"
+
+msgid "<b>Total:</b>"
+msgstr "<b>รวม:</b>"
+
+msgid "<b>Log started:</b>"
+msgstr "<b>เริ่มบันทึกเมื่อ:</b>"
+
+msgid "<b>Log duration:</b>"
+msgstr "<b>ระยะเวลาที่บันทึก:</b>"
+
+msgid "Send note"
+msgstr "ส่งข้อความ"
+
+msgid "Bluetooth needs to be turned on for the adapter manager to work"
+msgstr "ต้องเปิดบลูทูธก่อน จึงจะใช้ตัวจัดการอะแดปเตอร์ได้"
+
+msgid "Bluetooth Adapters"
+msgstr "อะแดปเตอร์บลูทูธ"
+
+msgid "Always"
+msgstr "เสมอ"
+
+#, python-format
+msgid "%(minutes)d Minute"
+msgid_plural "%(minutes)d Minutes"
+msgstr[0] "%(minutes)d นาที"
+
+msgid "Adapter"
+msgstr "อะแดปเตอร์"
+
+msgid "Failed to reach blueman-manager"
+msgstr "ติดต่อ blueman-manager ไม่ได้"
+
+msgid ""
+"It seems like blueman-manager could no get activated via D-Bus. A typical "
+"cause for this is a broken graphical setup in the D-Bus activation "
+"environment that can get resolved with a call to dbus-update-activation-"
+"environment, typically issued from xinitrc (respectively the Sway config or "
+"similar)."
+msgstr ""
+"ดูเหมือนว่าเรียก blueman-manager ผ่าน D-Bus ไม่ได้ "
+"สาเหตุที่พบบ่อยคือสภาพแวดล้อมกราฟิกของ D-Bus ตั้งค่าไม่ถูกต้อง "
+"ซึ่งแก้ได้ด้วยการเรียก dbus-update-activation-environment โดยปกติเรียกจาก "
+"xinitrc (หรือไฟล์ตั้งค่าของ Sway หรือโปรแกรมคล้ายกัน)"
+
+msgid "Connection to BlueZ failed"
+msgstr "เชื่อมต่อกับ BlueZ ไม่สำเร็จ"
+
+msgid ""
+"Bluez daemon is not running, blueman-manager cannot continue.\n"
+"This probably means that there were no Bluetooth adapters detected or Bluetooth daemon was not started."
+msgstr ""
+"ดีมอน BlueZ ไม่ได้ทำงานอยู่ blueman-manager จึงทำงานต่อไม่ได้\n"
+"อาจเป็นเพราะไม่พบอะแดปเตอร์บลูทูธ หรือยังไม่ได้เริ่มดีมอนบลูทูธ"
+
+msgid "Click to disable."
+msgstr "คลิกเพื่อปิดใช้งาน"
+
+msgid "Click to enable."
+msgstr "คลิกเพื่อเปิดใช้งาน"
+
+msgid "Searching"
+msgstr "กำลังค้นหา"
+
+msgid "Adapter Preferences"
+msgstr "ปรับแต่งอะแดปเตอร์"
+
+msgid "File Sender"
+msgstr "ตัวส่งแฟ้ม"
+
+msgid "Bluetooth File Transfer"
+msgstr "ถ่ายโอนแฟ้มผ่านบลูทูธ"
+
+msgid "_Stop"
+msgstr "_หยุด"
+
+msgid "Connecting"
+msgstr "กำลังเชื่อมต่อ"
+
+msgid "obexd not available"
+msgstr "ไม่มี obexd"
+
+msgid "Failed to autostart obex service. Make sure the obex daemon is running"
+msgstr ""
+"เริ่มบริการ obex อัตโนมัติไม่สำเร็จ กรุณาตรวจสอบว่าดีมอน obex ทำงานอยู่"
+
+msgid "Cancelling"
+msgstr "กำลังยกเลิก"
+
+msgid "Sending File"
+msgstr "กำลังส่งแฟ้ม"
+
+msgid "ETA:"
+msgstr "เหลือเวลา:"
+
+#, python-format
+msgid "%(seconds)d Second"
+msgid_plural "%(seconds)d Seconds"
+msgstr[0] "%(seconds)d วินาที"
+
+#, python-format
+msgid "Error occurred while sending file %s"
+msgstr "เกิดข้อผิดพลาดขณะส่งแฟ้ม %s"
+
+msgid "Skip"
+msgstr "ข้าม"
+
+msgid "Retry"
+msgstr "ลองใหม่"
+
+msgid "Error occurred"
+msgstr "เกิดข้อผิดพลาด"
+
+#, python-format
+msgid "Pairing request for %s"
+msgstr "คำขอจับคู่จาก %s"
+
+msgid "Bluetooth Authentication"
+msgstr "การยืนยันตัวตนบลูทูธ"
+
+msgid "Enter PIN code for authentication:"
+msgstr "ป้อนรหัส PIN เพื่อยืนยันตัวตน:"
+
+msgid "Enter passkey for authentication:"
+msgstr "ป้อนรหัสผ่านเพื่อยืนยันตัวตน:"
+
+msgid "Pairing passkey for"
+msgstr "รหัสผ่านจับคู่สำหรับ"
+
+msgid "Pairing PIN code for"
+msgstr "รหัส PIN จับคู่สำหรับ"
+
+msgid "Pairing request for:"
+msgstr "คำขอจับคู่จาก:"
+
+msgid "Confirm value for authentication:"
+msgstr "ยืนยันค่าสำหรับยืนยันตัวตน:"
+
+msgid "Confirm"
+msgstr "ยืนยัน"
+
+msgid "Deny"
+msgstr "ปฏิเสธ"
+
+msgid "Authorization request for:"
+msgstr "คำขออนุญาตจาก:"
+
+msgid "Service:"
+msgstr "บริการ:"
+
+msgid "Always accept"
+msgstr "ยอมรับเสมอ"
+
+msgid "Accept"
+msgstr "ยอมรับ"
+
+msgid ""
+"<b>An error has occurred while loading a plugin. Please notify the developers with the content of this message to our </b>\n"
+"<a href=\"http://github.com/blueman-project/blueman/issues\">website.</a>"
+msgstr ""
+"<b>เกิดข้อผิดพลาดขณะโหลดปลั๊กอิน กรุณาแจ้งผู้พัฒนาพร้อมเนื้อหาของข้อความนี้ที่ </b>\n"
+"<a href=\"http://github.com/blueman-project/blueman/issues\">เว็บไซต์</a>"
+
+msgid "Bluetooth Turned Off"
+msgstr "ปิดบลูทูธแล้ว"
+
+msgid "Exit"
+msgstr "ออก"
+
+msgid "Enable Bluetooth"
+msgstr "เปิดใช้บลูทูธ"
+
+msgid "Device Manager"
+msgstr "ตัวจัดการอุปกรณ์"
+
+msgid "Service Preferences"
+msgstr "ปรับแต่งบริการ"
+
+msgid "Keyboard"
+msgstr "แป้นพิมพ์"
+
+msgid "Combo"
+msgstr "แป้นพิมพ์พร้อมเมาส์"
+
+msgid "Unnamed device"
+msgstr "อุปกรณ์ไม่มีชื่อ"
+
+msgid "Uncategorized"
+msgstr "ไม่ได้จัดหมวด"
+
+msgid "Connected"
+msgstr "เชื่อมต่อแล้ว"
+
+msgid "Trusted"
+msgstr "เชื่อถือแล้ว"
+
+msgid "Paired"
+msgstr "จับคู่แล้ว"
+
+msgid "Blocked"
+msgstr "ถูกกั้นไว้"
+
+msgid "<b>Connected</b>"
+msgstr "<b>เชื่อมต่อแล้ว</b>"
+
+msgid "Poor"
+msgstr "อ่อน"
+
+msgid "Sub-optimal"
+msgstr "พอใช้"
+
+msgid "Optimal"
+msgstr "ดีที่สุด"
+
+msgid "Much"
+msgstr "แรง"
+
+msgid "Too much"
+msgstr "แรงเกินไป"
+
+#, python-format
+msgid "<b>Received Signal Strength: %(rssi)u%%</b> <i>(%(rssi_state)s)</i>"
+msgstr "<b>ความแรงสัญญาณที่รับ: %(rssi)u%%</b> <i>(%(rssi_state)s)</i>"
+
+#, python-format
+msgid "Received Signal Strength: %(rssi)u%% <i>(%(rssi_state)s)</i>"
+msgstr "ความแรงสัญญาณที่รับ: %(rssi)u%% <i>(%(rssi_state)s)</i>"
+
+msgid "Low"
+msgstr "ต่ำ"
+
+msgid "High"
+msgstr "สูง"
+
+msgid "Very High"
+msgstr "สูงมาก"
+
+#, python-format
+msgid "<b>Transmit Power Level: %(tpl)u%%</b> <i>(%(tpl_state)s)</i>"
+msgstr "<b>ระดับกำลังส่ง: %(tpl)u%%</b> <i>(%(tpl_state)s)</i>"
+
+#, python-format
+msgid "Transmit Power Level: %(tpl)u%% <i>(%(tpl_state)s)</i>"
+msgstr "ระดับกำลังส่ง: %(tpl)u%% <i>(%(tpl_state)s)</i>"
+
+msgid "Success!"
+msgstr "สำเร็จ!"
+
+msgid "Failed"
+msgstr "ล้มเหลว"
+
+msgid "Connecting…"
+msgstr "กำลังเชื่อมต่อ…"
+
+msgid "Disconnection Failed: "
+msgstr "ตัดการเชื่อมต่อไม่สำเร็จ: "
+
+msgid "No audio endpoints registered"
+msgstr "ไม่มีปลายทางเสียงที่ลงทะเบียนไว้"
+
+msgid "Input/output error"
+msgstr "รับส่งข้อมูลผิดพลาด"
+
+msgid "Device did not respond"
+msgstr "อุปกรณ์ไม่ตอบสนอง"
+
+msgid "Unknown error"
+msgstr "ข้อผิดพลาดไม่ทราบสาเหตุ"
+
+msgid "Connection Failed: "
+msgstr "เชื่อมต่อไม่สำเร็จ: "
+
+msgid "<b>_Connect</b>"
+msgstr "<b>เ_ชื่อมต่อ</b>"
+
+msgid "Connects auto connect profiles A2DP source, A2DP sink, and HID"
+msgstr ""
+"เชื่อมต่อโพรไฟล์ที่เชื่อมต่ออัตโนมัติ ได้แก่ A2DP source, A2DP sink และ HID"
+
+msgid "<b>_Disconnect</b>"
+msgstr "<b>_ตัดการเชื่อมต่อ</b>"
+
+msgid "Forcefully disconnect the device"
+msgstr "บังคับตัดการเชื่อมต่ออุปกรณ์"
+
+msgid "<b>Connect To:</b>"
+msgstr "<b>เชื่อมต่อกับ:</b>"
+
+msgid "<b>Disconnect:</b>"
+msgstr "<b>ตัดการเชื่อมต่อ:</b>"
+
+msgid "<b>Auto-connect:</b>"
+msgstr "<b>เชื่อมต่ออัตโนมัติ:</b>"
+
+msgid "Send a _File…"
+msgstr "_ส่งแฟ้ม…"
+
+msgid "_Pair"
+msgstr "_จับคู่"
+
+msgid "_Trust"
+msgstr "เ_ชื่อถือ"
+
+msgid "_Untrust"
+msgstr "เลิกเ_ชื่อถือ"
+
+msgid "_Block"
+msgstr "_กั้น"
+
+msgid "_Unblock"
+msgstr "เ_ลิกกั้น"
+
+msgid "Block/Unblock this device"
+msgstr "กั้นหรือเลิกกั้นอุปกรณ์นี้"
+
+msgid "R_ename device…"
+msgstr "เปลี่ยน_ชื่ออุปกรณ์…"
+
+msgid "_Remove…"
+msgstr "_ลบ…"
+
+msgid "Cancel Operation"
+msgstr "ยกเลิกการทำงาน"
+
+msgid "Untrust"
+msgstr "เลิกเชื่อถือ"
+
+msgid "Select Device"
+msgstr "เลือกอุปกรณ์"
+
+msgid "Blueman is a GTK+ Bluetooth manager"
+msgstr "Blueman เป็นตัวจัดการบลูทูธที่ใช้ GTK+"
+
+msgid "GSM Settings"
+msgstr "ค่าตั้ง GSM"
+
+msgid "Plugins"
+msgstr "ปลั๊กอิน"
+
+#, python-format
+msgid ""
+"Plugin <b>\"%(0)s\"</b> depends on <b>%(1)s</b>. Unloading <b>%(1)s</b> will also unload <b>\"%(0)s\"</b>.\n"
+"Proceed?"
+msgstr ""
+"ปลั๊กอิน <b>\"%(0)s\"</b> ต้องใช้ <b>%(1)s</b> การเลิกใช้ <b>%(1)s</b> จะทำให้เลิกใช้ <b>\"%(0)s\"</b> ด้วย\n"
+"ทำต่อหรือไม่?"
+
+#, python-format
+msgid ""
+"Plugin <b>%(0)s</b> conflicts with <b>%(1)s</b>. Loading <b>%(1)s</b> will unload <b>%(0)s</b>.\n"
+"Proceed?"
+msgstr ""
+"ปลั๊กอิน <b>%(0)s</b> ขัดแย้งกับ <b>%(1)s</b> การโหลด <b>%(1)s</b> จะทำให้เลิกใช้ <b>%(0)s</b>\n"
+"ทำต่อหรือไม่?"
+
+msgid "No dependencies"
+msgstr "ไม่ต้องใช้ปลั๊กอินอื่น"
+
+msgid "No conflicts"
+msgstr "ไม่มีความขัดแย้ง"
+
+msgid "Dependency issue"
+msgstr "ปัญหาปลั๊กอินที่ต้องใช้ร่วมกัน"
+
+msgid "Adapter selection"
+msgstr "เลือกอะแดปเตอร์"
+
+msgid "Discovering…"
+msgstr "กำลังค้นหา…"
+
+msgid "Miscellaneous"
+msgstr "จิปาถะ"
+
+msgid "Computer"
+msgstr "คอมพิวเตอร์"
+
+msgid "Phone"
+msgstr "โทรศัพท์"
+
+msgid "Access point"
+msgstr "จุดเชื่อมต่อ"
+
+msgid "Audio/video"
+msgstr "เสียง/วิดีโอ"
+
+msgid "Peripheral"
+msgstr "อุปกรณ์ต่อพ่วง"
+
+msgid "Imaging"
+msgstr "อุปกรณ์ภาพ"
+
+msgid "Wearable"
+msgstr "อุปกรณ์สวมใส่"
+
+msgid "Toy"
+msgstr "ของเล่น"
+
+msgid "Desktop"
+msgstr "คอมพิวเตอร์ตั้งโต๊ะ"
+
+msgid "Server"
+msgstr "เซิร์ฟเวอร์"
+
+msgid "Laptop"
+msgstr "แล็ปท็อป"
+
+msgid "Handheld"
+msgstr "เครื่องพกพา"
+
+msgid "Palm"
+msgstr "เครื่องขนาดฝ่ามือ"
+
+msgid "Cellular"
+msgstr "โทรศัพท์มือถือ"
+
+msgid "Cordless"
+msgstr "โทรศัพท์ไร้สาย"
+
+msgid "Smartphone"
+msgstr "สมาร์ตโฟน"
+
+msgid "Modem"
+msgstr "โมเด็ม"
+
+msgid "Fully"
+msgstr "เต็มที่"
+
+msgid "1–17 percent"
+msgstr "ร้อยละ 1–17"
+
+msgid "17–33 percent"
+msgstr "ร้อยละ 17–33"
+
+msgid "33–50 percent"
+msgstr "ร้อยละ 33–50"
+
+msgid "50–67 percent"
+msgstr "ร้อยละ 50–67"
+
+msgid "67–83 percent"
+msgstr "ร้อยละ 67–83"
+
+msgid "83–99 percent"
+msgstr "ร้อยละ 83–99"
+
+msgid "Not available"
+msgstr "ไม่มี"
+
+msgid "Headset"
+msgstr "ชุดหูฟังพร้อมไมค์"
+
+msgid "Handsfree"
+msgstr "แฮนด์ฟรี"
+
+msgid "Microphone"
+msgstr "ไมโครโฟน"
+
+msgid "Loudspeaker"
+msgstr "ลำโพง"
+
+msgid "Headphones"
+msgstr "หูฟัง"
+
+msgid "Portable audio"
+msgstr "เครื่องเสียงพกพา"
+
+msgid "Car audio"
+msgstr "เครื่องเสียงรถยนต์"
+
+msgid "Set-top box"
+msgstr "กล่องรับสัญญาณ"
+
+msgid "Hi-Fi audio"
+msgstr "เครื่องเสียงไฮไฟ"
+
+msgid "VCR"
+msgstr "เครื่องเล่นวิดีโอเทป"
+
+msgid "Video camera"
+msgstr "กล้องวิดีโอ"
+
+msgid "Camcorder"
+msgstr "กล้องถ่ายวิดีโอ"
+
+msgid "Video monitor"
+msgstr "จอวิดีโอ"
+
+msgid "Video display and loudspeaker"
+msgstr "จอวิดีโอพร้อมลำโพง"
+
+msgid "Video conferencing"
+msgstr "ประชุมทางวิดีโอ"
+
+msgid "Gaming/Toy"
+msgstr "เกม/ของเล่น"
+
+msgid "Pointing"
+msgstr "อุปกรณ์ชี้ตำแหน่ง"
+
+msgid "Display"
+msgstr "จอแสดงผล"
+
+msgid "Camera"
+msgstr "กล้องถ่ายรูป"
+
+msgid "Scanner"
+msgstr "สแกนเนอร์"
+
+msgid "Printer"
+msgstr "เครื่องพิมพ์"
+
+msgid "Wrist watch"
+msgstr "นาฬิกาข้อมือ"
+
+msgid "Pager"
+msgstr "เพจเจอร์"
+
+msgid "Jacket"
+msgstr "เสื้อแจ็กเก็ต"
+
+msgid "Helmet"
+msgstr "หมวกนิรภัย"
+
+msgid "Glasses"
+msgstr "แว่นตา"
+
+msgid "Robot"
+msgstr "หุ่นยนต์"
+
+msgid "Vehicle"
+msgstr "ยานพาหนะ"
+
+msgid "Doll"
+msgstr "ตุ๊กตา"
+
+msgid "Controller"
+msgstr "อุปกรณ์ควบคุม"
+
+msgid "Game"
+msgstr "เกม"
+
+msgid "Generic Unknown"
+msgstr "ไม่ทราบชนิด"
+
+msgid "Generic Phone"
+msgstr "โทรศัพท์ทั่วไป"
+
+msgid "Generic Computer"
+msgstr "คอมพิวเตอร์ทั่วไป"
+
+msgid "Desktop Workstation"
+msgstr "คอมพิวเตอร์ตั้งโต๊ะ"
+
+msgid "Server-class Computer"
+msgstr "คอมพิวเตอร์ระดับเซิร์ฟเวอร์"
+
+msgid "Handheld PC/PDA (clamshell)"
+msgstr "พีซี/PDA พกพา (ฝาพับ)"
+
+msgid "Palm-size PC/PDA"
+msgstr "พีซี/PDA ขนาดฝ่ามือ"
+
+msgid "Wearable computer (watch size)"
+msgstr "คอมพิวเตอร์สวมใส่ (ขนาดนาฬิกา)"
+
+msgid "Tablet"
+msgstr "แท็บเล็ต"
+
+msgid "Docking Station"
+msgstr "แท่นเชื่อมต่อ"
+
+msgid "All in One"
+msgstr "ออลอินวัน"
+
+msgid "Blade Server"
+msgstr "เบลดเซิร์ฟเวอร์"
+
+msgid "Convertible"
+msgstr "โน้ตบุ๊กพับได้"
+
+msgid "Detachable"
+msgstr "โน้ตบุ๊กถอดจอได้"
+
+msgid "IoT Gateway"
+msgstr "เกตเวย์ IoT"
+
+msgid "Mini PC"
+msgstr "มินิพีซี"
+
+msgid "Stick PC"
+msgstr "สติ๊กพีซี"
+
+msgid "Generic Watch"
+msgstr "นาฬิกาข้อมือทั่วไป"
+
+msgid "Sports Watch"
+msgstr "นาฬิกากีฬา"
+
+msgid "Smartwatch"
+msgstr "สมาร์ตวอตช์"
+
+msgid "Generic Clock"
+msgstr "นาฬิกาทั่วไป"
+
+msgid "Generic Display"
+msgstr "จอแสดงผลทั่วไป"
+
+msgid "Generic Remote Control"
+msgstr "รีโมตคอนโทรลทั่วไป"
+
+msgid "Generic Eye-glasses"
+msgstr "แว่นตาทั่วไป"
+
+msgid "Generic Tag"
+msgstr "แท็กทั่วไป"
+
+msgid "Generic Keyring"
+msgstr "พวงกุญแจทั่วไป"
+
+msgid "Generic Media Player"
+msgstr "เครื่องเล่นสื่อทั่วไป"
+
+msgid "Generic Barcode Scanner"
+msgstr "เครื่องอ่านบาร์โค้ดทั่วไป"
+
+msgid "Generic Thermometer"
+msgstr "เครื่องวัดอุณหภูมิทั่วไป"
+
+msgid "Ear Thermometer"
+msgstr "เครื่องวัดอุณหภูมิทางหู"
+
+msgid "Generic Heart Rate Sensor"
+msgstr "เครื่องวัดอัตราการเต้นของหัวใจทั่วไป"
+
+msgid "Heart Rate Belt"
+msgstr "สายคาดวัดอัตราการเต้นของหัวใจ"
+
+msgid "Generic Blood Pressure"
+msgstr "เครื่องวัดความดันโลหิตทั่วไป"
+
+msgid "Arm Blood Pressure"
+msgstr "เครื่องวัดความดันโลหิตที่ต้นแขน"
+
+msgid "Wrist Blood Pressure"
+msgstr "เครื่องวัดความดันโลหิตที่ข้อมือ"
+
+msgid "Generic Human Interface Device"
+msgstr "อุปกรณ์ป้อนข้อมูลทั่วไป"
+
+msgid "Mouse"
+msgstr "เมาส์"
+
+msgid "Joystick"
+msgstr "จอยสติ๊ก"
+
+msgid "Gamepad"
+msgstr "เกมแพด"
+
+msgid "Digitizer Tablet"
+msgstr "แผ่นกระดานดิจิทัล"
+
+msgid "Card Reader"
+msgstr "เครื่องอ่านบัตร"
+
+msgid "Digital Pen"
+msgstr "ปากกาดิจิทัล"
+
+msgid "Barcode Scanner"
+msgstr "เครื่องอ่านบาร์โค้ด"
+
+msgid "Touchpad"
+msgstr "ทัชแพด"
+
+msgid "Presentation Remote"
+msgstr "รีโมตนำเสนองาน"
+
+msgid "Generic Glucose Meter"
+msgstr "เครื่องวัดน้ำตาลในเลือดทั่วไป"
+
+msgid "Generic Running Walking Sensor"
+msgstr "เซนเซอร์เดินวิ่งทั่วไป"
+
+msgid "In-Shoe Running Walking Sensor"
+msgstr "เซนเซอร์เดินวิ่งแบบใส่ในรองเท้า"
+
+msgid "On-Shoe Running Walking Sensor"
+msgstr "เซนเซอร์เดินวิ่งแบบติดบนรองเท้า"
+
+msgid "On-Hip Running Walking Sensor"
+msgstr "เซนเซอร์เดินวิ่งแบบติดสะโพก"
+
+msgid "Generic Cycling"
+msgstr "อุปกรณ์จักรยานทั่วไป"
+
+msgid "Cycling Computer"
+msgstr "ไมล์จักรยาน"
+
+msgid "Speed Sensor"
+msgstr "เซนเซอร์วัดความเร็ว"
+
+msgid "Cadence Sensor"
+msgstr "เซนเซอร์วัดรอบขา"
+
+msgid "Power Sensor"
+msgstr "เซนเซอร์วัดกำลัง"
+
+msgid "Speed and Cadence Sensor"
+msgstr "เซนเซอร์วัดความเร็วและรอบขา"
+
+msgid "Generic Control Device"
+msgstr "อุปกรณ์ควบคุมทั่วไป"
+
+msgid "Switch"
+msgstr "สวิตช์"
+
+msgid "Multi-switch"
+msgstr "สวิตช์หลายปุ่ม"
+
+msgid "Button"
+msgstr "ปุ่ม"
+
+msgid "Slider"
+msgstr "ตัวเลื่อน"
+
+msgid "Rotary Switch"
+msgstr "สวิตช์หมุน"
+
+msgid "Touch Panel"
+msgstr "แผงสัมผัส"
+
+msgid "Single Switch"
+msgstr "สวิตช์เดี่ยว"
+
+msgid "Double Switch"
+msgstr "สวิตช์คู่"
+
+msgid "Triple Switch"
+msgstr "สวิตช์สามปุ่ม"
+
+msgid "Battery Switch"
+msgstr "สวิตช์ใช้แบตเตอรี่"
+
+msgid "Energy Harvesting Switch"
+msgstr "สวิตช์เก็บเกี่ยวพลังงาน"
+
+msgid "Push Button"
+msgstr "ปุ่มกด"
+
+msgid "Dial"
+msgstr "ปุ่มหมุน"
+
+msgid "Generic Network Device"
+msgstr "อุปกรณ์เครือข่ายทั่วไป"
+
+msgid "Access Point"
+msgstr "จุดเชื่อมต่อ"
+
+msgid "Mesh Device"
+msgstr "อุปกรณ์เมช"
+
+msgid "Mesh Network Proxy"
+msgstr "พร็อกซีเครือข่ายเมช"
+
+msgid "Generic Sensor"
+msgstr "เซนเซอร์ทั่วไป"
+
+msgid "Motion Sensor"
+msgstr "เซนเซอร์ตรวจจับความเคลื่อนไหว"
+
+msgid "Air quality Sensor"
+msgstr "เซนเซอร์วัดคุณภาพอากาศ"
+
+msgid "Temperature Sensor"
+msgstr "เซนเซอร์วัดอุณหภูมิ"
+
+msgid "Humidity Sensor"
+msgstr "เซนเซอร์วัดความชื้น"
+
+msgid "Leak Sensor"
+msgstr "เซนเซอร์ตรวจจับน้ำรั่ว"
+
+msgid "Smoke Sensor"
+msgstr "เซนเซอร์ตรวจจับควัน"
+
+msgid "Occupancy Sensor"
+msgstr "เซนเซอร์ตรวจจับคน"
+
+msgid "Contact Sensor"
+msgstr "เซนเซอร์แบบสัมผัส"
+
+msgid "Carbon Monoxide Sensor"
+msgstr "เซนเซอร์คาร์บอนมอนอกไซด์"
+
+msgid "Carbon Dioxide Sensor"
+msgstr "เซนเซอร์คาร์บอนไดออกไซด์"
+
+msgid "Ambient Light Sensor"
+msgstr "เซนเซอร์วัดแสงโดยรอบ"
+
+msgid "Energy Sensor"
+msgstr "เซนเซอร์วัดพลังงาน"
+
+msgid "Color Light Sensor"
+msgstr "เซนเซอร์วัดสีของแสง"
+
+msgid "Rain Sensor"
+msgstr "เซนเซอร์ตรวจจับฝน"
+
+msgid "Fire Sensor"
+msgstr "เซนเซอร์ตรวจจับไฟไหม้"
+
+msgid "Wind Sensor"
+msgstr "เซนเซอร์วัดลม"
+
+msgid "Proximity Sensor"
+msgstr "เซนเซอร์วัดระยะใกล้"
+
+msgid "Multi-Sensor"
+msgstr "เซนเซอร์หลายชนิด"
+
+msgid "Flush Mounted Sensor"
+msgstr "เซนเซอร์แบบฝัง"
+
+msgid "Ceiling Mounted Sensor"
+msgstr "เซนเซอร์ติดเพดาน"
+
+msgid "Wall Mounted Sensor"
+msgstr "เซนเซอร์ติดผนัง"
+
+msgid "Multisensor"
+msgstr "เซนเซอร์รวม"
+
+msgid "Energy Meter"
+msgstr "มาตรวัดพลังงาน"
+
+msgid "Flame Detector"
+msgstr "เครื่องตรวจจับเปลวไฟ"
+
+msgid "Vehicle Tire Pressure Sensor"
+msgstr "เซนเซอร์วัดลมยางรถ"
+
+msgid "Generic Light Fixtures"
+msgstr "โคมไฟทั่วไป"
+
+msgid "Wall Light"
+msgstr "ไฟติดผนัง"
+
+msgid "Ceiling Light"
+msgstr "ไฟเพดาน"
+
+msgid "Floor Light"
+msgstr "โคมไฟตั้งพื้น"
+
+msgid "Cabinet Light"
+msgstr "ไฟตู้"
+
+msgid "Desk Light"
+msgstr "โคมไฟตั้งโต๊ะ"
+
+msgid "Troffer Light"
+msgstr "โคมไฟฝังฝ้า"
+
+msgid "Pendant Light"
+msgstr "โคมไฟแขวน"
+
+msgid "In-ground Light"
+msgstr "ไฟฝังพื้น"
+
+msgid "Flood Light"
+msgstr "ไฟฟลัดไลต์"
+
+msgid "Underwater Light"
+msgstr "ไฟใต้น้ำ"
+
+msgid "Bollard with Light"
+msgstr "เสาเตี้ยติดไฟ"
+
+msgid "Pathway Light"
+msgstr "ไฟทางเดิน"
+
+msgid "Garden Light"
+msgstr "ไฟสวน"
+
+msgid "Pole-top Light"
+msgstr "ไฟหัวเสา"
+
+msgid "Spotlight"
+msgstr "ไฟสปอตไลต์"
+
+msgid "Linear Light"
+msgstr "ไฟเส้น"
+
+msgid "Street Light"
+msgstr "ไฟถนน"
+
+msgid "Shelves Light"
+msgstr "ไฟชั้นวางของ"
+
+msgid "Bay Light"
+msgstr "ไฟโรงงาน"
+
+msgid "Emergency Exit Light"
+msgstr "ไฟทางออกฉุกเฉิน"
+
+msgid "Light Controller"
+msgstr "ตัวควบคุมไฟ"
+
+msgid "Light Driver"
+msgstr "ตัวขับหลอดไฟ"
+
+msgid "Bulb"
+msgstr "หลอดไฟ"
+
+msgid "Low-bay Light"
+msgstr "ไฟโรงงานเพดานต่ำ"
+
+msgid "High-bay Light"
+msgstr "ไฟโรงงานเพดานสูง"
+
+msgid "Generic Fan"
+msgstr "พัดลมทั่วไป"
+
+msgid "Ceiling Fan"
+msgstr "พัดลมเพดาน"
+
+msgid "Axial Fan"
+msgstr "พัดลมแนวแกน"
+
+msgid "Exhaust Fan"
+msgstr "พัดลมดูดอากาศ"
+
+msgid "Pedestal Fan"
+msgstr "พัดลมตั้งพื้น"
+
+msgid "Desk Fan"
+msgstr "พัดลมตั้งโต๊ะ"
+
+msgid "Wall Fan"
+msgstr "พัดลมติดผนัง"
+
+msgid "Generic HVAC"
+msgstr "ระบบปรับอากาศทั่วไป"
+
+msgid "Thermostat"
+msgstr "ตัวควบคุมอุณหภูมิ"
+
+msgid "Humidifier"
+msgstr "เครื่องเพิ่มความชื้น"
+
+msgid "De-humidifier"
+msgstr "เครื่องลดความชื้น"
+
+msgid "Heater"
+msgstr "เครื่องทำความร้อน"
+
+msgid "Radiator"
+msgstr "หม้อน้ำทำความร้อน"
+
+msgid "Boiler"
+msgstr "หม้อต้มน้ำ"
+
+msgid "Heat Pump"
+msgstr "ปั๊มความร้อน"
+
+msgid "Infrared Heater"
+msgstr "เครื่องทำความร้อนอินฟราเรด"
+
+msgid "Radiant Panel Heater"
+msgstr "แผงแผ่ความร้อน"
+
+msgid "Fan Heater"
+msgstr "พัดลมทำความร้อน"
+
+msgid "Air Curtain"
+msgstr "ม่านอากาศ"
+
+msgid "Generic Air Conditioning"
+msgstr "เครื่องปรับอากาศทั่วไป"
+
+msgid "Generic Humidifier"
+msgstr "เครื่องเพิ่มความชื้นทั่วไป"
+
+msgid "Generic Heating"
+msgstr "เครื่องทำความร้อนทั่วไป"
+
+msgid "Generic Access Control"
+msgstr "อุปกรณ์ควบคุมการเข้าออกทั่วไป"
+
+msgid "Access Door"
+msgstr "ประตูเข้าออก"
+
+msgid "Garage Door"
+msgstr "ประตูโรงรถ"
+
+msgid "Emergency Exit Door"
+msgstr "ประตูทางออกฉุกเฉิน"
+
+msgid "Access Lock"
+msgstr "ล็อกทางเข้าออก"
+
+msgid "Elevator"
+msgstr "ลิฟต์"
+
+msgid "Window"
+msgstr "หน้าต่าง"
+
+msgid "Entrance Gate"
+msgstr "ประตูรั้ว"
+
+msgid "Door Lock"
+msgstr "ล็อกประตู"
+
+msgid "Locker"
+msgstr "ตู้ล็อกเกอร์"
+
+msgid "Generic Motorized Device"
+msgstr "อุปกรณ์ขับด้วยมอเตอร์ทั่วไป"
+
+msgid "Motorized Gate"
+msgstr "ประตูรั้วไฟฟ้า"
+
+msgid "Awning"
+msgstr "กันสาด"
+
+msgid "Blinds or Shades"
+msgstr "มู่ลี่หรือม่านบังแสง"
+
+msgid "Curtains"
+msgstr "ผ้าม่าน"
+
+msgid "Screen"
+msgstr "ฉาก"
+
+msgid "Generic Power Device"
+msgstr "อุปกรณ์ไฟฟ้าทั่วไป"
+
+msgid "Power Outlet"
+msgstr "เต้ารับไฟฟ้า"
+
+msgid "Power Strip"
+msgstr "ปลั๊กพ่วง"
+
+msgid "Plug"
+msgstr "ปลั๊กไฟ"
+
+msgid "Power Supply"
+msgstr "แหล่งจ่ายไฟ"
+
+msgid "LED Driver"
+msgstr "ตัวขับ LED"
+
+msgid "Fluorescent Lamp Gear"
+msgstr "บัลลาสต์หลอดฟลูออเรสเซนต์"
+
+msgid "HID Lamp Gear"
+msgstr "บัลลาสต์หลอด HID"
+
+msgid "Charge Case"
+msgstr "กล่องชาร์จ"
+
+msgid "Power Bank"
+msgstr "แบตเตอรี่สำรอง"
+
+msgid "Generic Light Source"
+msgstr "แหล่งกำเนิดแสงทั่วไป"
+
+msgid "Incandescent Light Bulb"
+msgstr "หลอดไส้"
+
+msgid "LED Lamp"
+msgstr "หลอด LED"
+
+msgid "HID Lamp"
+msgstr "หลอด HID"
+
+msgid "Fluorescent Lamp"
+msgstr "หลอดฟลูออเรสเซนต์"
+
+msgid "LED Array"
+msgstr "แผง LED"
+
+msgid "Multi-Color LED Array"
+msgstr "แผง LED หลายสี"
+
+msgid "Low voltage halogen"
+msgstr "หลอดฮาโลเจนแรงดันต่ำ"
+
+msgid "Organic light emitting diode (OLED)"
+msgstr "ไดโอดเปล่งแสงอินทรีย์ (OLED)"
+
+msgid "Generic Window Covering"
+msgstr "อุปกรณ์บังหน้าต่างทั่วไป"
+
+msgid "Window Shades"
+msgstr "ม่านบังแสงหน้าต่าง"
+
+msgid "Window Blinds"
+msgstr "มู่ลี่หน้าต่าง"
+
+msgid "Window Awning"
+msgstr "กันสาดหน้าต่าง"
+
+msgid "Window Curtain"
+msgstr "ผ้าม่านหน้าต่าง"
+
+msgid "Exterior Shutter"
+msgstr "บานเกล็ดภายนอก"
+
+msgid "Exterior Screen"
+msgstr "ฉากภายนอก"
+
+msgid "Generic Audio Sink"
+msgstr "ปลายทางเสียงทั่วไป"
+
+msgid "Standalone Speaker"
+msgstr "ลำโพงเดี่ยว"
+
+msgid "Soundbar"
+msgstr "ซาวด์บาร์"
+
+msgid "Bookshelf Speaker"
+msgstr "ลำโพงวางหิ้ง"
+
+msgid "Standmounted Speaker"
+msgstr "ลำโพงตั้งขา"
+
+msgid "Speakerphone"
+msgstr "สปีกเกอร์โฟน"
+
+msgid "Generic Audio Source"
+msgstr "แหล่งเสียงทั่วไป"
+
+msgid "Alarm"
+msgstr "นาฬิกาปลุก"
+
+msgid "Bell"
+msgstr "กระดิ่ง"
+
+msgid "Horn"
+msgstr "แตร"
+
+msgid "Broadcasting Device"
+msgstr "อุปกรณ์กระจายเสียง"
+
+msgid "Service Desk"
+msgstr "โต๊ะบริการ"
+
+msgid "Kiosk"
+msgstr "ตู้คีออสก์"
+
+msgid "Broadcasting Room"
+msgstr "ห้องกระจายเสียง"
+
+msgid "Auditorium"
+msgstr "หอประชุม"
+
+msgid "Generic Motorized Vehicle"
+msgstr "ยานยนต์ทั่วไป"
+
+msgid "Car"
+msgstr "รถยนต์"
+
+msgid "Large Goods Vehicle"
+msgstr "รถบรรทุกขนาดใหญ่"
+
+msgid "2-Wheeled Vehicle"
+msgstr "รถสองล้อ"
+
+msgid "Motorbike"
+msgstr "รถจักรยานยนต์"
+
+msgid "Scooter"
+msgstr "สกูตเตอร์"
+
+msgid "Moped"
+msgstr "โมเพ็ด"
+
+msgid "3-Wheeled Vehicle"
+msgstr "รถสามล้อ"
+
+msgid "Light Vehicle"
+msgstr "ยานพาหนะขนาดเบา"
+
+msgid "Quad Bike"
+msgstr "รถเอทีวี"
+
+msgid "Minibus"
+msgstr "รถมินิบัส"
+
+msgid "Bus"
+msgstr "รถบัส"
+
+msgid "Trolley"
+msgstr "รถราง"
+
+msgid "Agricultural Vehicle"
+msgstr "ยานพาหนะการเกษตร"
+
+msgid "Camper / Caravan"
+msgstr "รถบ้าน/รถพ่วง"
+
+msgid "Recreational Vehicle / Motor Home"
+msgstr "รถนันทนาการ/รถบ้าน"
+
+msgid "Generic Domestic Appliance"
+msgstr "เครื่องใช้ไฟฟ้าในบ้านทั่วไป"
+
+msgid "Refrigerator"
+msgstr "ตู้เย็น"
+
+msgid "Freezer"
+msgstr "ตู้แช่แข็ง"
+
+msgid "Oven"
+msgstr "เตาอบ"
+
+msgid "Microwave"
+msgstr "เตาไมโครเวฟ"
+
+msgid "Toaster"
+msgstr "เครื่องปิ้งขนมปัง"
+
+msgid "Washing Machine"
+msgstr "เครื่องซักผ้า"
+
+msgid "Dryer"
+msgstr "เครื่องอบผ้า"
+
+msgid "Coffee maker"
+msgstr "เครื่องชงกาแฟ"
+
+msgid "Clothes iron"
+msgstr "เตารีด"
+
+msgid "Curling iron"
+msgstr "เครื่องม้วนผม"
+
+msgid "Hair dryer"
+msgstr "เครื่องเป่าผม"
+
+msgid "Vacuum cleaner"
+msgstr "เครื่องดูดฝุ่น"
+
+msgid "Robotic vacuum cleaner"
+msgstr "หุ่นยนต์ดูดฝุ่น"
+
+msgid "Rice cooker"
+msgstr "หม้อหุงข้าว"
+
+msgid "Clothes steamer"
+msgstr "เครื่องรีดไอน้ำ"
+
+msgid "Generic Wearable Audio Device"
+msgstr "อุปกรณ์เสียงแบบสวมใส่ทั่วไป"
+
+msgid "Earbud"
+msgstr "หูฟังเอียร์บัด"
+
+msgid "Neck Band"
+msgstr "หูฟังคล้องคอ"
+
+msgid "Generic Aircraft"
+msgstr "อากาศยานทั่วไป"
+
+msgid "Light Aircraft"
+msgstr "อากาศยานขนาดเบา"
+
+msgid "Microlight"
+msgstr "เครื่องบินเบาพิเศษ"
+
+msgid "Paraglider"
+msgstr "พาราไกลเดอร์"
+
+msgid "Large Passenger Aircraft"
+msgstr "เครื่องบินโดยสารขนาดใหญ่"
+
+msgid "Generic AV Equipment"
+msgstr "อุปกรณ์ภาพและเสียงทั่วไป"
+
+msgid "Amplifier"
+msgstr "เครื่องขยายเสียง"
+
+msgid "Receiver"
+msgstr "เครื่องรับสัญญาณ"
+
+msgid "Radio"
+msgstr "วิทยุ"
+
+msgid "Tuner"
+msgstr "จูนเนอร์"
+
+msgid "Turntable"
+msgstr "เครื่องเล่นแผ่นเสียง"
+
+msgid "CD Player"
+msgstr "เครื่องเล่นซีดี"
+
+msgid "DVD Player"
+msgstr "เครื่องเล่นดีวีดี"
+
+msgid "Bluray Player"
+msgstr "เครื่องเล่นบลูเรย์"
+
+msgid "Optical Disc Player"
+msgstr "เครื่องเล่นแผ่นออปติคัล"
+
+msgid "Set-Top Box"
+msgstr "กล่องรับสัญญาณ"
+
+msgid "Generic Display Equipment"
+msgstr "อุปกรณ์แสดงผลทั่วไป"
+
+msgid "Television"
+msgstr "โทรทัศน์"
+
+msgid "Monitor"
+msgstr "จอภาพ"
+
+msgid "Projector"
+msgstr "เครื่องฉายภาพ"
+
+msgid "Generic Hearing aid"
+msgstr "เครื่องช่วยฟังทั่วไป"
+
+msgid "In-ear hearing aid"
+msgstr "เครื่องช่วยฟังแบบใส่ในหู"
+
+msgid "Behind-ear hearing aid"
+msgstr "เครื่องช่วยฟังแบบทัดหลังหู"
+
+msgid "Cochlear Implant"
+msgstr "ประสาทหูเทียม"
+
+msgid "Generic Gaming"
+msgstr "อุปกรณ์เล่นเกมทั่วไป"
+
+msgid "Home Video Game Console"
+msgstr "เครื่องเล่นเกมในบ้าน"
+
+msgid "Portable handheld console"
+msgstr "เครื่องเล่นเกมพกพา"
+
+msgid "Generic Signage"
+msgstr "ป้ายทั่วไป"
+
+msgid "Digital Signage"
+msgstr "ป้ายดิจิทัล"
+
+msgid "Electronic Label"
+msgstr "ฉลากอิเล็กทรอนิกส์"
+
+msgid "Generic Pulse Oximeter"
+msgstr "เครื่องวัดออกซิเจนในเลือดทั่วไป"
+
+msgid "Fingertip Pulse Oximeter"
+msgstr "เครื่องวัดออกซิเจนในเลือดที่ปลายนิ้ว"
+
+msgid "Wrist Worn Pulse Oximeter"
+msgstr "เครื่องวัดออกซิเจนในเลือดที่ข้อมือ"
+
+msgid "Generic Weight Scale"
+msgstr "เครื่องชั่งน้ำหนักทั่วไป"
+
+msgid "Generic Personal Mobility Device"
+msgstr "อุปกรณ์ช่วยการเคลื่อนที่ทั่วไป"
+
+msgid "Powered Wheelchair"
+msgstr "รถเข็นไฟฟ้า"
+
+msgid "Mobility Scooter"
+msgstr "สกูตเตอร์ช่วยเดินทาง"
+
+msgid "Generic Continuous Glucose Monitor"
+msgstr "เครื่องวัดน้ำตาลต่อเนื่องทั่วไป"
+
+msgid "Generic Insulin Pump"
+msgstr "เครื่องปั๊มอินซูลินทั่วไป"
+
+msgid "Insulin Pump, durable pump"
+msgstr "เครื่องปั๊มอินซูลินแบบใช้ซ้ำ"
+
+msgid "Insulin Pump, patch pump"
+msgstr "เครื่องปั๊มอินซูลินแบบแปะ"
+
+msgid "Insulin Pen"
+msgstr "ปากกาฉีดอินซูลิน"
+
+msgid "Generic Medication Delivery"
+msgstr "อุปกรณ์ให้ยาทั่วไป"
+
+msgid "Generic Spirometer"
+msgstr "เครื่องวัดปริมาตรปอดทั่วไป"
+
+msgid "Handheld Spirometer"
+msgstr "เครื่องวัดปริมาตรปอดแบบพกพา"
+
+msgid "Generic Outdoor Sports Activity"
+msgstr "อุปกรณ์กีฬากลางแจ้งทั่วไป"
+
+msgid "Location Display"
+msgstr "จอแสดงตำแหน่ง"
+
+msgid "Location and Navigation Display"
+msgstr "จอแสดงตำแหน่งและนำทาง"
+
+msgid "Location Pod"
+msgstr "อุปกรณ์บอกตำแหน่ง"
+
+msgid "Location and Navigation Pod"
+msgstr "อุปกรณ์บอกตำแหน่งและนำทาง"
+
+msgid "Serial Port"
+msgstr "พอร์ตอนุกรม"
+
+msgid "LAN Access Using PPP"
+msgstr "เข้าใช้ LAN ผ่าน PPP"
+
+msgid "Dialup Networking (DUN)"
+msgstr "เครือข่ายแบบโทรเข้า (DUN)"
+
+msgid "OBEX Object Push"
+msgstr "ส่งแฟ้มแบบ OBEX"
+
+msgid "OBEX File Transfer"
+msgstr "ถ่ายโอนแฟ้มแบบ OBEX"
+
+msgid "Cordless Telephony"
+msgstr "โทรศัพท์ไร้สาย"
+
+msgid "Audio Source"
+msgstr "แหล่งเสียง"
+
+msgid "Audio Sink"
+msgstr "ปลายทางเสียง"
+
+msgid "Remote Control Target"
+msgstr "เป้าหมายรีโมตคอนโทรล"
+
+msgid "Advanced Audio"
+msgstr "เสียงขั้นสูง"
+
+msgid "Remote Control"
+msgstr "รีโมตคอนโทรล"
+
+msgid "Video Conferencing"
+msgstr "ประชุมทางวิดีโอ"
+
+msgid "Intercom"
+msgstr "อินเตอร์คอม"
+
+msgid "Fax"
+msgstr "โทรสาร"
+
+msgid "Headset Audio Gateway"
+msgstr "เกตเวย์เสียงสำหรับชุดหูฟัง"
+
+msgid "Network Access Point"
+msgstr "จุดเชื่อมต่อเครือข่าย"
+
+msgid "Group Network"
+msgstr "เครือข่ายกลุ่ม"
+
+msgid "Handsfree Audio Gateway"
+msgstr "เกตเวย์เสียงสำหรับแฮนด์ฟรี"
+
+msgid "Basic Printing (BPP)"
+msgstr "การพิมพ์พื้นฐาน (BPP)"
+
+msgid "Printing Status (BPP)"
+msgstr "สถานะการพิมพ์ (BPP)"
+
+msgid "Human Interface Device Service (HID)"
+msgstr "บริการอุปกรณ์ป้อนข้อมูล (HID)"
+
+msgid "Audio/Video"
+msgstr "เสียง/วิดีโอ"
+
+msgid "SIM Access (SAP)"
+msgstr "เข้าใช้ซิม (SAP)"
+
+msgid "Phonebook Access (PBAP) - PCE"
+msgstr "เข้าใช้สมุดโทรศัพท์ (PBAP) - PCE"
+
+msgid "Phonebook Access (PBAP) - PSE"
+msgstr "เข้าใช้สมุดโทรศัพท์ (PBAP) - PSE"
+
+msgid "Phonebook Access (PBAP)"
+msgstr "เข้าใช้สมุดโทรศัพท์ (PBAP)"
+
+msgid "Message Access Server"
+msgstr "เซิร์ฟเวอร์เข้าใช้ข้อความ"
+
+msgid "Message Notification Server"
+msgstr "เซิร์ฟเวอร์แจ้งเตือนข้อความ"
+
+msgid "Message Access Profile (MAP)"
+msgstr "โพรไฟล์เข้าใช้ข้อความ (MAP)"
+
+msgid "GNSS Server"
+msgstr "เซิร์ฟเวอร์ GNSS"
+
+msgid "3D Display"
+msgstr "จอภาพสามมิติ"
+
+msgid "3D Glasses"
+msgstr "แว่นตาสามมิติ"
+
+msgid "3D Synchronization (3DSP)"
+msgstr "ประสานภาพสามมิติ (3DSP)"
+
+msgid "PnP Information"
+msgstr "ข้อมูล PnP"
+
+msgid "Generic Networking"
+msgstr "เครือข่ายทั่วไป"
+
+msgid "Generic FileTransfer"
+msgstr "ถ่ายโอนแฟ้มทั่วไป"
+
+msgid "Generic Audio"
+msgstr "เสียงทั่วไป"
+
+msgid "Generic Telephony"
+msgstr "โทรศัพท์ทั่วไป"
+
+msgid "Video Source"
+msgstr "แหล่งวิดีโอ"
+
+msgid "Video Sink"
+msgstr "ปลายทางวิดีโอ"
+
+msgid "Video Distribution"
+msgstr "กระจายวิดีโอ"
+
+msgid "HDP Source"
+msgstr "แหล่ง HDP"
+
+msgid "HDP Sink"
+msgstr "ปลายทาง HDP"
+
+msgid "Generic Access"
+msgstr "การเข้าใช้ทั่วไป"
+
+msgid "Generic Attribute"
+msgstr "แอตทริบิวต์ทั่วไป"
+
+msgid "Immediate Alert"
+msgstr "แจ้งเตือนทันที"
+
+msgid "Link Loss"
+msgstr "สัญญาณขาดหาย"
+
+msgid "Tx Power"
+msgstr "กำลังส่ง"
+
+msgid "Current Time Service"
+msgstr "บริการเวลาปัจจุบัน"
+
+msgid "Reference Time Update Service"
+msgstr "บริการปรับเวลาอ้างอิง"
+
+msgid "Next DST Change Service"
+msgstr "บริการแจ้งการเปลี่ยนเวลาออมแสง"
+
+msgid "Glucose"
+msgstr "น้ำตาลในเลือด"
+
+msgid "Health Thermometer"
+msgstr "เครื่องวัดอุณหภูมิร่างกาย"
+
+msgid "Device Information"
+msgstr "ข้อมูลอุปกรณ์"
+
+msgid "Heart Rate"
+msgstr "อัตราการเต้นของหัวใจ"
+
+msgid "Phone Alert Status Service"
+msgstr "บริการสถานะแจ้งเตือนของโทรศัพท์"
+
+msgid "Battery Service"
+msgstr "บริการแบตเตอรี่"
+
+msgid "Blood Pressure"
+msgstr "ความดันโลหิต"
+
+msgid "Alert Notification Service"
+msgstr "บริการแจ้งเตือน"
+
+msgid "Human Interface Device"
+msgstr "อุปกรณ์ป้อนข้อมูล"
+
+msgid "Scan Parameters"
+msgstr "พารามิเตอร์การสแกน"
+
+msgid "Running Speed and Cadence"
+msgstr "ความเร็วและรอบขาในการวิ่ง"
+
+msgid "Automation IO"
+msgstr "รับส่งสัญญาณอัตโนมัติ"
+
+msgid "Cycling Speed and Cadence"
+msgstr "ความเร็วและรอบขาจักรยาน"
+
+msgid "Cycling Power"
+msgstr "กำลังปั่นจักรยาน"
+
+msgid "Location and Navigation"
+msgstr "ตำแหน่งและการนำทาง"
+
+msgid "Environmental Sensing"
+msgstr "ตรวจวัดสภาพแวดล้อม"
+
+msgid "Body Composition"
+msgstr "องค์ประกอบร่างกาย"
+
+msgid "User Data"
+msgstr "ข้อมูลผู้ใช้"
+
+msgid "Weight Scale"
+msgstr "เครื่องชั่งน้ำหนัก"
+
+msgid "Bond Management"
+msgstr "จัดการการจับคู่"
+
+msgid "Continuous Glucose Monitoring"
+msgstr "วัดน้ำตาลในเลือดต่อเนื่อง"
+
+msgid "Internet Protocol Support"
+msgstr "การรองรับโพรโทคอลอินเทอร์เน็ต"
+
+msgid "Indoor Positioning"
+msgstr "ระบุตำแหน่งในอาคาร"
+
+msgid "Pulse Oximeter"
+msgstr "เครื่องวัดออกซิเจนในเลือด"
+
+msgid "HTTP Proxy"
+msgstr "พร็อกซี HTTP"
+
+msgid "Transport Discovery"
+msgstr "ค้นหาช่องทางขนส่ง"
+
+msgid "Object Transfer"
+msgstr "ถ่ายโอนออบเจกต์"
+
+msgid "Primary Service"
+msgstr "บริการหลัก"
+
+msgid "Secondary Service"
+msgstr "บริการรอง"
+
+msgid "Device Name"
+msgstr "ชื่ออุปกรณ์"
+
+msgid "Appearance"
+msgstr "รูปปรากฏ"
+
+msgid "Service Changed"
+msgstr "บริการมีการเปลี่ยนแปลง"
+
+msgid "System ID"
+msgstr "รหัสระบบ"
+
+msgid "Model Number String"
+msgstr "หมายเลขรุ่น"
+
+msgid "Serial Number String"
+msgstr "หมายเลขเครื่อง"
+
+msgid "Firmware Revision String"
+msgstr "รุ่นเฟิร์มแวร์"
+
+msgid "Hardware Revision String"
+msgstr "รุ่นฮาร์ดแวร์"
+
+msgid "Software Revision String"
+msgstr "รุ่นซอฟต์แวร์"
+
+msgid "Manufacturer Name String"
+msgstr "ชื่อผู้ผลิต"
+
+msgid "PnP ID"
+msgstr "รหัส PnP"
+
+msgid "Audio and input profiles"
+msgstr "โพรไฟล์เสียงและการป้อนข้อมูล"
+
+msgid "Proprietary"
+msgstr "เฉพาะผู้ผลิต"
+
+msgid "yes"
+msgstr "ใช่"
+
+msgid "no"
+msgstr "ไม่ใช่"
+
+msgid "<big>Select row(s) and use <i>Control + C</i> to copy</big>"
+msgstr "<big>เลือกแถวแล้วกด <i>Control + C</i> เพื่อคัดลอก</big>"
+
+msgid "_Info"
+msgstr "_ข้อมูล"
+
+msgid "Show device information"
+msgstr "แสดงข้อมูลอุปกรณ์"
+
+msgid "Send _note"
+msgstr "ส่ง_ข้อความ"
+
+msgid "Send a text note"
+msgstr "ส่งข้อความตัวอักษร"
+
+#, python-format
+msgid "Failed to change profile to %s"
+msgstr "เปลี่ยนโพรไฟล์เป็น %s ไม่สำเร็จ"
+
+msgid "Audio Profile"
+msgstr "โพรไฟล์เสียง"
+
+msgid "Select audio profile for PulseAudio"
+msgstr "เลือกโพรไฟล์เสียงสำหรับ PulseAudio"
+
+msgid "Unspecified"
+msgstr "ไม่ได้ระบุ"
+
+msgid ""
+"Tries to auto-connect to configurable services on start and every 60 "
+"seconds."
+msgstr ""
+"พยายามเชื่อมต่อบริการที่ตั้งค่าได้โดยอัตโนมัติเมื่อเริ่มทำงานและทุก 60 "
+"วินาที"
+
+#, python-format
+msgid "Automatically connected to %(service)s on %(device)s"
+msgstr "เชื่อมต่อกับ %(service)s บน %(device)s โดยอัตโนมัติแล้ว"
+
+msgid ""
+"Shows desktop notifications when devices get connected or disconnected."
+msgstr "แสดงการแจ้งเตือนบนเดสก์ท็อปเมื่ออุปกรณ์เชื่อมต่อหรือตัดการเชื่อมต่อ"
+
+msgid "Disconnected"
+msgstr "ตัดการเชื่อมต่อแล้ว"
+
+msgid "Connected:"
+msgstr "เชื่อมต่อแล้ว:"
+
+msgid "Not Connected"
+msgstr "ไม่ได้เชื่อมต่อ"
+
+msgid ""
+"No usage statistics are available yet. Try establishing a connection first "
+"and then check this page."
+msgstr "ยังไม่มีสถิติการใช้งาน ลองเชื่อมต่อก่อนแล้วกลับมาดูหน้านี้อีกครั้ง"
+
+msgid "day"
+msgid_plural "days"
+msgstr[0] "วัน"
+
+msgid "hour"
+msgid_plural "hours"
+msgstr[0] "ชั่วโมง"
+
+msgid "minute"
+msgid_plural "minutes"
+msgstr[0] "นาที"
+
+#, python-format
+msgid "%d %s %d %s and %d %s"
+msgstr "%d %s %d %s และ %d %s"
+
+msgid "Are you sure you want to reset the counter?"
+msgstr "ต้องการล้างตัวนับหรือไม่?"
+
+msgid ""
+"Allows you to monitor your (mobile broadband) network traffic usage. Useful "
+"for limited data access plans. This plugin tracks every device separately."
+msgstr ""
+"ใช้ติดตามปริมาณการใช้เครือข่าย (อินเทอร์เน็ตมือถือ) "
+"เหมาะกับแพ็กเกจที่จำกัดปริมาณข้อมูล ปลั๊กอินนี้ติดตามแต่ละอุปกรณ์แยกกัน"
+
+msgid "Network _Usage"
+msgstr "_การใช้เครือข่าย"
+
+msgid "Shows network traffic usage"
+msgstr "แสดงปริมาณการใช้เครือข่าย"
+
+msgid "Force symbolic status icons"
+msgstr "บังคับใช้ไอคอนสถานะแบบสัญลักษณ์"
+
+msgid ""
+"When enabled this will force the use of a symbolic version of the blueman "
+"statusicon"
+msgstr "เมื่อเปิดใช้ จะบังคับใช้ไอคอนสถานะของ blueman แบบสัญลักษณ์"
+
+msgid "Bluetooth Enabled"
+msgstr "เปิดบลูทูธแล้ว"
+
+msgid "Manages local network services, like NAP bridges"
+msgstr "จัดการบริการเครือข่ายในเครื่อง เช่น บริดจ์ NAP"
+
+msgid ""
+"Provides support for Dial Up Networking (DUN) with ModemManager and "
+"NetworkManager"
+msgstr "รองรับเครือข่ายแบบโทรเข้า (DUN) ผ่าน ModemManager และ NetworkManager"
+
+msgid ""
+"Provides a menu item that contains last used connections for quick access"
+msgstr "เพิ่มรายการในเมนูที่แสดงการเชื่อมต่อล่าสุด เพื่อเรียกใช้ได้เร็ว"
+
+msgid "Maximum items"
+msgstr "จำนวนรายการสูงสุด"
+
+msgid "The maximum number of items recent connections menu will display."
+msgstr "จำนวนรายการสูงสุดในเมนูการเชื่อมต่อล่าสุด"
+
+#, python-format
+msgid "Connected to %s"
+msgstr "เชื่อมต่อกับ %s แล้ว"
+
+msgid "Failed to connect"
+msgstr "เชื่อมต่อไม่สำเร็จ"
+
+#, python-format
+msgid "%(service)s on %(device)s"
+msgstr "%(service)s บน %(device)s"
+
+msgid "Adapter for this connection is not available"
+msgstr "ไม่มีอะแดปเตอร์สำหรับการเชื่อมต่อนี้"
+
+msgid "Reconnect to…"
+msgstr "เชื่อมต่ออีกครั้งกับ…"
+
+msgid ""
+"Provides support for Personal Area Networking (PAN) introduced in "
+"NetworkManager 0.8"
+msgstr "รองรับเครือข่ายส่วนบุคคล (PAN) ที่มีตั้งแต่ NetworkManager 0.8"
+
+msgid "Provides DBus API for other Blueman components"
+msgstr "ให้บริการ DBus API แก่ส่วนอื่นของ Blueman"
+
+msgid "Incoming file over Bluetooth"
+msgstr "มีแฟ้มส่งเข้ามาทางบลูทูธ"
+
+#, python-format
+msgid "Incoming file %(0)s from %(1)s"
+msgstr "มีแฟ้ม %(0)s ส่งมาจาก %(1)s"
+
+msgid "Reject"
+msgstr "ไม่รับ"
+
+msgid "Receiving file"
+msgstr "กำลังรับแฟ้ม"
+
+#, python-format
+msgid "Receiving file %(0)s from %(1)s"
+msgstr "กำลังรับแฟ้ม %(0)s จาก %(1)s"
+
+msgid "Provides OBEX file transfer capabilities"
+msgstr "ให้บริการถ่ายโอนแฟ้มแบบ OBEX"
+
+msgid "Configured directory for incoming files does not exist"
+msgstr "ไม่มีไดเรกทอรีที่ตั้งไว้สำหรับรับแฟ้ม"
+
+#, python-format
+msgid ""
+"Please make sure that directory \"<b>%s</b>\" exists or configure it with "
+"blueman-services. Until then the default \"%s\" will be used"
+msgstr ""
+"กรุณาตรวจสอบว่ามีไดเรกทอรี \"<b>%s</b>\" หรือตั้งค่าใหม่ใน blueman-services "
+"ระหว่างนี้จะใช้ค่าปริยาย \"%s\""
+
+msgid "File received"
+msgstr "ได้รับแฟ้มแล้ว"
+
+#, python-format
+msgid "File %(0)s from %(1)s successfully received"
+msgstr "ได้รับแฟ้ม %(0)s จาก %(1)s เรียบร้อยแล้ว"
+
+msgid "Open"
+msgstr "เปิด"
+
+msgid "Transfer failed"
+msgstr "ถ่ายโอนไม่สำเร็จ"
+
+#, python-format
+msgid "Transfer of file %(0)s failed"
+msgstr "ถ่ายโอนแฟ้ม %(0)s ไม่สำเร็จ"
+
+msgid "Files received"
+msgstr "ได้รับแฟ้มแล้ว"
+
+#, python-format
+msgid "Received %(files)d file in the background"
+msgid_plural "Received %(files)d files in the background"
+msgstr[0] "ได้รับแฟ้ม %(files)d แฟ้มอยู่เบื้องหลัง"
+
+msgid "Open Location"
+msgstr "เปิดตำแหน่งที่เก็บ"
+
+#, python-format
+msgid "Received %(files)d more file in the background"
+msgid_plural "Received %(files)d more files in the background"
+msgstr[0] "ได้รับแฟ้มเพิ่มอีก %(files)d แฟ้มอยู่เบื้องหลัง"
+
+msgid ""
+"Switches Bluetooth killswitch status to match Bluetooth power state. Allows "
+"turning Bluetooth back on from an icon that shows its status; provided it "
+"isn't unplugged by the system, or physically."
+msgstr ""
+"ปรับสวิตช์ตัดสัญญาณบลูทูธให้ตรงกับสถานะการเปิดบลูทูธ "
+"ทำให้เปิดบลูทูธกลับมาได้จากไอคอนแสดงสถานะ "
+"ถ้าอุปกรณ์ไม่ได้ถูกถอดออกโดยระบบหรือด้วยมือ"
+
+msgid "Adds standard menu items to the status icon menu"
+msgstr "เพิ่มรายการเมนูมาตรฐานลงในเมนูของไอคอนสถานะ"
+
+msgid "Toggle the manager on clicking the system tray icon"
+msgstr "เปิดหรือซ่อนตัวจัดการเมื่อคลิกไอคอนในถาดระบบ"
+
+msgid ""
+"Clicking the system tray icon will toggle the manager instead of focusing on"
+" it."
+msgstr "เมื่อคลิกไอคอนในถาดระบบ จะเปิดหรือซ่อนตัวจัดการแทนการโฟกัส"
+
+msgid "Send _Files to Device"
+msgstr "_ส่งแฟ้มไปยังอุปกรณ์"
+
+msgid "_Devices"
+msgstr "อุ_ปกรณ์"
+
+msgid "Adap_ters"
+msgstr "_อะแดปเตอร์"
+
+msgid "applet"
+msgstr "แอปเพล็ต"
+
+msgid "Provides passkey, authentication services for BlueZ daemon"
+msgstr "ให้บริการรหัสผ่านและการยืนยันตัวตนแก่ดีมอน BlueZ"
+
+msgid "Adds an exit menu item to quit the applet"
+msgstr "เพิ่มรายการสำหรับออกจากแอปเพล็ตในเมนู"
+
+msgid "Provides a basic dhcp client for Bluetooth PAN connections."
+msgstr "ให้บริการไคลเอนต์ DHCP พื้นฐานสำหรับการเชื่อมต่อ PAN ผ่านบลูทูธ"
+
+msgid "Bluetooth Network"
+msgstr "เครือข่ายบลูทูธ"
+
+#, python-format
+msgid "Interface %(0)s bound to IP address %(1)s"
+msgstr "อินเทอร์เฟซ %(0)s ใช้ที่อยู่ IP %(1)s"
+
+#, python-format
+msgid "Failed to obtain an IP address on %s"
+msgstr "ขอที่อยู่ IP บน %s ไม่สำเร็จ"
+
+#, python-format
+msgid ""
+"Trying to obtain an IP address on %s\n"
+"Please wait…"
+msgstr ""
+"กำลังขอที่อยู่ IP บน %s\n"
+"กรุณารอสักครู่…"
+
+msgid ""
+"Adds an indication on the status icon when Bluetooth is active and shows the"
+" connections in the tooltip."
+msgstr ""
+"แสดงสัญลักษณ์บนไอคอนสถานะเมื่อบลูทูธทำงานอยู่ และแสดงการเชื่อมต่อในคำอธิบาย"
+
+msgid "Bluetooth Active"
+msgstr "บลูทูธทำงานอยู่"
+
+msgid "Bluetooth Disabled"
+msgstr "ปิดใช้บลูทูธแล้ว"
+
+msgid "Adds disconnect menu items"
+msgstr "เพิ่มรายการตัดการเชื่อมต่อในเมนู"
+
+#, python-format
+msgid "Disconnect %s"
+msgstr "ตัดการเชื่อมต่อ %s"
+
+msgid ""
+"Provides a menu item for making the default adapter temporarily visible when"
+" it is set to hidden by default"
+msgstr ""
+"เพิ่มรายการเมนูสำหรับทำให้อะแดปเตอร์หลักมองเห็นได้ชั่วคราวเมื่อตั้งให้ซ่อนไว้"
+
+msgid "Discoverable timeout"
+msgstr "ระยะเวลาที่มองเห็นได้"
+
+msgid "Amount of time in seconds discoverable mode will last"
+msgstr "จำนวนวินาทีที่อยู่ในโหมดมองเห็นได้"
+
+msgid "_Make Discoverable"
+msgstr "_ทำให้มองเห็นได้"
+
+msgid "Make the default adapter temporarily visible"
+msgstr "ทำให้อะแดปเตอร์หลักมองเห็นได้ชั่วคราว"
+
+#, python-format
+msgid "Discoverable… %ss"
+msgstr "มองเห็นได้… %s วิ"
+
+msgid "Discoverable…"
+msgstr "มองเห็นได้…"
+
+msgid ""
+"Provides a menu for the applet and an API for other plugins to manipulate it"
+msgstr "ให้บริการเมนูของแอปเพล็ต และ API สำหรับให้ปลั๊กอินอื่นแก้ไขเมนู"
+
+#, python-format
+msgid ""
+"Successfully connected to <b>DUN</b> service on <b>%(0)s.</b>\n"
+"Network is now available through <b>%(1)s</b>"
+msgstr ""
+"เชื่อมต่อกับบริการ <b>DUN</b> บน <b>%(0)s</b> แล้ว\n"
+"ใช้เครือข่ายได้ผ่าน <b>%(1)s</b>"
+
+msgid "Provides basic support for connecting to the internet via DUN profile."
+msgstr "รองรับการต่ออินเทอร์เน็ตผ่านโพรไฟล์ DUN ขั้นพื้นฐาน"
+
+msgid ""
+"Standard SPP profile connection handler, allows executing custom actions"
+msgstr "ตัวจัดการการเชื่อมต่อโพรไฟล์ SPP มาตรฐาน สั่งงานตามที่กำหนดเองได้"
+
+msgid "Script to execute on connection"
+msgstr "สคริปต์ที่จะเรียกเมื่อเชื่อมต่อ"
+
+msgid ""
+"<span size=\"small\">The following arguments will be passed:\n"
+"Address, Name, service name, uuid16s, rfcomm node\n"
+"For example:\n"
+"AA:BB:CC:DD:EE:FF, Phone, DUN service, 0x1103, /dev/rfcomm0\n"
+"uuid16s are returned as a comma separated list\n"
+"\n"
+"Upon device disconnection the script will be sent a HUP signal</span>"
+msgstr ""
+"<span size=\"small\">อาร์กิวเมนต์ที่จะส่งให้:\n"
+"ที่อยู่, ชื่อ, ชื่อบริการ, uuid16s, โหนด rfcomm\n"
+"ตัวอย่าง:\n"
+"AA:BB:CC:DD:EE:FF, Phone, DUN service, 0x1103, /dev/rfcomm0\n"
+"uuid16s เป็นรายการที่คั่นด้วยจุลภาค\n"
+"\n"
+"เมื่ออุปกรณ์ตัดการเชื่อมต่อ สคริปต์จะได้รับสัญญาณ HUP</span>"
+
+msgid "Serial port connected"
+msgstr "เชื่อมต่อพอร์ตอนุกรมแล้ว"
+
+#, python-format
+msgid ""
+"Serial port service on device <b>%s</b> now will be available via <b>%s</b>"
+msgstr "ใช้บริการพอร์ตอนุกรมบนอุปกรณ์ <b>%s</b> ได้ผ่าน <b>%s</b>"
+
+msgid "Serial port connection script failed"
+msgstr "สคริปต์เชื่อมต่อพอร์ตอนุกรมล้มเหลว"
+
+#, python-format
+msgid ""
+"There was a problem launching script %s\n"
+"%s"
+msgstr ""
+"เกิดปัญหาขณะเรียกสคริปต์ %s\n"
+"%s"
+
+msgid "Controls Bluetooth adapter power states"
+msgstr "ควบคุมการเปิดปิดอะแดปเตอร์บลูทูธ"
+
+msgid "<b>Turn Bluetooth _Off</b>"
+msgstr "<b>_ปิดบลูทูธ</b>"
+
+msgid "Turn off all adapters"
+msgstr "ปิดอะแดปเตอร์ทั้งหมด"
+
+msgid "<b>Turn Bluetooth _On</b>"
+msgstr "<b>เ_ปิดบลูทูธ</b>"
+
+msgid "Turn on all adapters"
+msgstr "เปิดอะแดปเตอร์ทั้งหมด"
+
+msgid ""
+"Temporarily suspends the screensaver when a bluetooth game controller is "
+"connected."
+msgstr "ระงับโปรแกรมรักษาหน้าจอชั่วคราวเมื่อเชื่อมต่อจอยเกมบลูทูธ"
+
+msgid "Provides a StatusNotifierItem to show a statusicon"
+msgstr "ให้บริการ StatusNotifierItem เพื่อแสดงไอคอนสถานะ"
+
+msgid "Network"
+msgstr "เครือข่าย"
+
+msgid "Invalid IP address"
+msgstr "ที่อยู่ IP ไม่ถูกต้อง"
+
+#, python-format
+msgid "IP address conflicts with interface %s which has the same address"
+msgstr "ที่อยู่ IP ซ้ำกับอินเทอร์เฟซ %s"
+
+#, python-format
+msgid ""
+"IP address overlaps with subnet of interface %s, which has the following configuration  %s/%s\n"
+"This may cause incorrect network behavior"
+msgstr ""
+"ที่อยู่ IP ทับซ้อนกับซับเน็ตของอินเทอร์เฟซ %s ซึ่งตั้งค่าไว้ดังนี้  %s/%s\n"
+"อาจทำให้เครือข่ายทำงานผิดปกติ"
+
+msgid "Not currently supported with this setup"
+msgstr "ยังไม่รองรับในการตั้งค่านี้"
+
+msgid "Transfer"
+msgstr "ถ่ายโอน"
+
+msgid "Applet's transfer service plugin is disabled"
+msgstr "ปลั๊กอินบริการถ่ายโอนของแอปเพล็ตถูกปิดอยู่"
+
+msgid "Dialup Settings"
+msgstr "ค่าตั้งการโทรเข้า"
+
+#, python-format
+msgid "Serial Port %s"
+msgstr "พอร์ตอนุกรม %s"
+
+msgid "Renew IP Address"
+msgstr "ขอที่อยู่ IP ใหม่"
+
+msgid "Set Bluetooth Adapter Properties"
+msgstr "ตั้งคุณสมบัติของอะแดปเตอร์บลูทูธ"
+
+msgid "Blueman Applet"
+msgstr "แอปเพล็ต Blueman"
+
+msgid "Blueman Bluetooth Manager"
+msgstr "ตัวจัดการบลูทูธ Blueman"
+
+msgid "Bluetooth Manager"
+msgstr "ตัวจัดการบลูทูธ"
+
+msgid "Bluetooth Device"
+msgstr "อุปกรณ์บลูทูธ"
+
+msgid "Configure Bluetooth Network"
+msgstr "ตั้งค่าเครือข่ายบลูทูธ"
+
+msgid "Configuring networking requires privileges"
+msgstr "ต้องมีสิทธิ์ผู้ดูแลจึงจะตั้งค่าเครือข่ายได้"
+
+msgid "Launch DHCP client"
+msgstr "เรียกไคลเอนต์ DHCP"
+
+msgid "Launching DHCP client requires privileges"
+msgstr "ต้องมีสิทธิ์ผู้ดูแลจึงจะเรียกไคลเอนต์ DHCP ได้"
+
+msgid "Launch PPP daemon"
+msgstr "เรียกดีมอน PPP"
+
+msgid "Launching PPP daemon requires privileges"
+msgstr "ต้องมีสิทธิ์ผู้ดูแลจึงจะเรียกดีมอน PPP ได้"
+
+msgid "Set RfKill State"
+msgstr "ตั้งสถานะ RfKill"
+
+msgid "Setting RfKill State requires privileges"
+msgstr "ต้องมีสิทธิ์ผู้ดูแลจึงจะตั้งสถานะ RfKill ได้"

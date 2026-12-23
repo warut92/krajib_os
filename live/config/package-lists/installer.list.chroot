@@ -1,0 +1,26 @@
+# ตัวติดตั้ง (Calamares ถูกลบออกจากเครื่องหลังติดตั้งเสร็จ)
+calamares
+qt6-svg-plugins
+pkexec
+x11-xserver-utils
+rsync
+squashfs-tools
+parted
+dosfstools
+e2fsprogs
+ntfs-3g
+os-prober
+
+# บูตโหลดเดอร์ทั้ง BIOS, UEFI และ Secure Boot
+grub-common
+grub2-common
+grub-pc-bin
+grub-efi-amd64-bin
+grub-efi-amd64-signed
+shim-signed
+efibootmgr
+ucf
+
+# เครื่องมือเล็ก ๆ ของ Krajib
+yad
+libglib2.0-bin

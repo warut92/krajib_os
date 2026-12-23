@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Install Krajib OS
+Name[th]=ติดตั้ง Krajib OS
+Comment=Install this system to your computer
+Comment[th]=ติดตั้งระบบนี้ลงเครื่อง
+Exec=krajib-install
+Icon=krajib
+Categories=System;
+StartupWMClass=calamares

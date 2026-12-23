@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Thai Keyboard Layout
+Name[th]=แป้นพิมพ์ไทย
+Comment=Choose Kedmanee or Manoonchai
+Comment[th]=เลือกแป้นเกษมณีหรือมนูญชัย
+Keywords=kedmanee;manoonchai;เกษมณี;มนูญชัย;
+Exec=krajib-keyboard
+Icon=input-keyboard
+Categories=Settings;HardwareSettings;X-XFCE-SettingsDialog;X-XFCE-HardwareSettings;

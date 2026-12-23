@@ -1,0 +1,295 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: systemd\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Authentication is required to set NTP servers."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งเซิร์ฟเวอร์ NTP"
+
+msgid "Authentication is required to set DNS servers."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งเซิร์ฟเวอร์ DNS"
+
+msgid "Authentication is required to set domains."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งโดเมน"
+
+msgid "Authentication is required to set default route."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งเส้นทางปริยาย"
+
+msgid "Authentication is required to enable or disable LLMNR."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อเปิดหรือปิด LLMNR"
+
+msgid "Authentication is required to enable or disable multicast DNS."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อเปิดหรือปิด DNS แบบมัลติคาสต์"
+
+msgid "Authentication is required to enable or disable DNS over TLS."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อเปิดหรือปิด DNS over TLS"
+
+msgid "Authentication is required to enable or disable DNSSEC."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อเปิดหรือปิด DNSSEC"
+
+msgid "Authentication is required to set DNSSEC Negative Trust Anchors."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้ง Negative Trust Anchor ของ DNSSEC"
+
+msgid "Authentication is required to reset NTP settings."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อล้างค่าตั้ง NTP"
+
+msgid "Authentication is required to reset DNS settings."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อล้างค่าตั้ง DNS"
+
+msgid "Authentication is required to send force renew message."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อส่งข้อความบังคับขอที่อยู่ใหม่"
+
+msgid "Authentication is required to renew dynamic addresses."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อขอที่อยู่แบบไดนามิกใหม่"
+
+msgid "Authentication is required to reload network settings."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อโหลดค่าตั้งเครือข่ายใหม่"
+
+msgid "Authentication is required to reconfigure network interface."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งค่าอินเทอร์เฟซเครือข่ายใหม่"
+
+msgid ""
+"Authentication is required to specify whether persistent storage for "
+"systemd-networkd is available."
+msgstr ""
+"ต้องยืนยันตัวบุคคลเพื่อระบุว่ามีที่เก็บถาวรสำหรับ systemd-networkd หรือไม่"
+
+msgid "Authentication is required to set runtime NTP servers."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งเซิร์ฟเวอร์ NTP ชั่วคราว"
+
+msgid ""
+"Authentication is required to send the entered passphrase back to the "
+"system."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อส่งวลีรหัสผ่านที่ป้อนกลับไปยังระบบ"
+
+msgid "Authentication is required to manage system services or other units."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อจัดการบริการหรือยูนิตอื่นของระบบ"
+
+msgid "Authentication is required to manage system service or unit files."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อจัดการแฟ้มบริการหรือแฟ้มยูนิตของระบบ"
+
+msgid ""
+"Authentication is required to set or unset system and service manager "
+"environment variables."
+msgstr ""
+"ต้องยืนยันตัวบุคคลเพื่อตั้งหรือล้างตัวแปรสภาพแวดล้อมของตัวจัดการระบบและบริการ"
+
+msgid "Authentication is required to reload the systemd state."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อโหลดสถานะของ systemd ใหม่"
+
+msgid ""
+"Authentication is required to dump the systemd state without rate limits."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อแสดงสถานะของ systemd โดยไม่จำกัดอัตรา"
+
+msgid ""
+"Authentication is required for an application to encrypt and sign a system "
+"credential."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อให้โปรแกรมเข้ารหัสและลงนามข้อมูลรับรองของระบบ"
+
+msgid ""
+"Authentication is required for an application to decrypt a system "
+"credential."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อให้โปรแกรมถอดรหัสข้อมูลรับรองของระบบ"
+
+msgid "Authentication is required to set the system time."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งเวลาของระบบ"
+
+msgid "Authentication is required to set the system timezone."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งเขตเวลาของระบบ"
+
+msgid ""
+"Authentication is required to control whether the RTC stores the local or "
+"UTC time."
+msgstr ""
+"ต้องยืนยันตัวบุคคลเพื่อกำหนดว่านาฬิกาของเครื่องเก็บเวลาท้องถิ่นหรือเวลา UTC"
+
+msgid ""
+"Authentication is required to control whether network time synchronization "
+"shall be enabled."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อเปิดหรือปิดการตั้งเวลาผ่านเครือข่าย"
+
+msgid "Authentication is required to set the system locale."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งภาษาของระบบ"
+
+msgid "Authentication is required to set the system keyboard settings."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งค่าแป้นพิมพ์ของระบบ"
+
+msgid ""
+"Authentication is required for an application to inhibit system shutdown."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อให้โปรแกรมยับยั้งการปิดเครื่อง"
+
+msgid ""
+"Authentication is required for an application to delay system shutdown."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อให้โปรแกรมหน่วงการปิดเครื่อง"
+
+msgid "Authentication is required for an application to inhibit system sleep."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อให้โปรแกรมยับยั้งการพักเครื่อง"
+
+msgid "Authentication is required for an application to delay system sleep."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อให้โปรแกรมหน่วงการพักเครื่อง"
+
+msgid ""
+"Authentication is required for an application to inhibit automatic system "
+"suspend."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อให้โปรแกรมยับยั้งการพักเครื่องอัตโนมัติ"
+
+msgid ""
+"Authentication is required for an application to inhibit system handling of "
+"the power key."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อให้โปรแกรมจัดการปุ่มเปิดปิดเครื่องแทนระบบ"
+
+msgid ""
+"Authentication is required for an application to inhibit system handling of "
+"the suspend key."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อให้โปรแกรมจัดการปุ่มพักเครื่องแทนระบบ"
+
+msgid ""
+"Authentication is required for an application to inhibit system handling of "
+"the hibernate key."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อให้โปรแกรมจัดการปุ่มจำศีลแทนระบบ"
+
+msgid ""
+"Authentication is required for an application to inhibit system handling of "
+"the lid switch."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อให้โปรแกรมจัดการการพับฝาเครื่องแทนระบบ"
+
+msgid ""
+"Authentication is required for an application to inhibit system handling of "
+"the reboot key."
+msgstr ""
+"ต้องยืนยันตัวบุคคลเพื่อให้โปรแกรมจัดการปุ่มเริ่มเปิดเครื่องใหม่แทนระบบ"
+
+msgid "Explicit request is required to run programs as a non-logged-in user."
+msgstr "ต้องร้องขออย่างชัดเจนเพื่อเรียกโปรแกรมในนามผู้ใช้ที่ไม่ได้เข้าสู่ระบบ"
+
+msgid "Authentication is required to run programs as a non-logged-in user."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อเรียกโปรแกรมในนามผู้ใช้ที่ไม่ได้เข้าสู่ระบบ"
+
+msgid "Authentication is required to attach a device to a seat."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อผูกอุปกรณ์กับที่นั่ง"
+
+msgid "Authentication is required to reset how devices are attached to seats."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อล้างค่าการผูกอุปกรณ์กับที่นั่ง"
+
+msgid "Authentication is required to power off the system."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อปิดเครื่อง"
+
+msgid ""
+"Authentication is required to power off the system while other users are "
+"logged in."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อปิดเครื่องขณะที่ผู้ใช้อื่นยังอยู่ในระบบ"
+
+msgid ""
+"Authentication is required to power off the system while an application is "
+"inhibiting this."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อปิดเครื่องขณะที่มีโปรแกรมยับยั้งอยู่"
+
+msgid "Authentication is required to reboot the system."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อเริ่มเปิดเครื่องใหม่"
+
+msgid ""
+"Authentication is required to reboot the system while other users are logged"
+" in."
+msgstr ""
+"ต้องยืนยันตัวบุคคลเพื่อเริ่มเปิดเครื่องใหม่ขณะที่ผู้ใช้อื่นยังอยู่ในระบบ"
+
+msgid ""
+"Authentication is required to reboot the system while an application is "
+"inhibiting this."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อเริ่มเปิดเครื่องใหม่ขณะที่มีโปรแกรมยับยั้งอยู่"
+
+msgid "Authentication is required to halt the system."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อหยุดเครื่อง"
+
+msgid ""
+"Authentication is required to halt the system while other users are logged "
+"in."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อหยุดเครื่องขณะที่ผู้ใช้อื่นยังอยู่ในระบบ"
+
+msgid ""
+"Authentication is required to halt the system while an application is "
+"inhibiting this."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อหยุดเครื่องขณะที่มีโปรแกรมยับยั้งอยู่"
+
+msgid "Authentication is required to suspend the system."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อพักเครื่อง"
+
+msgid ""
+"Authentication is required to suspend the system while other users are "
+"logged in."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อพักเครื่องขณะที่ผู้ใช้อื่นยังอยู่ในระบบ"
+
+msgid ""
+"Authentication is required to suspend the system while an application is "
+"inhibiting this."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อพักเครื่องขณะที่มีโปรแกรมยับยั้งอยู่"
+
+msgid "Authentication is required to hibernate the system."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อจำศีลเครื่อง"
+
+msgid ""
+"Authentication is required to hibernate the system while other users are "
+"logged in."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อจำศีลเครื่องขณะที่ผู้ใช้อื่นยังอยู่ในระบบ"
+
+msgid ""
+"Authentication is required to hibernate the system while an application is "
+"inhibiting this."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อจำศีลเครื่องขณะที่มีโปรแกรมยับยั้งอยู่"
+
+msgid "Authentication is required to manage active sessions, users and seats."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อจัดการวาระ ผู้ใช้ และที่นั่งที่ใช้งานอยู่"
+
+msgid "Authentication is required to lock or unlock active sessions."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อล็อคหรือปลดล็อควาระที่ใช้งานอยู่"
+
+msgid "Authentication is required to set the reboot \"reason\" in the kernel."
+msgstr ""
+"ต้องยืนยันตัวบุคคลเพื่อตั้ง \"เหตุผล\" ของการเริ่มเปิดเครื่องใหม่ในเคอร์เนล"
+
+msgid ""
+"Authentication is required to indicate to the firmware to boot to setup "
+"interface."
+msgstr ""
+"ต้องยืนยันตัวบุคคลเพื่อสั่งให้เฟิร์มแวร์เปิดหน้าตั้งค่าเมื่อเปิดเครื่อง"
+
+msgid ""
+"Authentication is required to indicate to the boot loader to boot to the "
+"boot loader menu."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อสั่งให้บูตโหลดเดอร์แสดงเมนูเมื่อเปิดเครื่อง"
+
+msgid ""
+"Authentication is required to indicate to the boot loader to boot into a "
+"specific boot loader entry."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อสั่งให้บูตโหลดเดอร์เปิดรายการที่ระบุ"
+
+msgid "Authentication is required to set a wall message."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งข้อความประกาศถึงผู้ใช้ทุกคน"
+
+msgid "Authentication is required to change the virtual terminal."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อเปลี่ยนเทอร์มินัลเสมือน"
+
+msgid "Authentication is required to set the local hostname."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งชื่อเครื่อง"
+
+msgid ""
+"Authentication is required to set the statically configured local hostname, "
+"as well as the pretty hostname."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งชื่อเครื่องแบบถาวรและชื่อที่ใช้แสดง"
+
+msgid "Authentication is required to set local machine information."
+msgstr "ต้องยืนยันตัวบุคคลเพื่อตั้งข้อมูลของเครื่อง"
+
+msgid "Authentication is required to get product UUID."
+msgstr "ต้องยืนยันตัวบุคคลเพื่ออ่าน UUID ของผลิตภัณฑ์"
+
+msgid "Authentication is required to get hardware serial number."
+msgstr "ต้องยืนยันตัวบุคคลเพื่ออ่านหมายเลขเครื่อง"
+
+msgid "Authentication is required to get system description."
+msgstr "ต้องยืนยันตัวบุคคลเพื่ออ่านคำบรรยายระบบ"

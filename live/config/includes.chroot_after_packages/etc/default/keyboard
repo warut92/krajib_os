@@ -1,0 +1,6 @@
+# อังกฤษ + ไทยเกษมณี สลับด้วยปุ่ม ~ หรือ Win+Space
+XKBMODEL="pc105"
+XKBLAYOUT="us,th"
+XKBVARIANT=","
+XKBOPTIONS="grp:grave_toggle,grp:win_space_toggle"
+BACKSPACE="guess"

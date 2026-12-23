@@ -1,0 +1,785 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: vlc\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Decoded channels"
+msgstr "ช่องเสียงที่ถอดรหัสแล้ว"
+
+msgid "Decoded sample rate"
+msgstr "อัตราสุ่มที่ถอดรหัสแล้ว"
+
+msgid "Decoded bits per sample"
+msgstr "บิตต่อตัวอย่างที่ถอดรหัสแล้ว"
+
+msgid "Decoded Bitrate"
+msgstr "อัตราบิตที่ถอดรหัสแล้ว"
+
+msgid "Equirectangular"
+msgstr "ทรงกระบอกระยะเท่า"
+
+msgid "Cubemap"
+msgstr "คิวบ์แมป"
+
+msgid "Desired frame rate for the capture."
+msgstr "อัตราเฟรมที่ต้องการในการจับภาพ"
+
+msgid "Feedback gain"
+msgstr "อัตราขยายป้อนกลับ"
+
+msgid "RMS/peak"
+msgstr "RMS/ค่าสูงสุด"
+
+msgid "Crossfeed"
+msgstr "ผสมเสียงข้ามช่อง"
+
+msgid "HDMI/SPDIF audio passthrough"
+msgstr "ส่งเสียงผ่าน HDMI/SPDIF โดยตรง"
+
+msgid "Playlist parsers"
+msgstr "ตัวอ่านเพลย์ลิสต์"
+
+msgid "Service Discovery"
+msgstr "การค้นหาบริการ"
+
+msgid "Interfaces"
+msgstr "ส่วนติดต่อผู้ใช้"
+
+msgid "Art and meta fetchers"
+msgstr "ตัวดึงภาพปกและข้อมูลกำกับ"
+
+msgid "2 Pass"
+msgstr "2 รอบ"
+
+msgid "Preamp"
+msgstr "ขยายสัญญาณก่อน"
+
+msgid "Attack"
+msgstr "แอตแทก"
+
+msgid "Release"
+msgstr "รีลีส"
+
+msgid "Threshold"
+msgstr "ค่าขีดแบ่ง"
+
+msgid "Encapsulation"
+msgstr "รูปแบบบรรจุ"
+
+msgid ""
+"You just need to fill one of the three following parameters, VLC will "
+"autodetect the other using the original aspect ratio"
+msgstr ""
+"กรอกเพียงหนึ่งในสามค่าต่อไปนี้ VLC จะคำนวณค่าที่เหลือจากสัดส่วนภาพเดิมให้เอง"
+
+msgid "Fullscreen Video Device"
+msgstr "จอสำหรับวิดีโอเต็มจอ"
+
+msgid "Dump raw input"
+msgstr "บันทึกข้อมูลขาเข้าแบบดิบ"
+
+msgid "Shuffle playlist"
+msgstr "สลับลำดับเพลย์ลิสต์"
+
+msgid "Continue playback?"
+msgstr "เล่นต่อจากเดิมหรือไม่?"
+
+msgid "Sequential numbering"
+msgstr "ใส่เลขเรียงลำดับ"
+
+msgid "Subtitle duration factor:"
+msgstr "ตัวคูณระยะเวลาซับไตเติล:"
+
+msgid ""
+"Extend subtitle duration by this value.\n"
+"Set 0 to disable."
+msgstr ""
+"ขยายระยะเวลาซับไตเติลตามค่านี้\n"
+"ตั้งเป็น 0 เพื่อปิด"
+
+msgid ""
+"Multiply subtitle duration by this value.\n"
+"Set 0 to disable."
+msgstr ""
+"คูณระยะเวลาซับไตเติลด้วยค่านี้\n"
+"ตั้งเป็น 0 เพื่อปิด"
+
+msgid ""
+"Recalculate subtitle duration according\n"
+"to their content and this value.\n"
+"Set 0 to disable."
+msgstr ""
+"คำนวณระยะเวลาซับไตเติลใหม่\n"
+"ตามเนื้อหาและค่านี้\n"
+"ตั้งเป็น 0 เพื่อปิด"
+
+msgid "Sharpen"
+msgstr "เพิ่มความคมชัด"
+
+msgid "Sigma"
+msgstr "ซิกมา"
+
+msgid "Banding removal"
+msgstr "ลดแถบสี"
+
+msgid "Film Grain"
+msgstr "เม็ดเกรนฟิล์ม"
+
+msgid "Color threshold"
+msgstr "ค่าขีดแบ่งสี"
+
+msgid "Similarity"
+msgstr "ความคล้าย"
+
+msgid "Motion blur"
+msgstr "ภาพเบลอจากการเคลื่อนไหว"
+
+msgid "Factor"
+msgstr "ตัวคูณ"
+
+msgid "Maximum Volume displayed"
+msgstr "ระดับเสียงสูงสุดที่แสดง"
+
+msgid "Teletext Activation"
+msgstr "เปิดใช้เทเลเท็กซ์"
+
+msgid "Toggle Transparency"
+msgstr "สลับความโปร่งใส"
+
+msgid "Trickplay Reverse"
+msgstr "เล่นย้อนกลับ"
+
+msgid "Dock fullscreen controller"
+msgstr "ตรึงตัวควบคุมแบบเต็มจอ"
+
+msgid "Previous media in the playlist, skip backward when held"
+msgstr "สื่อก่อนหน้าในเพลย์ลิสต์ กดค้างเพื่อย้อนกลับ"
+
+msgid "Next media in the playlist, skip forward when held"
+msgstr "สื่อถัดไปในเพลย์ลิสต์ กดค้างเพื่อข้ามไปข้างหน้า"
+
+msgid "Loop from point A to point B continuously."
+msgstr "เล่นวนจากจุด A ถึงจุด B ต่อเนื่อง"
+
+msgid "Change the loop and repeat modes"
+msgstr "เปลี่ยนโหมดเล่นวนและเล่นซ้ำ"
+
+msgid "Dock/undock fullscreen controller to/from bottom of screen"
+msgstr "ตรึงหรือเลิกตรึงตัวควบคุมแบบเต็มจอที่ขอบล่างของจอ"
+
+msgid ""
+"Loop from point A to point B continuously\n"
+"Click to set point A"
+msgstr ""
+"เล่นวนจากจุด A ถึงจุด B ต่อเนื่อง\n"
+"คลิกเพื่อตั้งจุด A"
+
+msgid "No EPG Data Available"
+msgstr "ไม่มีข้อมูลผังรายการ"
+
+msgid "Image Files"
+msgstr "แฟ้มรูปภาพ"
+
+msgid ""
+"No v4l2 instance found.\n"
+"Please check that the device has been opened with VLC and is playing.\n"
+"\n"
+"Controls will automatically appear here."
+msgstr ""
+"ไม่พบอุปกรณ์ v4l2\n"
+"กรุณาตรวจสอบว่าเปิดอุปกรณ์ด้วย VLC และกำลังเล่นอยู่\n"
+"\n"
+"ปุ่มควบคุมจะปรากฏที่นี่เอง"
+
+msgid ""
+"Knee\n"
+"radius"
+msgstr ""
+"รัศมี\n"
+"จุดหักเห"
+
+msgid ""
+"Makeup\n"
+"gain"
+msgstr ""
+"อัตราขยาย\n"
+"ชดเชย"
+
+msgid "Adjust pitch"
+msgstr "ปรับระดับเสียงสูงต่ำ"
+
+msgid "(Hastened)"
+msgstr "(เร็วขึ้น)"
+
+msgid "Force update of this dialog's values"
+msgstr "บังคับปรับค่าในหน้าต่างนี้"
+
+msgid "&Fingerprint"
+msgstr "&ลายนิ้วมือเสียง"
+
+msgid "Find meta data using audio fingerprinting"
+msgstr "ค้นหาข้อมูลกำกับด้วยลายนิ้วมือเสียง"
+
+msgid "Content bitrate"
+msgstr "อัตราบิตของเนื้อหา"
+
+msgid "Last 60 seconds"
+msgstr "60 วินาทีล่าสุด"
+
+msgid "Overall"
+msgstr "ทั้งหมด"
+
+msgid ""
+"Current playback speed: %1\n"
+"Click to adjust"
+msgstr ""
+"ความเร็วในการเล่นปัจจุบัน: %1\n"
+"คลิกเพื่อปรับ"
+
+msgid "Double click to jump to a chosen time position"
+msgstr "ดับเบิลคลิกเพื่อข้ามไปยังเวลาที่เลือก"
+
+msgid "Select a device or a VIDEO_TS folder"
+msgstr "เลือกอุปกรณ์หรือโฟลเดอร์ VIDEO_TS"
+
+msgid "Entry"
+msgstr "รายการ"
+
+msgid "Use VLC pace"
+msgstr "ใช้จังหวะของ VLC"
+
+msgid "Delivery system"
+msgstr "ระบบส่งสัญญาณ"
+
+msgid "Transponder/multiplex frequency"
+msgstr "ความถี่ทรานสปอนเดอร์/มัลติเพล็กซ์"
+
+msgid "Transponder symbol rate"
+msgstr "อัตราสัญลักษณ์ของทรานสปอนเดอร์"
+
+msgid "Your display will be opened and played in order to stream or save it."
+msgstr "จะเปิดและเล่นหน้าจอของคุณเพื่อสตรีมหรือบันทึก"
+
+msgid "Remove this podcast subscription"
+msgstr "ลบการติดตามพอดแคสต์นี้"
+
+msgid "Cover"
+msgstr "ภาพปก"
+
+msgid "Rename Directory"
+msgstr "เปลี่ยนชื่อไดเรกทอรี"
+
+msgid "Rename Folder"
+msgstr "เปลี่ยนชื่อโฟลเดอร์"
+
+msgid "Enter a new name for the directory:"
+msgstr "ป้อนชื่อใหม่ของไดเรกทอรี:"
+
+msgid "Enter a new name for the folder:"
+msgstr "ป้อนชื่อใหม่ของโฟลเดอร์:"
+
+msgid ""
+"Select or double click an action to change the associated hotkey. Use delete"
+" key to remove hotkeys."
+msgstr ""
+"เลือกหรือดับเบิลคลิกการกระทำเพื่อเปลี่ยนปุ่มลัด ใช้ปุ่ม Delete "
+"เพื่อลบปุ่มลัด"
+
+msgid "Any field"
+msgstr "ช่องใดก็ได้"
+
+msgid "Actions"
+msgstr "การกระทำ"
+
+msgid "Global Hotkey change"
+msgstr "เปลี่ยนปุ่มลัดส่วนกลาง"
+
+msgid "Press the new key or combination for <b>%1</b>"
+msgstr "กดปุ่มหรือชุดปุ่มใหม่สำหรับ <b>%1</b>"
+
+msgid "Assign"
+msgstr "กำหนด"
+
+msgid "Warning: this key or combination is already assigned to \"<b>%1</b>\""
+msgstr "คำเตือน: ปุ่มหรือชุดปุ่มนี้ใช้กับ \"<b>%1</b>\" อยู่แล้ว"
+
+msgid "Warning: <b>%1</b> is already an application menu shortcut"
+msgstr "คำเตือน: <b>%1</b> เป็นปุ่มลัดของเมนูโปรแกรมอยู่แล้ว"
+
+msgid "Key or combination: <b>%1</b>"
+msgstr "ปุ่มหรือชุดปุ่ม: <b>%1</b>"
+
+msgid "Key: <b>%1</b>"
+msgstr "ปุ่ม: <b>%1</b>"
+
+msgid ""
+"If this property is blank, different values\n"
+"for DVD, VCD, and CDDA are set.\n"
+"You can define a unique one or configure them \n"
+"individually in the advanced preferences."
+msgstr ""
+"ถ้าเว้นว่างไว้ จะใช้ค่าต่างกัน\n"
+"สำหรับ DVD, VCD และ CDDA\n"
+"กำหนดค่าเดียวใช้ร่วมกันได้ หรือตั้งค่า \n"
+"แยกกันในการปรับแต่งขั้นสูง"
+
+msgid "This muxer is not provided directly by VLC: It could be missing."
+msgstr "VLC ไม่ได้มีตัวรวมสัญญาณนี้มาให้โดยตรง จึงอาจไม่มีในเครื่อง"
+
+msgid "This muxer is missing. Using this profile will fail"
+msgstr "ไม่มีตัวรวมสัญญาณนี้ ถ้าใช้โพรไฟล์นี้จะไม่สำเร็จ"
+
+msgid "This module outputs the stream using the RIST protocol (TR06)."
+msgstr "โมดูลนี้ส่งสตรีมออกด้วยโพรโทคอล RIST (TR06)"
+
+msgid "Destination Address"
+msgstr "ที่อยู่ปลายทาง"
+
+msgid "Destination Port"
+msgstr "พอร์ตปลายทาง"
+
+msgid "Stream Name"
+msgstr "ชื่อสตรีม"
+
+msgid "Extract"
+msgstr "แยกออก"
+
+msgid "Multiple files selected."
+msgstr "เลือกไว้หลายแฟ้ม"
+
+msgid "Multiple Files Selected."
+msgstr "เลือกไว้หลายแฟ้ม"
+
+msgid "Files will be placed in the same directory with the same name."
+msgstr "แฟ้มจะอยู่ในไดเรกทอรีเดิมและใช้ชื่อเดิม"
+
+msgid "Append '-converted' to filename"
+msgstr "ต่อท้ายชื่อแฟ้มด้วย '-converted'"
+
+msgid "This display the resulting media, but can slow things down."
+msgstr "แสดงสื่อที่ได้ แต่อาจทำให้ช้าลง"
+
+msgid "Containers"
+msgstr "รูปแบบบรรจุ"
+
+msgid " (%1+ rated)"
+msgstr " (ผู้ชมอายุ %1 ปีขึ้นไป)"
+
+msgid "Adjustments and Effects"
+msgstr "การปรับแต่งและเอฟเฟกต์"
+
+msgid "Stereo Widener"
+msgstr "ขยายมิติสเตอริโอ"
+
+msgid "Store the Password"
+msgstr "เก็บรหัสผ่านไว้"
+
+msgid "Co&dec"
+msgstr "ตัวถอด&รหัส"
+
+msgid "Texts/Logs (*.log *.txt);; All (*.*)"
+msgstr "ข้อความ/ปูม (*.log *.txt);; ทั้งหมด (*.*)"
+
+msgid "Please enter the URL or path to the media you want to play."
+msgstr "กรุณาป้อน URL หรือพาธของสื่อที่ต้องการเล่น"
+
+msgid ""
+"If your clipboard contains a valid URL\n"
+"or the path to a file on your computer,\n"
+"it will be automatically selected."
+msgstr ""
+"ถ้าในคลิปบอร์ดมี URL ที่ถูกต้อง\n"
+"หรือพาธของแฟ้มในเครื่อง\n"
+"จะเลือกให้โดยอัตโนมัติ"
+
+msgid "Active Extensions"
+msgstr "ส่วนขยายที่ใช้งานอยู่"
+
+msgid ""
+"Skins customize player's appearance. You can activate them through "
+"preferences."
+msgstr "สกินใช้ปรับหน้าตาของโปรแกรม เปิดใช้ได้จากการปรับแต่ง"
+
+msgid ""
+"Playlist parsers add new capabilities to read internet streams or extract "
+"meta data."
+msgstr ""
+"ตัวอ่านเพลย์ลิสต์เพิ่มความสามารถในการอ่านสตรีมอินเทอร์เน็ตหรือดึงข้อมูลกำกับ"
+
+msgid ""
+"Service discoveries adds new sources to your playlist such as web radios, "
+"video websites, ..."
+msgstr ""
+"การค้นหาบริการเพิ่มแหล่งใหม่ให้เพลย์ลิสต์ เช่น วิทยุออนไลน์ เว็บไซต์วิดีโอ "
+"..."
+
+msgid "Retrieves extra info and art for playlist items"
+msgstr "ดึงข้อมูลและภาพปกเพิ่มเติมของรายการในเพลย์ลิสต์"
+
+msgid ""
+"Extensions brings various enhancements. Check descriptions for more details"
+msgstr "ส่วนขยายเพิ่มความสามารถต่าง ๆ ดูรายละเอียดได้ในคำบรรยาย"
+
+msgid "Only installed"
+msgstr "เฉพาะที่ติดตั้งแล้ว"
+
+msgid "Retrieving addons..."
+msgstr "กำลังดึงรายการส่วนเสริม..."
+
+msgid "No addons found"
+msgstr "ไม่พบส่วนเสริม"
+
+msgid "This addon has been installed manually. VLC can't manage it by itself."
+msgstr "ส่วนเสริมนี้ติดตั้งด้วยตนเอง VLC จึงจัดการให้ไม่ได้"
+
+msgid "Version %1"
+msgstr "รุ่น %1"
+
+msgid "%1 downloads"
+msgstr "ดาวน์โหลด %1 ครั้ง"
+
+msgid "&Uninstall"
+msgstr "&ถอนการติดตั้ง"
+
+msgid "&Install"
+msgstr "&ติดตั้ง"
+
+msgid ""
+"This wizard will allow you to stream or convert your media for use locally, on your private network, or on the Internet.\n"
+"You should start by checking that source matches what you want your input to be and then press the \"Next\" button to continue.\n"
+msgstr ""
+"ตัวช่วยนี้ใช้สตรีมหรือแปลงสื่อเพื่อใช้ในเครื่อง ในเครือข่ายส่วนตัว หรือบนอินเทอร์เน็ต\n"
+"เริ่มด้วยการตรวจสอบว่าแหล่งขาเข้าถูกต้อง แล้วกดปุ่ม \"ถัดไป\" เพื่อทำต่อ\n"
+
+msgid ""
+"Stream output string.\n"
+"This is automatically generated when you change the above settings,\n"
+"but you can change it manually."
+msgstr ""
+"ข้อความกำหนดสตรีมขาออก\n"
+"สร้างให้อัตโนมัติเมื่อเปลี่ยนค่าข้างบน\n"
+"แต่จะแก้ไขเองก็ได้"
+
+msgid "Toolbar Elements"
+msgstr "ส่วนประกอบของแถบเครื่องมือ"
+
+msgid "Next widget style"
+msgstr "รูปแบบวิดเจ็ตถัดไป"
+
+msgid "Advanced Widget"
+msgstr "วิดเจ็ตขั้นสูง"
+
+msgid "Preview"
+msgstr "ตัวอย่าง"
+
+msgid "Aspect ratio selector"
+msgstr "ตัวเลือกสัดส่วนภาพ"
+
+msgid "Video On Demand ( VOD )"
+msgstr "วิดีโอตามสั่ง (VOD)"
+
+msgid "Empty"
+msgstr "ว่าง"
+
+msgid "Deactivate"
+msgstr "ปิดใช้งาน"
+
+msgid "Do you want to restart the playback where left off?"
+msgstr "ต้องการเล่นต่อจากจุดที่ค้างไว้หรือไม่?"
+
+msgid "&Continue"
+msgstr "&เล่นต่อ"
+
+msgid "Always on &top"
+msgstr "อยู่&บนสุดเสมอ"
+
+msgid "D&ecrease Volume"
+msgstr "&ลดเสียง"
+
+msgid "&Renderer"
+msgstr "&อุปกรณ์แสดงผล"
+
+msgid "<Local>"
+msgstr "<ในเครื่อง>"
+
+msgid "Scanning..."
+msgstr "กำลังค้นหา..."
+
+msgid "Show advanced preferences over simple ones"
+msgstr "แสดงการปรับแต่งขั้นสูงแทนแบบง่าย"
+
+msgid ""
+"Show advanced preferences and not simple preferences when opening the "
+"preferences dialog."
+msgstr "แสดงการปรับแต่งขั้นสูงแทนแบบง่ายเมื่อเปิดหน้าต่างปรับแต่ง"
+
+msgid "VLC will start with just an icon in your taskbar."
+msgstr "VLC จะเริ่มทำงานโดยแสดงเพียงไอคอนในแถบงาน"
+
+msgid "Show the name of the song or video in the controller window title."
+msgstr "แสดงชื่อเพลงหรือวิดีโอบนหัวหน้าต่างควบคุม"
+
+msgid ""
+"Sets the windows opacity between 0.1 and 1 for main interface, playlist and "
+"extended panel. This option only works with Windows and X11 with composite "
+"extensions."
+msgstr ""
+"ตั้งความทึบของหน้าต่างหลัก เพลย์ลิสต์ และแผงเพิ่มเติม ระหว่าง 0.1 ถึง 1 "
+"ใช้ได้กับ Windows และ X11 ที่มีส่วนขยายคอมโพสิตเท่านั้น"
+
+msgid "Fullscreen controller opacity between 0.1 and 1"
+msgstr "ความทึบของตัวควบคุมแบบเต็มจอ ระหว่าง 0.1 ถึง 1"
+
+msgid ""
+"Sets the fullscreen controller opacity between 0.1 and 1 for main interface,"
+" playlist and extended panel. This option only works with Windows and X11 "
+"with composite extensions."
+msgstr ""
+"ตั้งความทึบของตัวควบคุมแบบเต็มจอสำหรับหน้าต่างหลัก เพลย์ลิสต์ "
+"และแผงเพิ่มเติม ระหว่าง 0.1 ถึง 1 ใช้ได้กับ Windows และ X11 "
+"ที่มีส่วนขยายคอมโพสิตเท่านั้น"
+
+msgid "Enable Dark Mode"
+msgstr "เปิดใช้โหมดมืด"
+
+msgid "Applies a dark theme to the style."
+msgstr "ใช้ชุดสีมืดกับรูปแบบ"
+
+msgid "Activate the updates availability notification"
+msgstr "เปิดการแจ้งเตือนเมื่อมีรุ่นใหม่"
+
+msgid ""
+"Activate the automatic notification of new versions of the software. It runs"
+" once every two weeks."
+msgstr "เปิดการแจ้งเตือนรุ่นใหม่ของโปรแกรมโดยอัตโนมัติ ตรวจสอบทุกสองสัปดาห์"
+
+msgid "Number of days between two update checks"
+msgstr "จำนวนวันระหว่างการตรวจหารุ่นใหม่"
+
+msgid ""
+"Regular expression used to filter the recent items played in the player."
+msgstr "นิพจน์เรกิวลาร์สำหรับกรองรายการที่เล่นล่าสุด"
+
+msgid "Define the colors of the volume slider"
+msgstr "กำหนดสีของแถบเลื่อนระดับเสียง"
+
+msgid ""
+"Define the colors of the volume slider\n"
+"By specifying the 12 numbers separated by a ';'\n"
+"Default is '255;255;255;20;226;20;255;176;15;235;30;20'\n"
+"An alternative can be '30;30;50;40;40;100;50;50;160;150;150;255'"
+msgstr ""
+"กำหนดสีของแถบเลื่อนระดับเสียง\n"
+"โดยระบุตัวเลข 12 ตัวคั่นด้วย ';'\n"
+"ค่าปริยายคือ '255;255;255;20;226;20;255;176;15;235;30;20'\n"
+"อีกแบบที่ใช้ได้คือ '30;30;50;40;40;100;50;50;160;150;150;255'"
+
+msgid "Selection of the starting mode and look"
+msgstr "เลือกโหมดและหน้าตาเมื่อเริ่มโปรแกรม"
+
+msgid "Screennumber of fullscreen, instead of same screen where interface is."
+msgstr "หมายเลขจอสำหรับแสดงเต็มจอ แทนจอเดียวกับหน้าต่างโปรแกรม"
+
+msgid "Automatically load the extensions module on startup."
+msgstr "โหลดโมดูลส่วนขยายอัตโนมัติเมื่อเริ่มโปรแกรม"
+
+msgid "Expanding background cone or art"
+msgstr "ขยายรูปกรวยหรือภาพปกพื้นหลัง"
+
+msgid "Background art fits window's size."
+msgstr "ภาพพื้นหลังพอดีกับขนาดหน้าต่าง"
+
+msgid "When to raise the interface"
+msgstr "เวลาที่จะยกหน้าต่างขึ้นมา"
+
+msgid ""
+"This option allows the interface to be raised automatically when a "
+"video/audio playback starts, or never."
+msgstr ""
+"กำหนดให้ยกหน้าต่างขึ้นมาอัตโนมัติเมื่อเริ่มเล่นวิดีโอหรือเสียง หรือไม่ยกเลย"
+
+msgid "Fullscreen controller mouse sensitivity"
+msgstr "ความไวต่อเมาส์ของตัวควบคุมแบบเต็มจอ"
+
+msgctxt "Tooltip|Clear"
+msgid "Clear"
+msgstr "ล้าง"
+
+msgid "Podcast URLs list"
+msgstr "รายการ URL ของพอดแคสต์"
+
+msgid "Enable a workaround for T23"
+msgstr "เปิดวิธีแก้ขัดสำหรับ T23"
+
+msgid "Use hardware YUV->RGB conversions"
+msgstr "ใช้ฮาร์ดแวร์แปลง YUV->RGB"
+
+msgid "Form"
+msgstr "แบบฟอร์ม"
+
+msgid "Audio Fingerprinting"
+msgstr "ลายนิ้วมือเสียง"
+
+msgid "Select a matching identity"
+msgstr "เลือกข้อมูลที่ตรงกัน"
+
+msgid "No fingerprint has been found"
+msgstr "ไม่พบลายนิ้วมือเสียง"
+
+msgid "Fingerprinting track..."
+msgstr "กำลังตรวจลายนิ้วมือเสียงของเพลง..."
+
+msgid "&Verbosity:"
+msgstr "&ระดับความละเอียดของข้อความ:"
+
+msgid "Stop Time"
+msgstr "เวลาหยุด"
+
+msgid "Complete MRL for VLC internal"
+msgstr "MRL ฉบับเต็มสำหรับใช้ภายใน VLC"
+
+msgid "Change the stop time for the media"
+msgstr "เปลี่ยนเวลาหยุดของสื่อ"
+
+msgid "Use a sub&title file"
+msgstr "ใช้แฟ้ม&ซับไตเติล"
+
+msgid "Fra&me Rate"
+msgstr "อัตราเฟ&รม"
+
+msgid "&Quality"
+msgstr "&คุณภาพ"
+
+msgid "Sa&mple Rate"
+msgstr "อัตรา&สุ่ม"
+
+msgid "Profile &Name"
+msgstr "&ชื่อโพรไฟล์"
+
+msgid ""
+"Add destinations following the streaming methods you need. Be sure to check "
+"with transcoding that the format is compatible with the method used."
+msgstr ""
+"เพิ่มปลายทางตามวิธีสตรีมที่ต้องการ "
+"และตรวจสอบว่ารูปแบบที่แปลงใช้กับวิธีนั้นได้"
+
+msgid "Display locally"
+msgstr "แสดงในเครื่องด้วย"
+
+msgid "Set up any additional options for streaming"
+msgstr "ตั้งตัวเลือกเพิ่มเติมสำหรับการสตรีม"
+
+msgid "Generated stream output string"
+msgstr "ข้อความกำหนดสตรีมขาออกที่สร้างขึ้น"
+
+msgid "Enable Time-Stretching audio"
+msgstr "เปิดใช้การยืดเวลาเสียง"
+
+msgid "Video quality post-processing level"
+msgstr "ระดับการปรับคุณภาพวิดีโอหลังถอดรหัส"
+
+msgid "Skip H.264 in-loop deblocking filter"
+msgstr "ข้ามตัวกรองลดบล็อกในวงของ H.264"
+
+msgid "x264 preset and tuning selection"
+msgstr "เลือกค่าสำเร็จรูปและการปรับแต่งของ x264"
+
+msgid "RTP over RTSP (TCP)"
+msgstr "RTP ผ่าน RTSP (TCP)"
+
+msgid "Auto raising the interface:"
+msgstr "ยกหน้าต่างขึ้นมาอัตโนมัติ:"
+
+msgid "Use a dark palette"
+msgstr "ใช้ชุดสีมืด"
+
+msgid "Activate updates notifier"
+msgstr "เปิดการแจ้งเตือนรุ่นใหม่"
+
+msgid "Operating System Integration"
+msgstr "การทำงานร่วมกับระบบปฏิบัติการ"
+
+msgid "O&utput"
+msgstr "&ขาออก"
+
+msgid "Accelerated video output (Overlay)"
+msgstr "เร่งการแสดงวิดีโอ (โอเวอร์เลย์)"
+
+msgid "Deinterlacing"
+msgstr "ลดเส้นสลับ"
+
+msgid "Stuff"
+msgstr "อื่น ๆ"
+
+msgid "Run manually"
+msgstr "เรียกด้วยตนเอง"
+
+msgid "Setup schedule"
+msgstr "ตั้งกำหนดเวลา"
+
+msgid "Run on schedule"
+msgstr "เรียกตามกำหนดเวลา"
+
+msgid "Launching an update request..."
+msgstr "กำลังตรวจหารุ่นใหม่..."
+
+msgid "Anaglyph 3D"
+msgstr "สามมิติแบบแอนะกลิฟ"
+
+msgid "Spatial blur"
+msgstr "เบลอเชิงพื้นที่"
+
+msgid "Anti-Flickering"
+msgstr "ลดการกะพริบ"
+
+msgid "Soften"
+msgstr "ทำให้นุ่มนวล"
+
+msgid "Denoiser"
+msgstr "ลดสัญญาณรบกวน"
+
+msgid "Spatial luma strength"
+msgstr "ความแรงความสว่างเชิงพื้นที่"
+
+msgid "Temporal luma strength"
+msgstr "ความแรงความสว่างเชิงเวลา"
+
+msgid "Spatial chroma strength"
+msgstr "ความแรงสีเชิงพื้นที่"
+
+msgid "Temporal chroma strength"
+msgstr "ความแรงสีเชิงเวลา"
+
+msgid ""
+"<p>In order to protect your privacy, <i>VLC media player</i> does <b>not</b> collect personal data or transmit them, not even in anonymized form, to anyone.</p>\n"
+"<p>Nevertheless, <i>VLC</i> is able to automatically retrieve information about the media in your playlist from third party Internet-based services. This includes cover art, track names, artist names and other meta-data.</p>\n"
+"<p>Consequently, this may entail identifying some of your media files to third party entities. Therefore the <i>VLC</i> developers require your express consent for the media player to access the Internet automatically.</p>\n"
+msgstr ""
+"<p>เพื่อปกป้องความเป็นส่วนตัวของคุณ <i>โปรแกรมเล่นสื่อ VLC</i> <b>ไม่</b>เก็บข้อมูลส่วนบุคคลและไม่ส่งให้ผู้ใด แม้ในรูปแบบที่ไม่ระบุตัวตน</p>\n"
+"<p>อย่างไรก็ตาม <i>VLC</i> ดึงข้อมูลของสื่อในเพลย์ลิสต์จากบริการบนอินเทอร์เน็ตของบุคคลที่สามได้โดยอัตโนมัติ เช่น ภาพปก ชื่อเพลง ชื่อศิลปิน และข้อมูลกำกับอื่น ๆ</p>\n"
+"<p>การทำเช่นนี้อาจทำให้บุคคลที่สามรู้ว่าคุณมีแฟ้มสื่อใดบ้าง ผู้พัฒนา <i>VLC</i> จึงต้องขอความยินยอมจากคุณอย่างชัดเจนก่อนให้โปรแกรมเข้าใช้อินเทอร์เน็ตโดยอัตโนมัติ</p>\n"
+
+msgid ""
+"<p>VLC media player is a free and open source media player, encoder, and "
+"streamer made by the volunteers of the <a "
+"href=\"http://www.videolan.org/\"><span style=\" text-decoration: underline;"
+" color:#0057ae;\">VideoLAN</span></a> community.</p><p>VLC uses its internal"
+" codecs, works on essentially every popular platform, and can read almost "
+"all files, CDs, DVDs, network streams, capture cards and other media "
+"formats!</p><p><a href=\"http://www.videolan.org/contribute/\"><span "
+"style=\" text-decoration: underline; color:#0057ae;\">Help and join "
+"us!</span></a>"
+msgstr ""
+"<p>โปรแกรมเล่นสื่อ VLC เป็นโปรแกรมเล่น เข้ารหัส "
+"และสตรีมสื่อแบบเสรีและโอเพนซอร์ส สร้างโดยอาสาสมัครของชุมชน <a "
+"href=\"http://www.videolan.org/\"><span style=\" text-decoration: underline;"
+" color:#0057ae;\">VideoLAN</span></a></p><p>VLC ใช้ตัวถอดรหัสของตัวเอง "
+"ทำงานได้บนแพลตฟอร์มยอดนิยมแทบทั้งหมด และอ่านแฟ้ม ซีดี ดีวีดี สตรีมเครือข่าย "
+"การ์ดจับภาพ และสื่อรูปแบบอื่นได้เกือบทุกชนิด!</p><p><a "
+"href=\"http://www.videolan.org/contribute/\"><span style=\" text-decoration:"
+" underline; color:#0057ae;\">มาช่วยและร่วมกับเรา!</span></a>"

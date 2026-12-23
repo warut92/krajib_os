@@ -1,0 +1,12 @@
+// ปุ่มซ้ายบน (~) สลับภาษาไทย/อังกฤษ
+// อังกฤษ: Shift = ~   AltGr = `      ไทย: Shift = %   AltGr = _
+partial modifier_keys
+xkb_symbols "grave_toggle" {
+    include "level3(ralt_switch)"
+    replace key <TLDE> {
+        type[Group1] = "FOUR_LEVEL",
+        type[Group2] = "FOUR_LEVEL",
+        symbols[Group1] = [ ISO_Next_Group, asciitilde, grave,      asciitilde ],
+        symbols[Group2] = [ ISO_Next_Group, percent,    underscore, percent    ]
+    };
+};

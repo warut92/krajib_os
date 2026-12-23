@@ -1,0 +1,1051 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: thunar\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Edit _Launcher"
+msgstr "แก้ไขปุ่มเ_รียก"
+
+msgid "Edit the selected launcher"
+msgstr "แก้ไขปุ่มเรียกที่เลือก"
+
+msgid "Open in new _Tab"
+msgstr "เปิดในแ_ท็บใหม่"
+
+msgid "Open in new _Window"
+msgstr "เปิดใน_หน้าต่างใหม่"
+
+msgid "Open Item _Location"
+msgstr "เปิด_ตำแหน่งของรายการ"
+
+msgid "Navigate to the folder in which the selected file is located"
+msgstr "ไปยังโฟลเดอร์ที่เก็บแฟ้มที่เลือก"
+
+msgid "Ope_n With Other Application..."
+msgstr "เปิดด้วยโปรแกรม_อื่น..."
+
+msgid "Set Defa_ult Application..."
+msgstr "ตั้งโปรแกรมป_ริยาย..."
+
+msgid ""
+"Create bookmarks for all selected folders. If nothing is selected, the "
+"current folder is bookmarked."
+msgstr ""
+"สร้างที่คั่นหน้าให้โฟลเดอร์ที่เลือกทั้งหมด ถ้าไม่ได้เลือกอะไร "
+"จะคั่นหน้าโฟลเดอร์ปัจจุบัน"
+
+msgid "Send to _Desktop"
+msgstr "ส่งไปที่_พื้นโต๊ะ"
+
+msgid "Ma_ke Link"
+msgstr "สร้าง_ลิงก์"
+
+msgid "Dup_licate"
+msgstr "_ทำสำเนา"
+
+msgid "_Remove from Recent"
+msgstr "_ลบออกจากรายการล่าสุด"
+
+msgid "Remove the selected files from Recent"
+msgstr "ลบแฟ้มที่เลือกออกจากรายการล่าสุด"
+
+msgid "Restore and S_how"
+msgstr "กู้คืนและแ_สดง"
+
+#, c-format
+msgid "Failed to execute file \"%s\" (%s)"
+msgstr "เรียกทำงานแฟ้ม \"%s\" ไม่สำเร็จ (%s)"
+
+msgid "Open folders"
+msgstr "เปิดโฟลเดอร์"
+
+msgid "Bulk _Rename..."
+msgstr "เปลี่ยนชื่อห_ลายแฟ้ม..."
+
+msgid ""
+"Restore the selected file to its original location and open the location in "
+"a new window/tab"
+msgid_plural ""
+"Restore the selected files to their original locations and open the "
+"locations in a new window/tab"
+msgstr[0] ""
+"กู้แฟ้มที่เลือกคืนสู่ตำแหน่งเดิม แล้วเปิดตำแหน่งนั้นในหน้าต่างหรือแท็บใหม่"
+
+#, c-format
+msgid ""
+"No templates installed in\n"
+"\"%s\""
+msgstr ""
+"ไม่มีแม่แบบติดตั้งอยู่ใน\n"
+"\"%s\""
+
+msgid "Ope_n With"
+msgstr "เปิด_ด้วย"
+
+#, c-format
+msgid "Failed to open \"%s\" (%s)"
+msgstr "เปิด \"%s\" ไม่สำเร็จ (%s)"
+
+#, c-format
+msgid "Failed to rename \"%s\" (%s)"
+msgstr "เปลี่ยนชื่อ \"%s\" ไม่สำเร็จ (%s)"
+
+msgid "Rename Launcher Options"
+msgstr "ตัวเลือกการเปลี่ยนชื่อปุ่มเรียก"
+
+msgid "Do you want to rename the launcher, or the file itself?"
+msgstr "ต้องการเปลี่ยนชื่อปุ่มเรียก หรือเปลี่ยนชื่อแฟ้ม?"
+
+msgid "Rename _Launcher"
+msgstr "เปลี่ยนชื่อ_ปุ่มเรียก"
+
+msgid "Rename _File"
+msgstr "เปลี่ยนชื่อแ_ฟ้ม"
+
+msgid "Moving files ..."
+msgstr "กำลังย้ายแฟ้ม..."
+
+#, c-format
+msgid ""
+"Are you sure that you want to\n"
+"permanently delete \"%s\" (%s)?"
+msgstr ""
+"ต้องการลบ\n"
+"\"%s\" (%s) อย่างถาวรหรือไม่?"
+
+msgid "Attention"
+msgstr "โปรดทราบ"
+
+#, c-format
+msgid ""
+"Are you sure that you want to\n"
+"move \"%s\" (%s) to trash ?"
+msgstr ""
+"ต้องการทิ้ง\n"
+"\"%s\" (%s) ลงถังขยะหรือไม่?"
+
+#, c-format
+msgid ""
+"Are you sure that you want to\n"
+"move \"%s\" to trash ?"
+msgstr ""
+"ต้องการทิ้ง\n"
+"\"%s\" ลงถังขยะหรือไม่?"
+
+#, c-format
+msgid ""
+"Are you sure that you want to\n"
+"move the selected file to trash?"
+msgid_plural ""
+"Are you sure that you want to\n"
+"move the %u selected files to trash?"
+msgstr[0] "ต้องการทิ้งแฟ้มที่เลือก %u แฟ้มลงถังขยะหรือไม่?"
+
+msgid "Move to Trash"
+msgstr "ทิ้งลงถังขยะ"
+
+msgid "Empty Trash"
+msgstr "เทถังขยะ"
+
+#, c-format
+msgid "Failed to determine the original path for \"%s\" (%s)"
+msgstr "หาพาธเดิมของ \"%s\" ไม่สำเร็จ (%s)"
+
+#, c-format
+msgid "Could not restore \"%s\" (%s)"
+msgstr "กู้คืน \"%s\" ไม่ได้ (%s)"
+
+#, c-format
+msgid "Failed to set default application for \"%s\" (%s)"
+msgstr "ตั้งโปรแกรมปริยายสำหรับ \"%s\" ไม่สำเร็จ (%s)"
+
+#, c-format
+msgid "Open <i>%s (%s)</i> and other files of type \"%s\" with:"
+msgstr "เปิด <i>%s (%s)</i> และแฟ้มอื่นชนิด \"%s\" ด้วย:"
+
+msgid "Remove application launcher"
+msgstr "ลบปุ่มเรียกโปรแกรม"
+
+msgid "Forget application launcher"
+msgstr "ลืมปุ่มเรียกโปรแกรม"
+
+msgid "Size Column of Folders"
+msgstr "คอลัมน์ขนาดของโฟลเดอร์"
+
+msgid "Show number of containing items"
+msgstr "แสดงจำนวนรายการที่อยู่ภายใน"
+
+msgid "This column is reserved for special locations"
+msgstr "คอลัมน์นี้สงวนไว้สำหรับตำแหน่งพิเศษ"
+
+msgid "E_xpandable Folders"
+msgstr "โฟลเดอร์_กางออกได้"
+
+msgid "Allow tree like expansion of folders"
+msgstr "ให้กางโฟลเดอร์แบบต้นไม้ได้"
+
+msgid "Safely _Remove"
+msgstr "ถอดอุปกรณ์อย่าง_ปลอดภัย"
+
+msgid "Stop the _Multi-Disk Drive"
+msgstr "หยุดไดรฟ์แบบ_หลายดิสก์"
+
+#, c-format
+msgid ""
+"This folder already contains a symbolic link:\n"
+"\"%s\"."
+msgstr ""
+"โฟลเดอร์นี้มีลิงก์สัญลักษณ์อยู่แล้ว:\n"
+"\"%s\""
+
+#, c-format
+msgid ""
+"This folder already contains a folder:\n"
+"\"%s\"."
+msgstr ""
+"โฟลเดอร์นี้มีโฟลเดอร์อยู่แล้ว:\n"
+"\"%s\""
+
+#, c-format
+msgid ""
+"This folder already contains a file:\n"
+"\"%s\" (%s)."
+msgstr ""
+"โฟลเดอร์นี้มีแฟ้มอยู่แล้ว:\n"
+"\"%s\" (%s)"
+
+#, c-format
+msgid ""
+"This folder already contains a file:\n"
+"\"%s\"."
+msgstr ""
+"โฟลเดอร์นี้มีแฟ้มอยู่แล้ว:\n"
+"\"%s\""
+
+msgid "Do you want to replace the link"
+msgstr "ต้องการแทนที่ลิงก์"
+
+msgid "Do you want to replace the existing folder"
+msgstr "ต้องการแทนที่โฟลเดอร์ที่มีอยู่"
+
+msgid "Do you want to replace the existing file"
+msgstr "ต้องการแทนที่แฟ้มที่มีอยู่"
+
+msgid "_Apply the action to all files and folders"
+msgstr "_ทำแบบเดียวกันกับแฟ้มและโฟลเดอร์ทั้งหมด"
+
+msgid "/executable"
+msgstr "/เรียกทำงานได้"
+
+#, c-format
+msgid ""
+"The desktop file %s is in an insecure location and not marked as secure%s. If you do not trust this program, click Cancel.\n"
+"\n"
+msgstr ""
+"แฟ้มเดสก์ท็อป %s อยู่ในตำแหน่งที่ไม่ปลอดภัยและไม่ได้ทำเครื่องหมายว่าปลอดภัย%s ถ้าไม่เชื่อถือโปรแกรมนี้ ให้กด \"ยกเลิก\"\n"
+"\n"
+
+msgid "Mark As _Secure And Launch"
+msgstr "ทำเครื่องหมายว่า_ปลอดภัยและเรียกทำงาน"
+
+msgid "Close split pane with multiple tabs?"
+msgstr "ปิดบานหน้าต่างที่มีหลายแท็บหรือไม่?"
+
+msgid ""
+"The other split pane has multiple open tabs. Closing it will close all these"
+" tabs."
+msgstr ""
+"บานหน้าต่างอีกด้านมีหลายแท็บเปิดอยู่ ถ้าปิดบานนั้น แท็บทั้งหมดจะปิดไปด้วย"
+
+msgid "Close Pane"
+msgstr "ปิดบานหน้าต่าง"
+
+#, c-format
+msgid "The file \"%s\" seems to be executable. What do you want to do with it?"
+msgstr "แฟ้ม \"%s\" ดูเหมือนจะเรียกทำงานได้ ต้องการทำอะไรกับแฟ้มนี้?"
+
+msgid ""
+"The selected files seem to be executable. What do you want to do with them?"
+msgstr "แฟ้มที่เลือกดูเหมือนจะเรียกทำงานได้ ต้องการทำอะไรกับแฟ้มเหล่านี้?"
+
+msgid "Open Shell Script"
+msgstr "เปิดเชลล์สคริปต์"
+
+msgid "Run In _Terminal"
+msgstr "เรียกทำงานใน_เทอร์มินัล"
+
+#, c-format
+msgid "Failed to edit launcher via command \"%s\""
+msgstr "แก้ไขปุ่มเรียกด้วยคำสั่ง \"%s\" ไม่สำเร็จ"
+
+#, c-format
+msgid "A maximum of %u emblems is supported per file."
+msgstr "ใช้ตราสัญลักษณ์ได้ไม่เกิน %u อันต่อแฟ้ม"
+
+msgid "Too many emblems selected"
+msgstr "เลือกตราสัญลักษณ์มากเกินไป"
+
+msgid "Extension only"
+msgstr "นามสกุลเท่านั้น"
+
+msgid "Name and Extension"
+msgstr "ชื่อและนามสกุล"
+
+msgid "Recency"
+msgstr "ความใหม่"
+
+msgid "Location"
+msgstr "ตำแหน่ง"
+
+msgid "Only For Remote Location"
+msgstr "เฉพาะตำแหน่งในเครือข่าย"
+
+msgid "Copy"
+msgstr "คัดลอก"
+
+msgid "Move"
+msgstr "ย้าย"
+
+msgid "Rename"
+msgstr "ตั้งชื่อใหม่"
+
+msgid "Create File"
+msgstr "สร้างแฟ้ม"
+
+msgid "Create Folder"
+msgstr "สร้างโฟลเดอร์"
+
+msgid "Delete (opposite of create)"
+msgstr "ลบ (ตรงข้ามกับสร้าง)"
+
+msgid "Restore (opposite of trash)"
+msgstr "กู้คืน (ตรงข้ามกับทิ้งลงถังขยะ)"
+
+msgid "Unlink"
+msgstr "ลบลิงก์"
+
+msgid "Log operations"
+msgstr "บันทึกปูมการทำงาน"
+
+msgid "Log no operations"
+msgstr "ไม่บันทึกปูมการทำงาน"
+
+msgid "Log only timestamps"
+msgstr "บันทึกปูมเฉพาะเวลา"
+
+msgid "Standalone"
+msgstr "แยกต่างหาก"
+
+msgid "Embedded"
+msgstr "ฝังตัว"
+
+msgid "Only for local files"
+msgstr "เฉพาะแฟ้มในเครื่อง"
+
+#, c-format
+msgid "%s used (%.0f%%)  |  %s free (%.0f%%)"
+msgstr "ใช้ไป %s (%.0f%%)  |  ว่าง %s (%.0f%%)"
+
+#, c-format
+msgid "Free space: %s"
+msgstr "เนื้อที่ว่าง: %s"
+
+#, c-format
+msgid ""
+"The file \"%s\" (%s) already exists. Would you like to replace it?\n"
+"\n"
+"If you replace an existing file, its contents will be overwritten."
+msgstr ""
+"มีแฟ้ม \"%s\" (%s) อยู่แล้ว ต้องการแทนที่หรือไม่?\n"
+"\n"
+"ถ้าแทนที่แฟ้มเดิม เนื้อหาเดิมจะถูกเขียนทับ"
+
+#, c-format
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d แฟ้ม"
+
+msgid ""
+"No operation which can be undone has been performed yet.\n"
+"(For some operations undo is not supported)"
+msgstr ""
+"ยังไม่มีการทำงานที่เรียกคืนได้\n"
+"(การทำงานบางอย่างเรียกคืนไม่ได้)"
+
+msgid "There is no operation to undo"
+msgstr "ไม่มีการทำงานให้เรียกคืน"
+
+msgid ""
+"The operation you are trying to undo does not have any files associated with"
+" it, and thus cannot be undone. "
+msgstr "การทำงานที่ต้องการเรียกคืนไม่มีแฟ้มที่เกี่ยวข้อง จึงเรียกคืนไม่ได้ "
+
+#, c-format
+msgid "%s operation cannot be undone"
+msgstr "เรียกคืนการทำงาน %s ไม่ได้"
+
+msgid ""
+"The following files were overwritten in the operation you are trying to undo"
+" and cannot be restored:\n"
+msgstr "แฟ้มต่อไปนี้ถูกเขียนทับในการทำงานที่ต้องการเรียกคืน จึงกู้คืนไม่ได้:\n"
+
+#, c-format
+msgid "%s operation can only be partially undone"
+msgstr "เรียกคืนการทำงาน %s ได้เพียงบางส่วน"
+
+#, c-format
+msgid "Failed to undo operation '%s'"
+msgstr "เรียกคืนการทำงาน '%s' ไม่สำเร็จ"
+
+msgid "No operation which can be redone available.\n"
+msgstr "ไม่มีการทำงานที่ทำซ้ำได้\n"
+
+msgid "There is no operation to redo"
+msgstr "ไม่มีการทำงานให้ทำซ้ำ"
+
+msgid ""
+"The operation you are trying to redo does not have any files associated with"
+" it, and thus cannot be redone. "
+msgstr "การทำงานที่ต้องการทำซ้ำไม่มีแฟ้มที่เกี่ยวข้อง จึงทำซ้ำไม่ได้ "
+
+#, c-format
+msgid "%s operation cannot be redone"
+msgstr "ทำซ้ำการทำงาน %s ไม่ได้"
+
+msgid ""
+"The following files were overwritten in the operation you are trying to redo"
+" and cannot be restored:\n"
+msgstr "แฟ้มต่อไปนี้ถูกเขียนทับในการทำงานที่ต้องการทำซ้ำ จึงกู้คืนไม่ได้:\n"
+
+#, c-format
+msgid "%s operation can only be partially redone"
+msgstr "ทำซ้ำการทำงาน %s ได้เพียงบางส่วน"
+
+#, c-format
+msgid "Failed to redo operation '%s'"
+msgstr "ทำซ้ำการทำงาน '%s' ไม่สำเร็จ"
+
+#, c-format
+msgid "Undo the latest '%s' operation (%s)"
+msgstr "เรียกคืนการทำงาน '%s' ล่าสุด (%s)"
+
+msgid "Undo the latest operation"
+msgstr "เรียกคืนการทำงานล่าสุด"
+
+#, c-format
+msgid "Redo the latest '%s' operation (%s)"
+msgstr "ทำซ้ำการทำงาน '%s' ล่าสุด (%s)"
+
+msgid "Redo the latest operation"
+msgstr "ทำซ้ำการทำงานล่าสุด"
+
+#, c-format
+msgid "%u item"
+msgid_plural "%u items"
+msgstr[0] "%u รายการ"
+
+msgid "Undo performed"
+msgstr "เรียกคืนแล้ว"
+
+#, c-format
+msgid "%s operation was undone"
+msgstr "เรียกคืนการทำงาน %s แล้ว"
+
+msgid "Redo performed"
+msgstr "ทำซ้ำแล้ว"
+
+#, c-format
+msgid "%s operation was redone"
+msgstr "ทำซ้ำการทำงาน %s แล้ว"
+
+msgid "Folder permissions"
+msgstr "สิทธิ์ของโฟลเดอร์"
+
+msgid "Error while changing file permissions"
+msgstr "เกิดข้อผิดพลาดขณะเปลี่ยนสิทธิ์ของแฟ้ม"
+
+msgid "Thunar Preferences"
+msgstr "ปรับแต่ง Thunar"
+
+msgid "Window Settings"
+msgstr "ค่าตั้งหน้าต่าง"
+
+msgid "Use custom window decorations (only applied to new windows)"
+msgstr "ใช้กรอบหน้าต่างของโปรแกรมเอง (มีผลกับหน้าต่างใหม่เท่านั้น)"
+
+msgid ""
+"Use custom, client-side window decorations instead of global, server-side "
+"ones. - Only applied to new Thunar windows"
+msgstr ""
+"ใช้กรอบหน้าต่างของโปรแกรมเองแทนกรอบจากระบบ - มีผลกับหน้าต่าง Thunar "
+"ใหม่เท่านั้น"
+
+msgid "Use current folder icon as window icon"
+msgstr "ใช้ไอคอนของโฟลเดอร์ปัจจุบันเป็นไอคอนหน้าต่าง"
+
+msgid "Thumbnails"
+msgstr "ภาพย่อ"
+
+msgid "Only show thumbnails for files smaller than:"
+msgstr "แสดงภาพย่อเฉพาะแฟ้มที่เล็กกว่า:"
+
+msgid "Unlimited"
+msgstr "ไม่จำกัด"
+
+msgid ""
+"Custom date format to apply.\n"
+"\n"
+"The most common specifiers are:\n"
+"%d day of month\n"
+"%m month\n"
+"%Y year including century\n"
+"%H hour\n"
+"%M minute\n"
+"%S second\n"
+"\n"
+"For a complete list, search 'Glib.DateTime.format'."
+msgstr ""
+"รูปแบบวันที่ที่กำหนดเอง\n"
+"\n"
+"รหัสที่ใช้บ่อย:\n"
+"%d วันที่\n"
+"%m เดือน\n"
+"%Y ปีแบบเต็ม\n"
+"%H ชั่วโมง\n"
+"%M นาที\n"
+"%S วินาที\n"
+"\n"
+"ดูรายการทั้งหมดได้โดยค้นหา 'Glib.DateTime.format'"
+
+msgid "Icon Style"
+msgstr "รูปแบบไอคอน"
+
+msgid "Use symbolic folder icons"
+msgstr "ใช้ไอคอนโฟลเดอร์แบบสัญลักษณ์"
+
+msgid ""
+"Select this option to use symbolic folder icons instead of regular ones."
+msgstr "เลือกเพื่อใช้ไอคอนโฟลเดอร์แบบสัญลักษณ์แทนแบบปกติ"
+
+msgid "Image Preview"
+msgstr "ดูตัวอย่างรูปภาพ"
+
+msgid "Image Preview Mode:"
+msgstr "โหมดดูตัวอย่างรูปภาพ:"
+
+msgid ""
+"- Standalone: Image Preview uses a separate pane\n"
+"- Embedded: Image Preview is embedded in the left sidepane\n"
+msgstr ""
+"- แยกต่างหาก: แสดงตัวอย่างรูปภาพในบานแยก\n"
+"- ฝังตัว: แสดงตัวอย่างรูปภาพในบานข้างซ้าย\n"
+
+msgid "Tabs and Windows"
+msgstr "แท็บและหน้าต่าง"
+
+msgid "Show full directory paths in tab titles"
+msgstr "แสดงพาธเต็มของไดเรกทอรีในชื่อแท็บ"
+
+msgid ""
+"Select this option to show the full directory path in the tab title instead "
+"of only the directory name"
+msgstr ""
+"เลือกเพื่อแสดงพาธเต็มของไดเรกทอรีในชื่อแท็บ แทนชื่อไดเรกทอรีอย่างเดียว"
+
+msgid "Restore tabs on startup"
+msgstr "เปิดแท็บเดิมเมื่อเริ่มโปรแกรม"
+
+msgid ""
+"Select this option to restore your tabs as they were last time you used "
+"Thunar"
+msgstr "เลือกเพื่อเปิดแท็บเดิมจากการใช้ Thunar ครั้งล่าสุด"
+
+msgid "File Transfer"
+msgstr "การถ่ายโอนแฟ้ม"
+
+msgid ""
+"Indicates the behavior during multiple copies:\n"
+"- Always: all copies are done simultaneously\n"
+"- Local Files Only: simultaneous copies for local (not remote, not attached) files\n"
+"- Local Files Only (Same Devices): if all files are local but on different devices (disks, mount points), copies will be sequential\n"
+"- Local Files Only (Idle Devices): if all files are local but on busy devices (disks, mount points), copies will be sequential\n"
+"- Never: all copies are done sequentially"
+msgstr ""
+"กำหนดพฤติกรรมเมื่อคัดลอกหลายงาน:\n"
+"- เสมอ: คัดลอกทุกงานพร้อมกัน\n"
+"- เฉพาะแฟ้มในเครื่อง: คัดลอกพร้อมกันเฉพาะแฟ้มในเครื่อง (ไม่ใช่เครือข่ายหรืออุปกรณ์ที่ต่ออยู่)\n"
+"- เฉพาะแฟ้มในเครื่อง (อุปกรณ์เดียวกัน): ถ้าทุกแฟ้มอยู่ในเครื่องแต่ต่างอุปกรณ์กัน (ดิสก์ จุดเมานท์) จะคัดลอกทีละงาน\n"
+"- เฉพาะแฟ้มในเครื่อง (อุปกรณ์ที่ว่าง): ถ้าทุกแฟ้มอยู่ในเครื่องแต่อุปกรณ์ไม่ว่าง (ดิสก์ จุดเมานท์) จะคัดลอกทีละงาน\n"
+"- ไม่เลย: คัดลอกทีละงานเสมอ"
+
+msgid "Local Files Only (Same Devices)"
+msgstr "เฉพาะแฟ้มในเครื่อง (อุปกรณ์เดียวกัน)"
+
+msgid "Local Files Only (Idle Devices)"
+msgstr "เฉพาะแฟ้มในเครื่อง (อุปกรณ์ที่ว่าง)"
+
+msgid "Use intermediate file on copy:"
+msgstr "ใช้แฟ้มชั่วคราวขณะคัดลอก:"
+
+msgid ""
+"Use intermediate file '*.partial~' to copy files. This will prevent "
+"fragmented files. The new file will only be shown after the copy was "
+"successfully finished."
+msgstr ""
+"ใช้แฟ้มชั่วคราว '*.partial~' ขณะคัดลอก เพื่อป้องกันแฟ้มไม่ครบ "
+"แฟ้มใหม่จะปรากฏเมื่อคัดลอกเสร็จแล้วเท่านั้น"
+
+msgid "Verify file checksum on copy:"
+msgstr "ตรวจ checksum ของแฟ้มเมื่อคัดลอก:"
+
+msgid ""
+"Compare original file and copy with checksum. This will prevent corrupted "
+"files. Enabling this option will largely increase copy time."
+msgstr ""
+"เทียบแฟ้มต้นฉบับกับสำเนาด้วย checksum เพื่อป้องกันแฟ้มเสีย "
+"ถ้าเปิดใช้จะคัดลอกช้าลงมาก"
+
+msgid "Search"
+msgstr "ค้นหา"
+
+msgid "Include subfolders:"
+msgstr "รวมโฟลเดอร์ย่อย:"
+
+msgid "Execute shell scripts:"
+msgstr "เรียกทำงานเชลล์สคริปต์:"
+
+msgid "Shortcuts"
+msgstr "ทางลัด"
+
+msgid "Window"
+msgstr "หน้าต่าง"
+
+msgid "View"
+msgstr "มุมมอง"
+
+msgid "Status Bar"
+msgstr "แถบสถานะ"
+
+msgid "Error while processing file operation"
+msgstr "เกิดข้อผิดพลาดขณะจัดการแฟ้ม"
+
+msgid "Size on Disk:"
+msgstr "ขนาดบนดิสก์:"
+
+msgid "Content:"
+msgstr "เนื้อหา:"
+
+msgid "Capacity:"
+msgstr "ความจุ:"
+
+msgid "Highlight"
+msgstr "เน้นสี"
+
+msgid ""
+"It looks like <a href=\"https://wiki.gnome.org/Projects/gvfs\">gvfs</a> is not available.\n"
+"This feature will not work. <a href=\"https://docs.xfce.org/xfce/thunar/unix-filesystem#gnome_virtual_file_system\">[Read more]</a>"
+msgstr ""
+"ดูเหมือนว่าไม่มี <a href=\"https://wiki.gnome.org/Projects/gvfs\">gvfs</a>\n"
+"คุณสมบัตินี้จึงใช้ไม่ได้ <a href=\"https://docs.xfce.org/xfce/thunar/unix-filesystem#gnome_virtual_file_system\">[อ่านเพิ่มเติม]</a>"
+
+msgid "Example.txt"
+msgstr "ตัวอย่าง.txt"
+
+msgid "Set _Foreground"
+msgstr "ตั้งสี_ตัวอักษร"
+
+msgid "Set _Background"
+msgstr "ตั้งสี_พื้นหลัง"
+
+#, c-format
+msgid "Select an Icon for \"%s\" (%s)"
+msgstr "เลือกไอคอนสำหรับ \"%s\" (%s)"
+
+#, c-format
+msgid "Failed to change icon of \"%s\" (%s)"
+msgstr "เปลี่ยนไอคอนของ \"%s\" ไม่สำเร็จ (%s)"
+
+#, c-format
+msgid "%s (%s) - Properties"
+msgstr "%s (%s) - คุณสมบัติ"
+
+msgid "Link Targets:"
+msgstr "เป้าหมายของลิงก์:"
+
+msgid "Close this window, cancel further changes."
+msgstr "ปิดหน้าต่างนี้และยกเลิกการเปลี่ยนแปลงที่เหลือ"
+
+msgid "Rename items listed above, keep this window open."
+msgstr "เปลี่ยนชื่อรายการข้างบน โดยไม่ปิดหน้าต่างนี้"
+
+msgid "Recent"
+msgstr "ล่าสุด"
+
+msgid "Browse recently used files"
+msgstr "ดูแฟ้มที่ใช้ล่าสุด"
+
+#, c-format
+msgid "%u item (%s, %s)"
+msgid_plural "%u items (%s, %s)"
+msgstr[0] "%u รายการ (%s, %s)"
+
+msgid "_Reversed Order"
+msgstr "กลับ_ลำดับ"
+
+msgid "Reverse the sort order"
+msgstr "กลับลำดับการเรียง"
+
+msgid "By _Modification Date"
+msgstr "ตาม_วันที่แก้ไข"
+
+msgctxt ""
+"Select by Pattern dialog: tooltips on label for pattern entry textbox"
+msgid ""
+"Files whose name matches the wildcard pattern you enter will be selected in "
+"the main window."
+msgstr "แฟ้มที่ชื่อตรงกับแพตเทิร์นที่ป้อนจะถูกเลือกในหน้าต่างหลัก"
+
+msgctxt "Select by Pattern dialog: tooltips: pattern entry text box"
+msgid ""
+"? matches exactly one character,\n"
+"* matches any number of characters, including zero.\n"
+"\n"
+"For example: *.txt, file??.png, pict\n"
+"\n"
+"Without any * or ? wildcards, the pattern will match anywhere in a name. With wildcards, the pattern must match at both the start and the end of a name."
+msgstr ""
+"? ตรงกับอักขระหนึ่งตัวพอดี\n"
+"* ตรงกับอักขระกี่ตัวก็ได้ รวมถึงไม่มีเลย\n"
+"\n"
+"ตัวอย่าง: *.txt, file??.png, pict\n"
+"\n"
+"ถ้าไม่มี * หรือ ? แพตเทิร์นจะตรงกับส่วนใดของชื่อก็ได้ ถ้ามี แพตเทิร์นต้องตรงทั้งต้นชื่อและท้ายชื่อ"
+
+msgctxt "Select by Pattern dialog: tooltips: case sensitive checkbox"
+msgid ""
+"If enabled, letter case must match the pattern.\n"
+"Examp* would match Example.txt and not example.txt"
+msgstr ""
+"ถ้าเปิดใช้ ตัวพิมพ์เล็กใหญ่ต้องตรงกับแพตเทิร์น\n"
+"Examp* จะตรงกับ Example.txt แต่ไม่ตรงกับ example.txt"
+
+msgctxt "Select by Pattern dialog: labels: match diacritics checkbox"
+msgid "_Match diacritics"
+msgstr "ตรงตามเ_ครื่องหมายกำกับอักษร"
+
+msgctxt "Select by Pattern dialog: tooltips: match diacritics checkbox"
+msgid ""
+"If enabled, require accents to match the pattern.\n"
+"Rés* would match Résumé.txt and not Resume.txt"
+msgstr ""
+"ถ้าเปิดใช้ เครื่องหมายกำกับอักษรต้องตรงกับแพตเทิร์น\n"
+"Rés* จะตรงกับ Résumé.txt แต่ไม่ตรงกับ Resume.txt"
+
+msgid "Show size"
+msgstr "แสดงขนาด"
+
+msgid "Size in bytes"
+msgstr "ขนาดเป็นไบต์"
+
+msgid "Show size in bytes"
+msgstr "แสดงขนาดเป็นไบต์"
+
+msgid "Filetype"
+msgstr "ชนิดแฟ้ม"
+
+msgid "Show filetype"
+msgstr "แสดงชนิดแฟ้ม"
+
+msgid "Display Name"
+msgstr "ชื่อที่แสดง"
+
+msgid "Show display name"
+msgstr "แสดงชื่อที่แสดง"
+
+msgid "Last Modified"
+msgstr "แก้ไขล่าสุด"
+
+msgid "Show last modified"
+msgstr "แสดงเวลาแก้ไขล่าสุด"
+
+msgid "Hidden Files Count"
+msgstr "จำนวนแฟ้มที่ซ่อน"
+
+msgid "Show hidden files count"
+msgstr "แสดงจำนวนแฟ้มที่ซ่อน"
+
+msgid "Configure the Toolbar"
+msgstr "ปรับแต่งแถบเครื่องมือ"
+
+msgid ""
+"Configure the order and visibility of toolbar items.\n"
+"Note that toolbar items are always executed for the current directory."
+msgstr ""
+"กำหนดลำดับและการแสดงรายการบนแถบเครื่องมือ\n"
+"รายการบนแถบเครื่องมือจะทำงานกับไดเรกทอรีปัจจุบันเสมอ"
+
+msgid "De_fault Order"
+msgstr "ลำดับ_ปริยาย"
+
+msgid "_Symbolic Icons"
+msgstr "ไอคอนแบบ_สัญลักษณ์"
+
+msgid "Use symbolic icons instead of regular ones (if available)."
+msgstr "ใช้ไอคอนแบบสัญลักษณ์แทนแบบปกติ (ถ้ามี)"
+
+msgid "Only visible when the menubar is hidden"
+msgstr "แสดงเมื่อซ่อนแถบเมนูเท่านั้น"
+
+msgid "Comparing checksums..."
+msgstr "กำลังเทียบ checksum..."
+
+#, c-format
+msgid "%.*s (copy %u)%s"
+msgstr "%.*s (สำเนา %u)%s"
+
+#, c-format
+msgid "link to %.*s%s"
+msgstr "ลิงก์ไปยัง %.*s%s"
+
+#, c-format
+msgid "link %u to %.*s%s"
+msgstr "ลิงก์ %u ไปยัง %.*s%s"
+
+msgid "Search: "
+msgstr "ค้นหา: "
+
+#, c-format
+msgid "%s (%d hidden)"
+msgstr "%s (ซ่อนอยู่ %d)"
+
+#, c-format
+msgid "Last Modified: %s"
+msgstr "แก้ไขล่าสุด: %s"
+
+msgid "shortcut"
+msgstr "ปุ่มเรียก"
+
+msgid "mountable"
+msgstr "เมานท์ได้"
+
+msgid "Close Ta_b"
+msgstr "ปิดแ_ท็บ"
+
+msgid "_Undo"
+msgstr "เรี_ยกคืน"
+
+msgid "Red_o"
+msgstr "ทำ_ซ้ำ"
+
+msgid "Edit Thunars Preferences"
+msgstr "แก้ไขการปรับแต่งของ Thunar"
+
+msgid "S_plit View"
+msgstr "แ_บ่งมุมมอง"
+
+msgid "Switch Focused Split View Pane"
+msgstr "สลับโฟกัสระหว่างบานที่แบ่งไว้"
+
+msgid "Locatio_n Selector"
+msgstr "ตัวเลือก_ตำแหน่ง"
+
+msgid "_Text Style"
+msgstr "แบบ_ข้อความ"
+
+msgid "Traditional text box showing the current path"
+msgstr "ช่องข้อความแบบดั้งเดิมที่แสดงพาธปัจจุบัน"
+
+msgid "_Buttons Style"
+msgstr "แบบ_ปุ่ม"
+
+msgid "_Image Preview"
+msgstr "_ดูตัวอย่างรูปภาพ"
+
+msgid "Change the visibility of this window's image preview"
+msgstr "เปลี่ยนการแสดงตัวอย่างรูปภาพของหน้าต่างนี้"
+
+msgid "Configure _Toolbar..."
+msgstr "ปรับแต่งแถบเครื่อง_มือ..."
+
+msgid "Configure the toolbar"
+msgstr "ปรับแต่งแถบเครื่องมือ"
+
+msgid "Cl_ear Saved Folder View Settings"
+msgstr "_ล้างค่ามุมมองของโฟลเดอร์ที่บันทึกไว้"
+
+msgid "Show _File Highlight"
+msgstr "แสดงการเ_น้นสีแฟ้ม"
+
+msgid ""
+"Toggles the display of file highlight which can be configured in the file "
+"specific property dialog"
+msgstr "เปิดหรือปิดการเน้นสีแฟ้ม ซึ่งตั้งค่าได้ในหน้าต่างคุณสมบัติของแฟ้ม"
+
+msgid "F_ile System"
+msgstr "_ระบบแฟ้ม"
+
+msgid "_Desktop"
+msgstr "_พื้นโต๊ะ"
+
+msgid "_Computer"
+msgstr "_คอมพิวเตอร์"
+
+msgid "_Recent"
+msgstr "_ล่าสุด"
+
+msgid "Display recently used files"
+msgstr "แสดงแฟ้มที่ใช้ล่าสุด"
+
+msgid "_Trash"
+msgstr "_ถังขยะ"
+
+msgid "Browse _Network"
+msgstr "ดูเ_ครือข่าย"
+
+msgid "_Back"
+msgstr "_ถอยกลับ"
+
+msgid "_Forward"
+msgstr "ถั_ดไป"
+
+msgid "_Search for Files..."
+msgstr "_ค้นหาแฟ้ม..."
+
+msgid "Search for a specific file in the current folder and Recent"
+msgstr "ค้นหาแฟ้มในโฟลเดอร์ปัจจุบันและรายการล่าสุด"
+
+msgid "Cancel search for files"
+msgstr "ยกเลิกการค้นหาแฟ้ม"
+
+msgid "Show the menu"
+msgstr "แสดงเมนู"
+
+msgid "Size: "
+msgstr "ขนาด: "
+
+msgid "Search with Catfish..."
+msgstr "ค้นหาด้วย Catfish..."
+
+msgid "Restore Selected Items"
+msgstr "กู้คืนรายการที่เลือก"
+
+msgid "Create directory"
+msgstr "สร้างไดเรกทอรี"
+
+msgid "Failed to display `Recent`"
+msgstr "แสดง `ล่าสุด` ไม่สำเร็จ"
+
+msgid "Select an image to preview"
+msgstr "เลือกรูปภาพเพื่อดูตัวอย่าง"
+
+msgid "Failed to launch search with Catfish"
+msgstr "เรียก Catfish เพื่อค้นหาไม่สำเร็จ"
+
+msgid "Change the active view type"
+msgstr "เปลี่ยนชนิดมุมมอง"
+
+msgid "View Switcher"
+msgstr "ตัวสลับมุมมอง"
+
+msgid "Location Bar"
+msgstr "แถบตำแหน่ง"
+
+msgid "Security:"
+msgstr "การรักษาความปลอดภัย:"
+
+msgid "Allow this file to _run as a .desktop file"
+msgstr "ให้แฟ้มนี้_ทำงานเป็นแฟ้ม .desktop ได้"
+
+msgid ""
+"Select this to enable executable permission bit(+x). Thunar will not launch "
+"the .desktop file if not set."
+msgstr ""
+"เลือกเพื่อเปิดสิทธิ์เรียกทำงาน (+x) ถ้าไม่ตั้งไว้ Thunar จะไม่เรียกทำงานแฟ้ม"
+" .desktop"
+
+msgid "Set this file as trusted"
+msgstr "ตั้งแฟ้มนี้ว่าเชื่อถือได้"
+
+msgid ""
+"Select this option to trust this .desktop file. This will generate a "
+"checksum of the file and store it via gvfs. The additional check will "
+"protect from malicious launchers which e.g. pretend to be a picture, having "
+"the executable flag pre-set"
+msgstr ""
+"เลือกเพื่อเชื่อถือแฟ้ม .desktop นี้ ระบบจะสร้าง checksum "
+"ของแฟ้มและเก็บไว้ผ่าน gvfs เพื่อป้องกันปุ่มเรียกที่เป็นอันตราย เช่น "
+"แฟ้มที่ปลอมเป็นรูปภาพและตั้งสิทธิ์เรียกทำงานมาแล้ว"
+
+msgid "Send email"
+msgstr "ส่งอีเมล"
+
+msgid "Delete action"
+msgstr "ลบการกระทำ"
+
+msgid "Confi_gure custom actions..."
+msgstr "ตั้งค่า_การกระทำที่กำหนดเอง..."
+
+msgid "Open Terminal Here"
+msgstr "เปิดเทอร์มินัลที่นี่"
+
+msgid "Example for a custom action"
+msgstr "ตัวอย่างการกระทำที่กำหนดเอง"
+
+msgid "file name of the selected file"
+msgstr "ชื่อแฟ้มที่เลือก"
+
+msgid "file names of all selected files"
+msgstr "ชื่อของทุกแฟ้มที่เลือก"
+
+msgid "path of the selected file's directory"
+msgstr "พาธของไดเรกทอรีที่เก็บแฟ้มที่เลือก"
+
+msgid "paths of all selected files' directories"
+msgstr "พาธของไดเรกทอรีของทุกแฟ้มที่เลือก"
+
+msgid "path of the selected file including the file name"
+msgstr "พาธของแฟ้มที่เลือก รวมชื่อแฟ้ม"
+
+msgid "paths of all selected files including the file names"
+msgstr "พาธของทุกแฟ้มที่เลือก รวมชื่อแฟ้ม"
+
+msgid "_Range (min-max):"
+msgstr "_ช่วง (ต่ำสุด-สูงสุด):"
+
+msgid ""
+"If the command should operate on say two or three files, enter the numerical"
+" range 2-3. If there are no limits, this string should be empty."
+msgstr ""
+"ถ้าคำสั่งควรทำงานกับแฟ้มสองหรือสามแฟ้ม ให้ป้อนช่วง 2-3 ถ้าไม่จำกัด "
+"ให้เว้นว่างไว้"
+
+msgid "_Directories **"
+msgstr "ไ_ดเรกทอรี **"
+
+msgid ""
+"This page lists the conditions under which the action will appear in the file managers context menus. The file patterns are specified as a list of simple file patterns separated by semicolons (e.g. *.txt;*.doc). For an action to appear in the context menu of a file or folder, at least one of these patterns must match the name of the file or folder. Additionally, you can specify that the action should only appear for certain kinds of files.\n"
+"\n"
+"** The custom action will be eligible to appear in the toolbar."
+msgstr ""
+"หน้านี้กำหนดเงื่อนไขที่จะแสดงการกระทำในเมนูคลิกขวาของตัวจัดการแฟ้ม แพตเทิร์นของแฟ้มเป็นรายการคั่นด้วยอัฒภาค (เช่น *.txt;*.doc) การกระทำจะปรากฏในเมนูของแฟ้มหรือโฟลเดอร์ เมื่อชื่อตรงกับแพตเทิร์นอย่างน้อยหนึ่งอัน และยังกำหนดให้ปรากฏเฉพาะแฟ้มบางชนิดได้ด้วย\n"
+"\n"
+"** การกระทำนี้จะเลือกแสดงบนแถบเครื่องมือได้"
+
+msgid ""
+"Configure custom actions that will appear in the file manager's context menus and/or toolbar.\n"
+"These actions are applicable to folders or certain kinds of files.\n"
+"\n"
+"Check the <a href=\"https://docs.xfce.org/xfce/thunar/custom-actions\">documentation</a> for a collection of custom action examples."
+msgstr ""
+"ตั้งค่าการกระทำที่กำหนดเองซึ่งจะปรากฏในเมนูคลิกขวาและ/หรือแถบเครื่องมือของตัวจัดการแฟ้ม\n"
+"ใช้ได้กับโฟลเดอร์หรือแฟ้มบางชนิด\n"
+"\n"
+"ดูตัวอย่างได้ใน<a href=\"https://docs.xfce.org/xfce/thunar/custom-actions\">เอกสารประกอบ</a>"
+
+msgid "File Browser"
+msgstr "ตัวดูแฟ้ม"

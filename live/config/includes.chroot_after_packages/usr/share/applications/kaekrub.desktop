@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=KaeKrub (beta)
+Name[th]=แก้ครับ (รุ่นทดสอบ)
+Comment=Edit PDF files on the web
+Comment[th]=แก้ไข PDF บนเว็บ
+Keywords=pdf;แก้ไข;
+Exec=exo-open --launch WebBrowser https://beta.kaekrub.pages.dev/
+Icon=kaekrub
+Categories=Office;
+StartupNotify=false

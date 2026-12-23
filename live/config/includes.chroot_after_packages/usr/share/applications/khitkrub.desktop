@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=KhitKrub
+Name[th]=คิดครับ
+Comment=Spreadsheets on the web
+Comment[th]=ตารางคำนวณบนเว็บ
+Keywords=excel;spreadsheet;calc;ตาราง;คำนวณ;
+Exec=exo-open --launch WebBrowser https://khitkrub.app/
+Icon=khitkrub
+Categories=Office;
+StartupNotify=false

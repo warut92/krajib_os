@@ -1,0 +1,9 @@
+# ไม่ติดตั้งเอกสารและคำแปลภาษาอื่น เพื่อลดขนาด (เก็บไทย อังกฤษ และไฟล์ลิขสิทธิ์)
+path-exclude=/usr/share/man/*
+path-exclude=/usr/share/info/*
+path-exclude=/usr/share/gtk-doc/*
+path-exclude=/usr/share/doc/*
+path-include=/usr/share/doc/*/copyright
+path-exclude=/usr/share/locale/*/LC_MESSAGES/*
+path-include=/usr/share/locale/th/LC_MESSAGES/*
+path-include=/usr/share/locale/en*/LC_MESSAGES/*

@@ -1,0 +1,213 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-whiskermenu-plugin\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Add to Autostart"
+msgstr "เพิ่มในรายการเริ่มอัตโนมัติ"
+
+msgid "Choose which menu to popup by instance ID"
+msgstr "เลือกเมนูที่จะเปิดตามรหัสอินสแตนซ์"
+
+msgid "Menu _height:"
+msgstr "ความ_สูงเมนู:"
+
+msgid "Menu _width:"
+msgstr "ความ_กว้างเมนู:"
+
+msgid "No applications found"
+msgstr "ไม่พบโปรแกรม"
+
+msgid "P_rofile:"
+msgstr "โ_พรไฟล์:"
+
+msgid "Panel Button"
+msgstr "ปุ่มบนพาเนล"
+
+msgid "Popup menu at center of screen"
+msgstr "เปิดเมนูที่กลางจอ"
+
+msgid "Position _search entry on bottom"
+msgstr "วาง_ช่องค้นหาไว้ด้านล่าง"
+
+msgid "Position cate_gories on bottom"
+msgstr "วาง_หมวดไว้ด้านล่าง"
+
+msgid "Position cate_gories on left"
+msgstr "วาง_หมวดไว้ด้านซ้าย"
+
+msgid "Position categories _horizontally"
+msgstr "วางหมวดในแนว_นอน"
+
+msgid "Position commands next to search _entry"
+msgstr "วางคำสั่งไว้ข้างช่อง_ค้นหา"
+
+msgid "Position pro_file on bottom"
+msgstr "วางโ_พรไฟล์ไว้ด้านล่าง"
+
+msgid "Print available menu instance IDs"
+msgstr "แสดงรหัสอินสแตนซ์ของเมนูที่มี"
+
+msgid "Recently Used"
+msgstr "ใช้ล่าสุด"
+
+#, c-format
+msgid "Remove action \"%s\"?"
+msgstr "ลบการกระทำ \"%s\" หรือไม่?"
+
+msgid "Remove from Autostart"
+msgstr "ลบออกจากรายการเริ่มอัตโนมัติ"
+
+msgid "Remove from Favorites"
+msgstr "ลบออกจากรายการโปรด"
+
+msgid "Remove selected action"
+msgstr "ลบการกระทำที่เลือก"
+
+msgid "Round Picture"
+msgstr "รูปวงกลม"
+
+#, c-format
+msgid "Run %s"
+msgstr "เรียก %s"
+
+msgid "Run in Terminal"
+msgstr "เรียกทำงานในเทอร์มินัล"
+
+msgid "Search Actio_ns"
+msgstr "การกระทำของการ_ค้นหา"
+
+msgid "Search Action"
+msgstr "การกระทำของการค้นหา"
+
+msgid "Search for Files"
+msgstr "ค้นหาแฟ้ม"
+
+msgid "Search the Web"
+msgstr "ค้นหาในเว็บ"
+
+msgid "Select Command"
+msgstr "เลือกคำสั่ง"
+
+msgid "Select an Icon"
+msgstr "เลือกไอคอน"
+
+msgid "Session Commands"
+msgstr "คำสั่งของวาระ"
+
+msgid "Show a menu to easily access installed applications"
+msgstr "แสดงเมนูเพื่อเรียกใช้โปรแกรมที่ติดตั้งไว้ได้ง่าย"
+
+msgid "Show application _descriptions"
+msgstr "แสดง_คำบรรยายโปรแกรม"
+
+msgid "Show application too_ltips"
+msgstr "แสดงคำ_อธิบายโปรแกรมเมื่อชี้"
+
+msgid "Show as _icons"
+msgstr "แสดงเป็นไ_อคอน"
+
+msgid "Show as lis_t"
+msgstr "แสดงเป็น_รายการ"
+
+msgid "Show as t_ree"
+msgstr "แสดงเป็นแ_ผนผัง"
+
+msgid "Show c_onfirmation dialog"
+msgstr "แสดงกล่อง_ยืนยัน"
+
+msgid "Show cate_gory names"
+msgstr "แสดงชื่อ_หมวด"
+
+msgid "Show generic application _names"
+msgstr "แสดง_ชื่อทั่วไปของโปรแกรม"
+
+msgid "Sort Alphabetically A-Z"
+msgstr "เรียงตามตัวอักษร ก-ฮ"
+
+msgid "Sort Alphabetically Z-A"
+msgstr "เรียงตามตัวอักษร ฮ-ก"
+
+msgid "Sort ca_tegories"
+msgstr "เ_รียงลำดับหมวด"
+
+msgid "Square Picture"
+msgstr "รูปสี่เหลี่ยม"
+
+msgid "Stay _visible when focus is lost"
+msgstr "แสดง_ค้างไว้เมื่อเสียโฟกัส"
+
+msgid "Suspe_nd"
+msgstr "_พักเครื่อง"
+
+msgid "Switch _User"
+msgstr "_สลับผู้ใช้"
+
+msgid "Switch categories by _hovering"
+msgstr "สลับหมวดด้วยการ_ชี้"
+
+msgid "The action will be deleted permanently."
+msgstr "การกระทำนี้จะถูกลบอย่างถาวร"
+
+msgid "Title"
+msgstr "ชื่อ"
+
+#, c-format
+msgid ""
+"To unhide it you have to manually remove the file \"%s\" or open the file "
+"and remove the line \"%s\"."
+msgstr "ถ้าจะเลิกซ่อน ต้องลบแฟ้ม \"%s\" ด้วยตนเอง หรือเปิดแฟ้มแล้วลบบรรทัด \"%s\""
+
+msgid "Unable to add launcher to desktop."
+msgstr "เพิ่มปุ่มเรียกลงบนพื้นโต๊ะไม่ได้"
+
+msgid "Unable to add launcher to panel."
+msgstr "เพิ่มปุ่มเรียกลงบนพาเนลไม่ได้"
+
+msgid "Unable to edit launcher."
+msgstr "แก้ไขปุ่มเรียกไม่ได้"
+
+#, c-format
+msgid "Unable to open the following url: %s"
+msgstr "ไม่สามารถเปิด URL ต่อไปนี้ได้: %s"
+
+msgid "Use a single _panel row"
+msgstr "ใช้_พาเนลแถวเดียว"
+
+msgid "Whisker Menu"
+msgstr "เมนู Whisker"
+
+msgid "Wikipedia"
+msgstr "วิกิพีเดีย"
+
+msgid "_Appearance"
+msgstr "_รูปปรากฏ"
+
+msgid "_Behavior"
+msgstr "_พฤติกรรม"
+
+msgid "_Commands"
+msgstr "_คำสั่ง"
+
+msgid "_Edit Applications"
+msgstr "แ_ก้ไขโปรแกรม"
+
+msgid "_Lock Screen"
+msgstr "_ล็อคหน้าจอ"
+
+msgid "_Pattern:"
+msgstr "แ_พตเทิร์น:"
+
+msgid "_Regular expression"
+msgstr "_นิพจน์เรกิวลาร์"
+
+msgid "_Settings Manager"
+msgstr "_ตัวจัดการค่าตั้ง"
+
+msgid "_Title:"
+msgstr "_ชื่อ:"

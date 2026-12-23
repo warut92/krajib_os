@@ -1,0 +1,2051 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: nm-applet\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "NetworkManager connection editor"
+msgstr "ตัวแก้ไขการเชื่อมต่อของ NetworkManager"
+
+msgid ""
+"NetworkManager is a system service for managing and configuring your network"
+" connections and devices."
+msgstr ""
+"NetworkManager "
+"เป็นบริการของระบบสำหรับจัดการและตั้งค่าการเชื่อมต่อและอุปกรณ์เครือข่าย"
+
+msgid ""
+"The nm-connection-editor program works with NetworkManager to create and "
+"edit existing connection profiles for NetworkManager."
+msgstr ""
+"โปรแกรม nm-connection-editor ใช้สร้างและแก้ไขโพรไฟล์การเชื่อมต่อของ "
+"NetworkManager"
+
+msgid "The NetworkManager Developers"
+msgstr "ผู้พัฒนา NetworkManager"
+
+msgid "Advanced Network Configuration"
+msgstr "ตั้งค่าเครือข่ายขั้นสูง"
+
+msgid ""
+"Set this to true to disable notifications when Wi-Fi networks are available."
+msgstr "ตั้งเป็น true เพื่อปิดการแจ้งเตือนเมื่อมีเครือข่าย Wi-Fi"
+
+msgid "Disable WiFi Create"
+msgstr "ปิดการสร้าง WiFi"
+
+msgid "Suppress broadband device unlock prompt"
+msgstr "ไม่ต้องถามเพื่อปลดล็อคอุปกรณ์อินเทอร์เน็ตมือถือ"
+
+msgid ""
+"Set to true to not prompt for PIN/PUK when providing it is required to "
+"unlock a broadband device."
+msgstr ""
+"ตั้งเป็น true เพื่อไม่ให้ถาม PIN/PUK "
+"เมื่อต้องปลดล็อคอุปกรณ์อินเทอร์เน็ตมือถือ"
+
+msgid "Show the applet in notification area"
+msgstr "แสดงแอปเพล็ตในพื้นที่แจ้งเหตุ"
+
+msgid ""
+"Set to FALSE to disable displaying the applet in the notification area."
+msgstr "ตั้งเป็น FALSE เพื่อไม่แสดงแอปเพล็ตในพื้นที่แจ้งเหตุ"
+
+msgid "802.1X authentication"
+msgstr "การยืนยันตัวตน 802.1X"
+
+msgid "_Cancel"
+msgstr "_ยกเลิก"
+
+msgid "_Network name"
+msgstr "_ชื่อเครือข่าย"
+
+msgid "ad-hoc"
+msgstr "เฉพาะกิจ"
+
+msgid "secure."
+msgstr "ปลอดภัย"
+
+msgid "insecure."
+msgstr "ไม่ปลอดภัย"
+
+msgid "Sending unlock code…"
+msgstr "กำลังส่งรหัสปลดล็อค…"
+
+msgid "New Mobile Broadband connection…"
+msgstr "การเชื่อมต่ออินเทอร์เน็ตมือถือใหม่…"
+
+msgid "You are now connected to the Mobile Broadband network."
+msgstr "เชื่อมต่อกับเครือข่ายอินเทอร์เน็ตมือถือแล้ว"
+
+msgid "Mobile Broadband network."
+msgstr "เครือข่ายอินเทอร์เน็ตมือถือ"
+
+#, c-format
+msgid "Preparing mobile broadband connection “%s”…"
+msgstr "กำลังเตรียมการเชื่อมต่ออินเทอร์เน็ตมือถือ “%s”…"
+
+#, c-format
+msgid "Configuring mobile broadband connection “%s”…"
+msgstr "กำลังตั้งค่าการเชื่อมต่ออินเทอร์เน็ตมือถือ “%s”…"
+
+#, c-format
+msgid "User authentication required for mobile broadband connection “%s”…"
+msgstr "การเชื่อมต่ออินเทอร์เน็ตมือถือ “%s” ต้องยืนยันตัวตน…"
+
+#, c-format
+msgid "Requesting a network address for “%s”…"
+msgstr "กำลังขอที่อยู่เครือข่ายสำหรับ “%s”…"
+
+#, c-format
+msgid "Mobile broadband connection “%s” active"
+msgstr "การเชื่อมต่ออินเทอร์เน็ตมือถือ “%s” ทำงานอยู่"
+
+#, c-format
+msgid "Ethernet Networks (%s)"
+msgstr "เครือข่ายแบบสาย (%s)"
+
+#, c-format
+msgid "Ethernet Network (%s)"
+msgstr "เครือข่ายแบบสาย (%s)"
+
+msgid "Ethernet Networks"
+msgstr "เครือข่ายแบบสาย"
+
+msgid "Ethernet Network"
+msgstr "เครือข่ายแบบสาย"
+
+msgid "You are now connected to the ethernet network."
+msgstr "เชื่อมต่อกับเครือข่ายแบบสายแล้ว"
+
+#, c-format
+msgid "Preparing ethernet network connection “%s”…"
+msgstr "กำลังเตรียมการเชื่อมต่อแบบสาย “%s”…"
+
+#, c-format
+msgid "Configuring ethernet network connection “%s”…"
+msgstr "กำลังตั้งค่าการเชื่อมต่อแบบสาย “%s”…"
+
+#, c-format
+msgid "User authentication required for ethernet network connection “%s”…"
+msgstr "การเชื่อมต่อแบบสาย “%s” ต้องยืนยันตัวตน…"
+
+#, c-format
+msgid "Requesting an ethernet network address for “%s”…"
+msgstr "กำลังขอที่อยู่เครือข่ายแบบสายสำหรับ “%s”…"
+
+#, c-format
+msgid "Ethernet network connection “%s” active"
+msgstr "การเชื่อมต่อแบบสาย “%s” ทำงานอยู่"
+
+msgid "_OK"
+msgstr "_ตกลง"
+
+msgid "_Connect to Hidden Wi-Fi Network…"
+msgstr "เ_ชื่อมต่อกับเครือข่าย Wi-Fi ที่ซ่อนอยู่…"
+
+msgid "Create _New Wi-Fi Network…"
+msgstr "_สร้างเครือข่าย Wi-Fi ใหม่…"
+
+msgid "Insufficient privileges."
+msgstr "สิทธิ์ไม่เพียงพอ"
+
+#, c-format
+msgid "Wi-Fi Networks (%s)"
+msgstr "เครือข่าย Wi-Fi (%s)"
+
+#, c-format
+msgid "Wi-Fi Network (%s)"
+msgstr "เครือข่าย Wi-Fi (%s)"
+
+msgid "Wi-Fi Network"
+msgid_plural "Wi-Fi Networks"
+msgstr[0] "เครือข่าย Wi-Fi"
+
+msgid "Wi-Fi is disabled"
+msgstr "ปิด Wi-Fi อยู่"
+
+msgid "Wi-Fi is disabled by hardware switch"
+msgstr "Wi-Fi ถูกปิดด้วยสวิตช์ที่ตัวเครื่อง"
+
+msgid "_Available networks"
+msgstr "_เครือข่ายที่มี"
+
+msgid "Wi-Fi Networks Available"
+msgstr "มีเครือข่าย Wi-Fi"
+
+msgid "Use the network menu to connect to a Wi-Fi network"
+msgstr "ใช้เมนูเครือข่ายเพื่อเชื่อมต่อ Wi-Fi"
+
+#, c-format
+msgid "You are now connected to the Wi-Fi network “%s”."
+msgstr "เชื่อมต่อกับเครือข่าย Wi-Fi “%s” แล้ว"
+
+#, c-format
+msgid "Preparing Wi-Fi network connection “%s”…"
+msgstr "กำลังเตรียมการเชื่อมต่อ Wi-Fi “%s”…"
+
+#, c-format
+msgid "Configuring Wi-Fi network connection “%s”…"
+msgstr "กำลังตั้งค่าการเชื่อมต่อ Wi-Fi “%s”…"
+
+#, c-format
+msgid "User authentication required for Wi-Fi network “%s”…"
+msgstr "เครือข่าย Wi-Fi “%s” ต้องยืนยันตัวตน…"
+
+#, c-format
+msgid "Requesting a Wi-Fi network address for “%s”…"
+msgstr "กำลังขอที่อยู่เครือข่าย Wi-Fi สำหรับ “%s”…"
+
+#, c-format
+msgid "Wi-Fi network connection “%s” active: %s (%d%%)"
+msgstr "การเชื่อมต่อ Wi-Fi “%s” ทำงานอยู่: %s (%d%%)"
+
+#, c-format
+msgid "Wi-Fi network connection “%s” active"
+msgstr "การเชื่อมต่อ Wi-Fi “%s” ทำงานอยู่"
+
+msgid "More addresses"
+msgstr "ที่อยู่เพิ่มเติม"
+
+msgctxt "Wi-Fi/Ethernet security"
+msgid "None"
+msgstr "ไม่มี"
+
+msgid "Primary DNS"
+msgstr "DNS หลัก"
+
+msgid "Secondary DNS"
+msgstr "DNS รอง"
+
+msgid "Tertiary DNS"
+msgstr "DNS ที่สาม"
+
+msgid "Security"
+msgstr "การรักษาความปลอดภัย"
+
+msgid "Hotspot"
+msgstr "ฮอตสปอต"
+
+msgid "Password"
+msgstr "รหัสผ่าน"
+
+msgid ""
+"Copyright © 2004-2017 Red Hat, Inc.\n"
+"Copyright © 2005-2008 Novell, Inc.\n"
+"and many other community contributors and translators"
+msgstr ""
+"สงวนลิขสิทธิ์ © 2004-2017 Red Hat, Inc.\n"
+"สงวนลิขสิทธิ์ © 2005-2008 Novell, Inc.\n"
+"และผู้ร่วมสมทบกับผู้แปลอีกมากมายในชุมชน"
+
+#, c-format
+msgid "A password is required to connect to “%s”."
+msgstr "ต้องใช้รหัสผ่านเพื่อเชื่อมต่อกับ “%s”"
+
+#, c-format
+msgid ""
+"The mobile broadband device “%s” requires a SIM PIN code before it can be "
+"used."
+msgstr ""
+"อุปกรณ์อินเทอร์เน็ตมือถือ “%s” ต้องใช้รหัส PIN ของซิมก่อนจึงจะใช้งานได้"
+
+#, c-format
+msgid ""
+"The mobile broadband device “%s” requires a SIM PUK code before it can be "
+"used."
+msgstr ""
+"อุปกรณ์อินเทอร์เน็ตมือถือ “%s” ต้องใช้รหัส PUK ของซิมก่อนจึงจะใช้งานได้"
+
+msgid "Connection had no VPN setting"
+msgstr "การเชื่อมต่อไม่มีค่าตั้ง VPN"
+
+#, c-format
+msgid "Failed to write connection to VPN UI: %s (%d)"
+msgstr "เขียนการเชื่อมต่อไปยังหน้าต่าง VPN ไม่สำเร็จ: %s (%d)"
+
+msgid "Failed to write connection to VPN UI: incomplete write"
+msgstr "เขียนการเชื่อมต่อไปยังหน้าต่าง VPN ไม่สำเร็จ: เขียนไม่ครบ"
+
+msgid "Don’t show this message again"
+msgstr "ไม่ต้องแสดงข้อความนี้อีก"
+
+#, c-format
+msgid ""
+"\n"
+"The VPN connection “%s” disconnected because the network connection was interrupted."
+msgstr ""
+"\n"
+"การเชื่อมต่อ VPN “%s” ถูกตัด เพราะการเชื่อมต่อเครือข่ายขาดหาย"
+
+#, c-format
+msgid ""
+"\n"
+"The VPN connection “%s” failed because the network connection was interrupted."
+msgstr ""
+"\n"
+"เชื่อมต่อ VPN “%s” ไม่สำเร็จ เพราะการเชื่อมต่อเครือข่ายขาดหาย"
+
+#, c-format
+msgid ""
+"\n"
+"The VPN connection “%s” failed because the VPN service stopped unexpectedly."
+msgstr ""
+"\n"
+"เชื่อมต่อ VPN “%s” ไม่สำเร็จ เพราะบริการ VPN หยุดทำงานกะทันหัน"
+
+#, c-format
+msgid ""
+"\n"
+"The VPN connection “%s” failed because the VPN service returned invalid configuration."
+msgstr ""
+"\n"
+"เชื่อมต่อ VPN “%s” ไม่สำเร็จ เพราะบริการ VPN ส่งค่าตั้งที่ไม่ถูกต้อง"
+
+#, c-format
+msgid ""
+"\n"
+"The VPN connection “%s” failed because the connection attempt timed out."
+msgstr ""
+"\n"
+"เชื่อมต่อ VPN “%s” ไม่สำเร็จ เพราะหมดเวลารอ"
+
+#, c-format
+msgid ""
+"\n"
+"The VPN connection “%s” failed because the VPN service did not start in time."
+msgstr ""
+"\n"
+"เชื่อมต่อ VPN “%s” ไม่สำเร็จ เพราะบริการ VPN เริ่มทำงานไม่ทันเวลา"
+
+#, c-format
+msgid ""
+"\n"
+"The VPN connection “%s” failed because the VPN service failed to start."
+msgstr ""
+"\n"
+"เชื่อมต่อ VPN “%s” ไม่สำเร็จ เพราะบริการ VPN เริ่มทำงานไม่ได้"
+
+#, c-format
+msgid ""
+"\n"
+"The VPN connection “%s” failed because there were no valid VPN secrets."
+msgstr ""
+"\n"
+"เชื่อมต่อ VPN “%s” ไม่สำเร็จ เพราะไม่มีรหัสลับ VPN ที่ใช้ได้"
+
+#, c-format
+msgid ""
+"\n"
+"The VPN connection “%s” failed because of invalid VPN secrets."
+msgstr ""
+"\n"
+"เชื่อมต่อ VPN “%s” ไม่สำเร็จ เพราะรหัสลับ VPN ไม่ถูกต้อง"
+
+#, c-format
+msgid ""
+"\n"
+"The VPN connection “%s” failed."
+msgstr ""
+"\n"
+"เชื่อมต่อ VPN “%s” ไม่สำเร็จ"
+
+#, c-format
+msgid ""
+"\n"
+"The VPN connection “%s” failed because the VPN service failed to start.\n"
+"\n"
+"%s"
+msgstr ""
+"\n"
+"เชื่อมต่อ VPN “%s” ไม่สำเร็จ เพราะบริการ VPN เริ่มทำงานไม่ได้\n"
+"\n"
+"%s"
+
+#, c-format
+msgid ""
+"\n"
+"The VPN connection “%s” failed to start.\n"
+"\n"
+"%s"
+msgstr ""
+"\n"
+"เริ่มการเชื่อมต่อ VPN “%s” ไม่สำเร็จ\n"
+"\n"
+"%s"
+
+msgid "_Configure VPN…"
+msgstr "_ตั้งค่า VPN…"
+
+msgid "_Add a VPN connection…"
+msgstr "เ_พิ่มการเชื่อมต่อ VPN…"
+
+msgid "NetworkManager is not running…"
+msgstr "NetworkManager ไม่ได้ทำงานอยู่…"
+
+msgid "Enable _Wi-Fi"
+msgstr "เปิด _Wi-Fi"
+
+msgid "Edit Connections…"
+msgstr "แก้ไขการเชื่อมต่อ…"
+
+#, c-format
+msgid "You are now connected to “%s”."
+msgstr "เชื่อมต่อกับ “%s” แล้ว"
+
+#, c-format
+msgid "Preparing network connection “%s”…"
+msgstr "กำลังเตรียมการเชื่อมต่อเครือข่าย “%s”…"
+
+#, c-format
+msgid "User authentication required for network connection “%s”…"
+msgstr "การเชื่อมต่อเครือข่าย “%s” ต้องยืนยันตัวตน…"
+
+#, c-format
+msgid "Network connection “%s” active"
+msgstr "การเชื่อมต่อเครือข่าย “%s” ทำงานอยู่"
+
+#, c-format
+msgid "Starting VPN connection “%s”…"
+msgstr "กำลังเริ่มการเชื่อมต่อ VPN “%s”…"
+
+#, c-format
+msgid "User authentication required for VPN connection “%s”…"
+msgstr "การเชื่อมต่อ VPN “%s” ต้องยืนยันตัวตน…"
+
+#, c-format
+msgid "Requesting a VPN address for “%s”…"
+msgstr "กำลังขอที่อยู่ VPN สำหรับ “%s”…"
+
+msgid "VPN connection active"
+msgstr "การเชื่อมต่อ VPN ทำงานอยู่"
+
+msgid ""
+"IP addresses identify your computer on the network. Click the “Add” button "
+"to add an IP address."
+msgstr ""
+"ที่อยู่ IP ใช้ระบุเครื่องของคุณบนเครือข่าย กดปุ่ม “เพิ่ม” เพื่อเพิ่มที่อยู่ "
+"IP"
+
+msgid "_Add"
+msgstr "เ_พิ่ม"
+
+msgid "C_reate…"
+msgstr "_สร้าง…"
+
+msgid "Choose a Connection Type"
+msgstr "เลือกชนิดการเชื่อมต่อ"
+
+msgid ""
+"Select the type of connection you wish to create.\n"
+"\n"
+"If you are creating a VPN, and the VPN connection you wish to create does not appear in the list, you may not have the correct VPN plugin installed."
+msgstr ""
+"เลือกชนิดการเชื่อมต่อที่ต้องการสร้าง\n"
+"\n"
+"ถ้าจะสร้าง VPN แต่ไม่มีชนิดที่ต้องการในรายการ อาจเป็นเพราะยังไม่ได้ติดตั้งปลั๊กอิน VPN ที่ถูกต้อง"
+
+msgid "_Device"
+msgstr "อุ_ปกรณ์"
+
+msgid "Round-robin"
+msgstr "เวียนรอบ"
+
+msgid "Active backup"
+msgstr "ตัวหลักและตัวสำรอง"
+
+msgid "Broadcast"
+msgstr "กระจายทั้งหมด"
+
+msgid "Adaptive transmit load balancing"
+msgstr "สมดุลโหลดการส่งแบบปรับตัว"
+
+msgid "Adaptive load balancing"
+msgstr "สมดุลโหลดแบบปรับตัว"
+
+msgid "MII (recommended)"
+msgstr "MII (แนะนำ)"
+
+msgid "Bonded _connections"
+msgstr "_การเชื่อมต่อที่ผูกรวม"
+
+msgid "M_ode"
+msgstr "โ_หมด"
+
+msgid "Monitoring _frequency"
+msgstr "_ความถี่การตรวจสอบ"
+
+msgid "ms"
+msgstr "มิลลิวินาที"
+
+msgid "_Interface name"
+msgstr "ชื่อ_อินเทอร์เฟซ"
+
+msgid "_Link Monitoring"
+msgstr "_ตรวจสอบลิงก์"
+
+msgid "ARP _targets"
+msgstr "เ_ป้าหมาย ARP"
+
+msgid ""
+"An IP address, or a comma-separated list of IP addresses, to look for when "
+"checking the link status."
+msgstr ""
+"ที่อยู่ IP หรือรายการที่อยู่ IP คั่นด้วยจุลภาค ที่ใช้ตรวจสอบสถานะลิงก์"
+
+msgid "Link _up delay"
+msgstr "หน่วงเวลาลิงก์_ขึ้น"
+
+msgid "Link _down delay"
+msgstr "หน่วงเวลาลิงก์_ลง"
+
+msgid "_Primary"
+msgstr "_หลัก"
+
+msgid ""
+"The interface name of the primary device. If set, this device will always be"
+" the active port when it is available."
+msgstr ""
+"ชื่ออินเทอร์เฟซของอุปกรณ์หลัก ถ้ากำหนดไว้ "
+"จะใช้อุปกรณ์นี้เป็นพอร์ตทำงานเสมอเมื่อพร้อมใช้"
+
+msgid "Path _cost"
+msgstr "_ต้นทุนเส้นทาง"
+
+msgid "_Priority"
+msgstr "_ความสำคัญ"
+
+msgid "_Hairpin mode"
+msgstr "โหมดแ_ฮร์พิน"
+
+msgid "Bridged _connections"
+msgstr "_การเชื่อมต่อที่บริดจ์"
+
+msgid "_Forward delay"
+msgstr "_หน่วงเวลาส่งต่อ"
+
+msgid "_Hello time"
+msgstr "เ_วลา hello"
+
+msgid "STP forwarding delay, in seconds"
+msgstr "เวลาหน่วงการส่งต่อของ STP เป็นวินาที"
+
+msgid "s"
+msgstr "วิ"
+
+msgid "STP hello time, in seconds"
+msgstr "เวลา hello ของ STP เป็นวินาที"
+
+msgid "Enable I_GMP snooping"
+msgstr "เปิด I_GMP snooping"
+
+msgid ""
+"Controls whether IGMP snooping is enabled for this bridge. Note that if "
+"snooping was automatically disabled due to hash collisions, the system may "
+"refuse to enable the feature until the collisions are resolved."
+msgstr ""
+"ควบคุมการเปิด IGMP snooping สำหรับบริดจ์นี้ ถ้า snooping "
+"ถูกปิดอัตโนมัติเพราะแฮชชนกัน ระบบอาจไม่ยอมเปิดจนกว่าจะแก้การชนได้"
+
+msgid "Enable _STP (Spanning Tree Protocol)"
+msgstr "เปิด _STP (Spanning Tree Protocol)"
+
+msgid ""
+"Controls whether Spanning Tree Protocol (STP) is enabled for this bridge"
+msgstr "ควบคุมการเปิด Spanning Tree Protocol (STP) สำหรับบริดจ์นี้"
+
+msgid ""
+"STP priority for this bridge. Lower values are “better”; the lowest priority"
+" bridge will be elected the root bridge."
+msgstr ""
+"ความสำคัญ STP ของบริดจ์นี้ ค่ายิ่งต่ำยิ่ง “ดี” "
+"บริดจ์ที่มีค่าต่ำสุดจะได้เป็นบริดจ์ราก"
+
+msgid "_Max age"
+msgstr "_อายุสูงสุด"
+
+msgid "STP maximum message age, in seconds"
+msgstr "อายุสูงสุดของข้อความ STP เป็นวินาที"
+
+msgid "_Aging time"
+msgstr "เ_วลาหมดอายุ"
+
+msgid "The Ethernet MAC address aging time, in seconds"
+msgstr "เวลาหมดอายุของที่อยู่ MAC เป็นวินาที"
+
+msgid "Group _forward mask"
+msgstr "มาสก์ส่งต่อก_ลุ่ม"
+
+msgid ""
+"A mask of 16 bits, each corresponding to a group address in the range from "
+"01:80:C2:00:00:00 to 01:80:C2:00:00:0F that must be forwarded. The mask "
+"can’t have bits 0, 1 or 2 set because they are used for STP, MAC pause "
+"frames and LACP."
+msgstr ""
+"มาสก์ 16 บิต แต่ละบิตแทนที่อยู่กลุ่มในช่วง 01:80:C2:00:00:00 ถึง "
+"01:80:C2:00:00:0F ที่ต้องส่งต่อ ตั้งบิต 0, 1 หรือ 2 ไม่ได้ เพราะใช้กับ STP, "
+"เฟรมหยุดชั่วคราวของ MAC และ LACP"
+
+msgid "_Use Data Center Bridging (DCB) for this connection"
+msgstr "ใ_ช้ Data Center Bridging (DCB) กับการเชื่อมต่อนี้"
+
+msgid "Flow Control"
+msgstr "ควบคุมการไหล"
+
+msgid "Feature"
+msgstr "คุณสมบัติ"
+
+msgid "Enable"
+msgstr "เปิดใช้งาน"
+
+msgid "Advertise"
+msgstr "ประกาศ"
+
+msgid "Willing"
+msgstr "ยอมรับค่า"
+
+msgid "Priority"
+msgstr "ความสำคัญ"
+
+msgid "Options…"
+msgstr "ตัวเลือก…"
+
+msgid "Priority Groups"
+msgstr "กลุ่มความสำคัญ"
+
+msgid "Fabric"
+msgstr "แฟบริก"
+
+msgid "Priority Flow Control"
+msgstr "ควบคุมการไหลตามความสำคัญ"
+
+msgid "Enable or disable priority pause transmission for each User Priority."
+msgstr "เปิดหรือปิดการส่งคำสั่งหยุดชั่วคราวสำหรับแต่ละลำดับความสำคัญของผู้ใช้"
+
+msgid "Traffic Class"
+msgstr "ชั้นข้อมูล"
+
+msgid "Strict Bandwidth"
+msgstr "แบนด์วิดท์แบบเข้มงวด"
+
+msgid "Priority Bandwidth"
+msgstr "แบนด์วิดท์ตามความสำคัญ"
+
+msgid "Group Bandwidth"
+msgstr "แบนด์วิดท์ของกลุ่ม"
+
+msgid "Group ID"
+msgstr "รหัสกลุ่ม"
+
+msgid "Enter the priority group ID for each User Priority."
+msgstr "ป้อนรหัสกลุ่มความสำคัญสำหรับแต่ละลำดับความสำคัญของผู้ใช้"
+
+msgid ""
+"Enter the allowed link bandwidth percent each Priority Group may use. The "
+"sum of all groups must total 100%."
+msgstr ""
+"ป้อนร้อยละของแบนด์วิดท์ลิงก์ที่แต่ละกลุ่มความสำคัญใช้ได้ "
+"ผลรวมทุกกลุ่มต้องเป็น 100%"
+
+msgid ""
+"Enter the percentage of priority group bandwidth each user priority may use."
+msgstr "ป้อนร้อยละของแบนด์วิดท์กลุ่มที่แต่ละลำดับความสำคัญของผู้ใช้ใช้ได้"
+
+msgid "Enable or disable strict bandwidth for each user priority."
+msgstr "เปิดหรือปิดแบนด์วิดท์แบบเข้มงวดสำหรับแต่ละลำดับความสำคัญของผู้ใช้"
+
+msgid "Enter the traffic class for each user priority."
+msgstr "ป้อนชั้นข้อมูลสำหรับแต่ละลำดับความสำคัญของผู้ใช้"
+
+msgid "_Username"
+msgstr "ชื่_อผู้ใช้"
+
+msgid "Username used to authenticate with the PPPoE service."
+msgstr "ชื่อผู้ใช้สำหรับยืนยันตัวตนกับบริการ PPPoE"
+
+msgid ""
+"Only initiate sessions with access concentrators that provide the specified "
+"service. For most providers this should be left blank."
+msgstr ""
+"เริ่มวาระเฉพาะกับเครื่องที่ให้บริการตามที่ระบุ "
+"ผู้ให้บริการส่วนใหญ่ให้เว้นว่างไว้"
+
+msgid "_Service"
+msgstr "_บริการ"
+
+msgid "Password used to authenticate with the PPPoE service."
+msgstr "รหัสผ่านสำหรับยืนยันตัวตนกับบริการ PPPoE"
+
+msgid "_Password"
+msgstr "_รหัสผ่าน"
+
+msgid "PPP _interface"
+msgstr "_อินเทอร์เฟซ PPP"
+
+msgid "P_arent interface"
+msgstr "อินเทอร์เฟซแ_ม่"
+
+msgid "An arbitrary name to assign to the newly created PPP interface."
+msgstr "ชื่อที่ต้องการตั้งให้อินเทอร์เฟซ PPP ที่สร้างใหม่"
+
+msgid "The interface on which the PPP connection will be established."
+msgstr "อินเทอร์เฟซที่จะใช้สร้างการเชื่อมต่อ PPP"
+
+msgid "C_laim interface"
+msgstr "_จองอินเทอร์เฟซ"
+
+msgid ""
+"If selected, the connection will take exclusive control of the interface and"
+" it won’t be possible to activate another connection on it. Note that the "
+"option can only be used for Ethernet interfaces. nm-applet is able to "
+"activate the connection only if this option is selected."
+msgstr ""
+"ถ้าเลือก การเชื่อมต่อนี้จะใช้อินเทอร์เฟซแต่ผู้เดียว "
+"และจะเปิดการเชื่อมต่ออื่นบนอินเทอร์เฟซนี้ไม่ได้ "
+"ใช้ได้กับอินเทอร์เฟซแบบสายเท่านั้น และ nm-applet "
+"จะเปิดการเชื่อมต่อได้ก็ต่อเมื่อเลือกตัวเลือกนี้"
+
+msgid "Half"
+msgstr "ครึ่ง"
+
+msgid "Full"
+msgstr "เต็มที่"
+
+msgid "_Port"
+msgstr "_พอร์ต"
+
+msgid "C_loned MAC address"
+msgstr "ที่อยู่ MAC ที่เ_ลียนแบบ"
+
+msgid "Wake on LAN"
+msgstr "ปลุกเครื่องผ่าน LAN"
+
+msgid "De_fault"
+msgstr "ค่าป_ริยาย"
+
+msgid "_Ignore"
+msgstr "ไ_ม่สนใจ"
+
+msgid "_Wake on LAN password"
+msgstr "_รหัสผ่านปลุกเครื่องผ่าน LAN"
+
+msgid ""
+"Wake-on-LAN password (an Ethernet MAC). It is only valid for magic packets."
+msgstr ""
+"รหัสผ่านปลุกเครื่องผ่าน LAN (รูปแบบที่อยู่ MAC) ใช้ได้กับ magic packet "
+"เท่านั้น"
+
+msgid "Lin_k negotiation"
+msgstr "เ_จรจาลิงก์"
+
+msgid ""
+"Device link negotiation. If “Manual” is chosen, “Speed” and “Duplex” values "
+"will be forced without checking the device compatibility. If unsure, leave "
+"here “Ignore” or pick “Automatic”."
+msgstr ""
+"การเจรจาลิงก์ของอุปกรณ์ ถ้าเลือก “กำหนดเอง” จะบังคับใช้ค่า “ความเร็ว” และ "
+"“ดูเพล็กซ์” โดยไม่ตรวจว่าอุปกรณ์รองรับหรือไม่ ถ้าไม่แน่ใจให้คง “ไม่สนใจ” "
+"ไว้หรือเลือก “อัตโนมัติ”"
+
+msgid "_Speed"
+msgstr "ความเ_ร็ว"
+
+msgid ""
+"Speed value for static link negotiation, required only when “Ignore” and "
+"“Automatic” options are not selected. Before specifying a speed value be "
+"sure your device supports it."
+msgstr ""
+"ความเร็วสำหรับการเจรจาลิงก์แบบคงที่ ต้องใช้เมื่อไม่ได้เลือก “ไม่สนใจ” และ "
+"“อัตโนมัติ” ก่อนระบุความเร็ว ให้ตรวจสอบว่าอุปกรณ์รองรับ"
+
+msgid "Duple_x"
+msgstr "_ดูเพล็กซ์"
+
+msgid ""
+"Duplex value for static link negotiation, required only when “Ignore” and "
+"“Automatic” options are not selected. Before specifying a duplex mode be "
+"sure your device supports it."
+msgstr ""
+"ดูเพล็กซ์สำหรับการเจรจาลิงก์แบบคงที่ ต้องใช้เมื่อไม่ได้เลือก “ไม่สนใจ” และ "
+"“อัตโนมัติ” ก่อนระบุดูเพล็กซ์ ให้ตรวจสอบว่าอุปกรณ์รองรับ"
+
+msgid "Yes"
+msgstr "ใช่"
+
+msgid "No"
+msgstr "ไม่"
+
+msgid "All _users may connect to this network"
+msgstr "ผู้ใช้_ทุกคนเชื่อมต่อเครือข่ายนี้ได้"
+
+msgid "Automatically connect to _VPN"
+msgstr "เชื่อมต่อ _VPN โดยอัตโนมัติ"
+
+msgid "Firewall _zone"
+msgstr "โ_ซนไฟร์วอลล์"
+
+msgid "_Metered connection"
+msgstr "การเชื่อมต่อแบบ_คิดตามปริมาณ"
+
+msgid ""
+"NetworkManager indicates to applications whether the connection is metered "
+"and therefore data usage should be restricted. Select which value (“Yes” or "
+"“No”) to indicate to applications, or “Automatic” to use a default value "
+"based on the connection type and other heuristics."
+msgstr ""
+"NetworkManager จะบอกโปรแกรมต่าง ๆ "
+"ว่าการเชื่อมต่อนี้คิดค่าบริการตามปริมาณหรือไม่ เพื่อให้จำกัดการใช้ข้อมูล "
+"เลือก “ใช่” หรือ “ไม่” หรือเลือก “อัตโนมัติ” "
+"เพื่อใช้ค่าปริยายตามชนิดการเชื่อมต่อ"
+
+msgid "Connect _automatically with priority"
+msgstr "เชื่อมต่อ_อัตโนมัติ โดยมีลำดับความสำคัญ"
+
+msgid ""
+"Connection priority for automatic activation. Connections with higher "
+"numbers are preferred when selecting profiles for automatic activation. "
+"Default value is 0."
+msgstr ""
+"ลำดับความสำคัญในการเชื่อมต่ออัตโนมัติ ตัวเลขสูงกว่าจะถูกเลือกก่อน "
+"ค่าปริยายคือ 0"
+
+msgid "Connected"
+msgstr "เชื่อมต่อ"
+
+msgid "_Transport mode"
+msgstr "โ_หมดขนส่ง"
+
+msgid "Device name"
+msgstr "ชื่ออุปกรณ์"
+
+msgid "Parent device"
+msgstr "อุปกรณ์แม่"
+
+msgid "Mode"
+msgstr "โหมด"
+
+msgid "Local IP"
+msgstr "IP ฝั่งนี้"
+
+msgid "Remote IP"
+msgstr "IP ฝั่งโน้น"
+
+msgid "Input key"
+msgstr "กุญแจขาเข้า"
+
+msgid "Output key"
+msgstr "กุญแจขาออก"
+
+msgid "_Method"
+msgstr "_วิธีการ"
+
+msgid ""
+"The DHCP client identifier allows the network administrator to customize "
+"your computer’s configuration. If you wish to use a DHCP client identifier, "
+"enter it here."
+msgstr ""
+"รหัสไคลเอนต์ DHCP ช่วยให้ผู้ดูแลเครือข่ายปรับค่าตั้งของเครื่องคุณได้ "
+"ถ้าต้องการใช้ ให้ป้อนที่นี่"
+
+msgid "D_HCP client ID"
+msgstr "รหัสไคลเอนต์ D_HCP"
+
+msgid "S_earch domains"
+msgstr "โดเมน_ค้นหา"
+
+msgid "DNS ser_vers"
+msgstr "เ_ซิร์ฟเวอร์ DNS"
+
+msgid "Enabled (prefer public address)"
+msgstr "เปิดใช้ (เลือกที่อยู่สาธารณะก่อน)"
+
+msgid "Enabled (prefer temporary address)"
+msgstr "เปิดใช้ (เลือกที่อยู่ชั่วคราวก่อน)"
+
+msgid "Stable privacy"
+msgstr "ความเป็นส่วนตัวแบบคงที่"
+
+msgid ""
+"IP addresses of domain name servers used to resolve host names. Use commas "
+"to separate multiple domain name server addresses. Link-local addresses will"
+" be automatically scoped to the connecting interface."
+msgstr ""
+"ที่อยู่ IP ของเซิร์ฟเวอร์ DNS ที่ใช้ค้นชื่อโฮสต์ คั่นหลายที่อยู่ด้วยจุลภาค "
+"ที่อยู่แบบ link-local จะผูกกับอินเทอร์เฟซที่เชื่อมต่อโดยอัตโนมัติ"
+
+msgid "IPv6 _privacy extensions"
+msgstr "ส่วนขยาย_ความเป็นส่วนตัว IPv6"
+
+msgid ""
+"If enabled, it makes the kernel generate a temporary IPv6 address in "
+"addition to the public one generated from MAC address. This enhances "
+"privacy, but could cause problems in some applications. If set to "
+"\"Default\", the value from NetworkManager global configuration is used. If "
+"that is also unset, use the kernel default value read from file "
+"\"/proc/sys/net/ipv6/conf/default/use_tempaddr\""
+msgstr ""
+"ถ้าเปิดใช้ เคอร์เนลจะสร้างที่อยู่ IPv6 "
+"ชั่วคราวเพิ่มจากที่อยู่สาธารณะซึ่งสร้างจากที่อยู่ MAC "
+"ช่วยเพิ่มความเป็นส่วนตัว แต่อาจทำให้บางโปรแกรมมีปัญหา ถ้าตั้งเป็น "
+"\"ค่าปริยาย\" จะใช้ค่าจากการตั้งค่าส่วนกลางของ NetworkManager "
+"และถ้าไม่ได้ตั้งไว้ จะใช้ค่าของเคอร์เนลจากแฟ้ม "
+"\"/proc/sys/net/ipv6/conf/default/use_tempaddr\""
+
+msgid "IPv6 address _generation mode"
+msgstr "โหมด_สร้างที่อยู่ IPv6"
+
+msgid "Check"
+msgstr "ตรวจสอบ"
+
+msgid "Strict"
+msgstr "เข้มงวด"
+
+msgid "_Device name"
+msgstr "_ชื่ออุปกรณ์"
+
+msgid "The name of the MACsec device."
+msgstr "ชื่ออุปกรณ์ MACsec"
+
+msgid "_Parent device"
+msgstr "อุปกรณ์แ_ม่"
+
+msgid ""
+"The parent interface name or parent connection UUID from which this MACSEC "
+"interface should be created."
+msgstr ""
+"ชื่ออินเทอร์เฟซแม่ หรือ UUID ของการเชื่อมต่อแม่ ที่จะใช้สร้างอินเทอร์เฟซ "
+"MACSEC นี้"
+
+msgid ""
+"The parent interface name or parent connection UUID from which this MACsec "
+"interface should be created"
+msgstr ""
+"ชื่ออินเทอร์เฟซแม่ หรือ UUID ของการเชื่อมต่อแม่ ที่จะใช้สร้างอินเทอร์เฟซ "
+"MACsec นี้"
+
+msgid "Keys"
+msgstr "กุญแจ"
+
+msgid "_Mode"
+msgstr "โ_หมด"
+
+msgid ""
+"Specifies how the CAK (Connectivity Association Key) for MKA (MACsec Key "
+"Agreement) is obtained. For the EAP mode, fill the parameters in the 802.1X "
+"security page"
+msgstr ""
+"ระบุวิธีรับ CAK (Connectivity Association Key) สำหรับ MKA (MACsec Key "
+"Agreement) ถ้าใช้โหมด EAP ให้กรอกพารามิเตอร์ในหน้าความปลอดภัย 802.1X"
+
+msgid "The pre-shared Connectivity Association Key"
+msgstr "กุญแจ Connectivity Association Key ที่แบ่งปันไว้ล่วงหน้า"
+
+msgid "The pre-shared Connectivity-association Key Name"
+msgstr "ชื่อกุญแจ Connectivity Association ที่แบ่งปันไว้ล่วงหน้า"
+
+msgid "Parameters"
+msgstr "พารามิเตอร์"
+
+msgid "_Validation"
+msgstr "_การตรวจสอบ"
+
+msgid "Specifies the validation mode for incoming frames"
+msgstr "ระบุโหมดตรวจสอบเฟรมขาเข้า"
+
+msgid "_SCI port"
+msgstr "_พอร์ต SCI"
+
+msgid "The port component of the SCI (Secure Channel Identifier)"
+msgstr "ส่วนพอร์ตของ SCI (Secure Channel Identifier)"
+
+msgid "_Encrypt"
+msgstr "เ_ข้ารหัส"
+
+msgid "Whether the transmitted traffic must be encrypted"
+msgstr "กำหนดว่าต้องเข้ารหัสข้อมูลที่ส่งหรือไม่"
+
+msgid "Nu_mber"
+msgstr "_หมายเลข"
+
+msgid "N_etwork ID"
+msgstr "_รหัสเครือข่าย"
+
+msgid "Change…"
+msgstr "เปลี่ยน…"
+
+msgid "Allowed methods"
+msgstr "วิธีที่อนุญาต"
+
+msgid "None"
+msgstr "ไม่มี"
+
+msgid "For browser only"
+msgstr "สำหรับเบราว์เซอร์เท่านั้น"
+
+msgid "Use this proxy configuration for only browser clients/schemes."
+msgstr "ใช้ค่าตั้งพร็อกซีนี้กับเบราว์เซอร์เท่านั้น"
+
+msgid "PAC script"
+msgstr "สคริปต์ PAC"
+
+msgid "URL from where the PAC script is to be obtained."
+msgstr "URL สำหรับดึงสคริปต์ PAC"
+
+msgid "Import script from a file…"
+msgstr "นำเข้าสคริปต์จากแฟ้ม…"
+
+msgid "Method"
+msgstr "วิธีการ"
+
+msgid "Ad_vanced…"
+msgstr "_ขั้นสูง…"
+
+msgid "Set by controller"
+msgstr "กำหนดโดยตัวควบคุม"
+
+msgid "Ethernet port state"
+msgstr "สถานะพอร์ตแบบสาย"
+
+msgid "Team Advanced Options"
+msgstr "ตัวเลือกขั้นสูงของการรวมทีม"
+
+msgid "_Queue ID"
+msgstr "_รหัสคิว"
+
+msgid ""
+"Number of bursts of unsolicited NAs and gratuitous ARP packets sent after "
+"port is enabled or disabled."
+msgstr ""
+"จำนวนชุดของแพ็กเก็ต NA และ ARP แบบไม่ได้ร้องขอที่จะส่งหลังเปิดหรือปิดพอร์ต"
+
+msgid "ID of queue which this port should be mapped to."
+msgstr "รหัสคิวที่จะจับคู่กับพอร์ตนี้"
+
+msgid "Active-Backup runner options"
+msgstr "ตัวเลือกของตัวจัดการแบบหลักและสำรอง"
+
+msgid "_Port priority"
+msgstr "_ความสำคัญของพอร์ต"
+
+msgid ""
+"Value is positive number in milliseconds. Specifies an interval between "
+"bursts of notify-peer packets."
+msgstr "จำนวนบวกหน่วยมิลลิวินาที ระบุช่วงห่างระหว่างชุดแพ็กเก็ต notify-peer"
+
+msgid "Port priority. The higher number means higher priority."
+msgstr "ความสำคัญของพอร์ต ตัวเลขสูงหมายถึงสำคัญกว่า"
+
+msgid "Port _sticky"
+msgstr "_ยึดพอร์ตเดิม"
+
+msgid "Do not unselect the port if a better one becomes available."
+msgstr "ไม่เปลี่ยนพอร์ตแม้มีพอร์ตที่ดีกว่า"
+
+msgid "LACP runner options"
+msgstr "ตัวเลือกของตัวจัดการ LACP"
+
+msgid "_LACP port priority"
+msgstr "_ความสำคัญของพอร์ต LACP"
+
+msgid "LACP port _key"
+msgstr "_กุญแจพอร์ต LACP"
+
+msgid ""
+"Number of bursts of multicast group rejoin requests sent after port is "
+"enabled or disabled."
+msgstr "จำนวนชุดคำขอเข้ากลุ่มมัลติคาสต์ใหม่ที่จะส่งหลังเปิดหรือปิดพอร์ต"
+
+msgid ""
+"Port priority according to LACP standard. The lower number means higher "
+"priority."
+msgstr "ความสำคัญของพอร์ตตามมาตรฐาน LACP ตัวเลขต่ำหมายถึงสำคัญกว่า"
+
+msgid ""
+"Value is positive number in milliseconds. Specifies an interval between "
+"bursts of multicast group rejoin requests."
+msgstr ""
+"จำนวนบวกหน่วยมิลลิวินาที ระบุช่วงห่างระหว่างชุดคำขอเข้ากลุ่มมัลติคาสต์ใหม่"
+
+msgid ""
+"Port key according to LACP standard. It is only possible to aggregate ports "
+"with the same key."
+msgstr "กุญแจพอร์ตตามมาตรฐาน LACP รวมได้เฉพาะพอร์ตที่มีกุญแจเดียวกัน"
+
+msgid "_Link watcher"
+msgstr "_ตัวเฝ้าดูลิงก์"
+
+msgid "_Up delay"
+msgstr "หน่วงเวลา_ขึ้น"
+
+msgid "_Down delay"
+msgstr "หน่วงเวลา_ลง"
+
+msgid "Send _interval"
+msgstr "_ช่วงห่างการส่ง"
+
+msgid "Delay _before first send"
+msgstr "หน่วงเวลา_ก่อนส่งครั้งแรก"
+
+msgid "_Maximum missed replies"
+msgstr "จำนวนคำตอบที่_ขาดได้สูงสุด"
+
+msgid "_Source host"
+msgstr "โฮสต์_ต้นทาง"
+
+msgid "_Target host"
+msgstr "โฮสต์_ปลายทาง"
+
+msgid ""
+"Maximum number of missed replies. If this number is exceeded, link is "
+"reported as down."
+msgstr "จำนวนคำตอบที่ขาดได้สูงสุด ถ้าเกินจำนวนนี้ จะถือว่าลิงก์ล่ม"
+
+msgid ""
+"Hostname to be converted to IP address which will be filled into ARP request"
+" as source address."
+msgstr "ชื่อโฮสต์ที่จะแปลงเป็นที่อยู่ IP เพื่อใส่เป็นที่อยู่ต้นทางในคำขอ ARP"
+
+msgid ""
+"Hostname to be converted to IP address which will be filled into request as "
+"destination address."
+msgstr "ชื่อโฮสต์ที่จะแปลงเป็นที่อยู่ IP เพื่อใส่เป็นที่อยู่ปลายทางในคำขอ"
+
+msgid "Ignore invalid packets from _active ports"
+msgstr "ไม่สนใจแพ็กเก็ตที่ไม่ถูกต้องจากพอร์ตที่_ทำงาน"
+
+msgid ""
+"Validate received ARP packets on active ports. If this is not checked, all "
+"incoming ARP packets will be considered as a good reply."
+msgstr ""
+"ตรวจสอบแพ็กเก็ต ARP ที่ได้รับบนพอร์ตที่ทำงาน ถ้าไม่เลือก จะถือว่าแพ็กเก็ต "
+"ARP ขาเข้าทั้งหมดเป็นคำตอบที่ดี"
+
+msgid "Ignore invalid packets from i_nactive ports"
+msgstr "ไม่สนใจแพ็กเก็ตที่ไม่ถูกต้องจากพอร์ตที่ไ_ม่ทำงาน"
+
+msgid ""
+"Validate received ARP packets on inactive ports. If this is not checked, all"
+" incoming ARP packets will be considered as a good reply."
+msgstr ""
+"ตรวจสอบแพ็กเก็ต ARP ที่ได้รับบนพอร์ตที่ไม่ทำงาน ถ้าไม่เลือก จะถือว่าแพ็กเก็ต"
+" ARP ขาเข้าทั้งหมดเป็นคำตอบที่ดี"
+
+msgid "S_end on inactive ports"
+msgstr "_ส่งบนพอร์ตที่ไม่ทำงาน"
+
+msgid ""
+"By default, ARP requests are sent on active ports only. This option allows "
+"sending even on inactive ports."
+msgstr ""
+"โดยปริยายจะส่งคำขอ ARP บนพอร์ตที่ทำงานเท่านั้น "
+"ตัวเลือกนี้ให้ส่งบนพอร์ตที่ไม่ทำงานด้วย"
+
+msgid ""
+"The delay between the link coming up and the runner being notified about it."
+msgstr "เวลาหน่วงระหว่างลิงก์ขึ้นกับการแจ้งตัวจัดการ"
+
+msgid ""
+"The delay between the link going down and the runner being notified about "
+"it."
+msgstr "เวลาหน่วงระหว่างลิงก์ลงกับการแจ้งตัวจัดการ"
+
+msgid "The interval between requests being sent."
+msgstr "ช่วงห่างระหว่างการส่งคำขอ"
+
+msgid ""
+"The delay between link watch initialization and the first request being "
+"sent."
+msgstr "เวลาหน่วงระหว่างเริ่มเฝ้าดูลิงก์กับการส่งคำขอแรก"
+
+msgid "The link watcher to be used."
+msgstr "ตัวเฝ้าดูลิงก์ที่จะใช้"
+
+msgid "Link Watcher"
+msgstr "ตัวเฝ้าดูลิงก์"
+
+msgid "Im_port team configuration from a file…"
+msgstr "_นำเข้าค่าตั้งทีมจากแฟ้ม…"
+
+msgid "Edit _JSON configuration"
+msgstr "แก้ไขค่าตั้ง _JSON"
+
+msgid "Raw Configuration"
+msgstr "ค่าตั้งดิบ"
+
+msgid "Highest priority"
+msgstr "ความสำคัญสูงสุด"
+
+msgid "Highest priority (stable)"
+msgstr "ความสำคัญสูงสุด (คงที่)"
+
+msgid "Bandwidth"
+msgstr "แบนด์วิดท์"
+
+msgid "Highest number of ports"
+msgstr "จำนวนพอร์ตมากที่สุด"
+
+msgid "Port priority"
+msgstr "ความสำคัญของพอร์ต"
+
+msgid "From the team device"
+msgstr "จากอุปกรณ์ทีม"
+
+msgid "From the active port"
+msgstr "จากพอร์ตที่ทำงาน"
+
+msgid "From active to team device"
+msgstr "จากพอร์ตที่ทำงานไปยังอุปกรณ์ทีม"
+
+msgid "_Teamed connections"
+msgstr "_การเชื่อมต่อที่รวมทีม"
+
+msgid "Load balance"
+msgstr "สมดุลโหลด"
+
+msgid "Ethernet"
+msgstr "เครือข่ายแบบสาย"
+
+msgid "Any L3 protocol"
+msgstr "โพรโทคอล L3 ใดก็ได้"
+
+msgid "Any L4 protocol"
+msgstr "โพรโทคอล L4 ใดก็ได้"
+
+msgid "_Peer notification count"
+msgstr "_จำนวนการแจ้งเพียร์"
+
+msgid "Peer _notification interval"
+msgstr "_ช่วงห่างการแจ้งเพียร์"
+
+msgid "_Multicast rejoin count"
+msgstr "_จำนวนการเข้ามัลติคาสต์ใหม่"
+
+msgid "Multicast _rejoin interval"
+msgstr "_ช่วงห่างการเข้ามัลติคาสต์ใหม่"
+
+msgid "_Hardware Address"
+msgstr "ที่อยู่_ฮาร์ดแวร์"
+
+msgid ""
+"Desired hardware address of new team device. Usual MAC address format is "
+"accepted."
+msgstr "ที่อยู่ฮาร์ดแวร์ที่ต้องการให้อุปกรณ์ทีมใหม่ ใช้รูปแบบที่อยู่ MAC ปกติ"
+
+msgid "_Runner"
+msgstr "_ตัวจัดการ"
+
+msgid "_Hardware address policy"
+msgstr "นโยบายที่อยู่_ฮาร์ดแวร์"
+
+msgid "Name of runner to be used."
+msgstr "ชื่อตัวจัดการที่จะใช้"
+
+msgid ""
+"This defines the policy of how hardware addresses of team device and port "
+"devices should be set during the team lifetime."
+msgstr ""
+"กำหนดนโยบายการตั้งที่อยู่ฮาร์ดแวร์ของอุปกรณ์ทีมและพอร์ตระหว่างที่ทีมทำงาน"
+
+msgid "Send LACPDU frames _periodically"
+msgstr "ส่งเฟรม LACPDU เป็น_ระยะ"
+
+msgid ""
+"If checked, LACPDU frames are sent along the configured links periodically. "
+"If not, it acts as “speak when spoken to”."
+msgstr ""
+"ถ้าเลือก จะส่งเฟรม LACPDU ตามลิงก์ที่ตั้งไว้เป็นระยะ ถ้าไม่เลือก "
+"จะส่งเมื่ออีกฝ่ายส่งมาก่อนเท่านั้น"
+
+msgid "Send a LACPDU frame _every second"
+msgstr "ส่งเฟรม LACPDU ทุก_วินาที"
+
+msgid ""
+"Option specifies the rate at which our link partner is asked to transmit "
+"LACPDU packets. If checked, packets will be sent once per second. Otherwise "
+"they will be sent every 30 seconds."
+msgstr ""
+"ระบุอัตราที่ขอให้คู่ลิงก์ส่งแพ็กเก็ต LACPDU ถ้าเลือก จะส่งวินาทีละครั้ง "
+"ถ้าไม่เลือก จะส่งทุก 30 วินาที"
+
+msgid "_System priority"
+msgstr "_ความสำคัญของระบบ"
+
+msgid "_Minimum ports"
+msgstr "จำนวนพอร์ต_ขั้นต่ำ"
+
+msgid "_Aggregator selection policy"
+msgstr "นโยบายเ_ลือกตัวรวม"
+
+msgid "System priority, value can be 0 – 65535."
+msgstr "ความสำคัญของระบบ ค่าอยู่ระหว่าง 0 – 65535"
+
+msgid ""
+"Specifies the minimum number of ports that must be active before asserting "
+"carrier in the controller interface, value can be 1 – 255."
+msgstr ""
+"ระบุจำนวนพอร์ตขั้นต่ำที่ต้องทำงานก่อนจะถือว่าอินเทอร์เฟซตัวควบคุมมีสัญญาณ "
+"ค่าอยู่ระหว่าง 1 – 255"
+
+msgid "This selects the policy of how the aggregators will be selected."
+msgstr "เลือกนโยบายการเลือกตัวรวม"
+
+msgid ""
+"List of fragment types (strings) which should be used for packet Tx hash "
+"computation."
+msgstr "รายการชนิดข้อมูลที่ใช้คำนวณแฮชของแพ็กเก็ตขาออก"
+
+msgid "_Fields for transmission hash"
+msgstr "_ฟิลด์สำหรับแฮชการส่ง"
+
+msgid "In tenths of a second. Periodic interval between rebalancing."
+msgstr "หน่วยเป็นหนึ่งในสิบวินาที ช่วงห่างระหว่างการปรับสมดุลใหม่"
+
+msgid ""
+"Name of active Tx balancer. Active Tx balancing is disabled by default."
+msgstr "ชื่อตัวปรับสมดุลการส่งที่ทำงาน โดยปริยายจะปิดไว้"
+
+msgid "Transmission _balancing interval"
+msgstr "ช่วงห่างการปรับ_สมดุลการส่ง"
+
+msgid "_Transmission balancer"
+msgstr "_ตัวปรับสมดุลการส่ง"
+
+msgid "Runner"
+msgstr "ตัวจัดการ"
+
+msgid "_Parent interface"
+msgstr "อินเทอร์เฟซแ_ม่"
+
+msgid "VLAN inter_face name"
+msgstr "_ชื่ออินเทอร์เฟซ VLAN"
+
+msgid "Cloned MAC _address"
+msgstr "ที่อยู่ _MAC ที่เลียนแบบ"
+
+msgid "VLAN _id"
+msgstr "_รหัส VLAN"
+
+msgid "Flags"
+msgstr "แฟล็ก"
+
+msgid "_Reorder headers"
+msgstr "_จัดลำดับเฮดเดอร์ใหม่"
+
+msgid "_Loose binding"
+msgstr "_ผูกแบบหลวม"
+
+msgid "Device name + number"
+msgstr "ชื่ออุปกรณ์ + หมายเลข"
+
+msgid "\"vlan\" + number"
+msgstr "\"vlan\" + หมายเลข"
+
+msgid "S_ecurity"
+msgstr "_ความปลอดภัย"
+
+msgid "Client"
+msgstr "ไคลเอนต์"
+
+msgid "C_hannel"
+msgstr "_ช่องสัญญาณ"
+
+msgid "Ban_d"
+msgstr "_ย่านความถี่"
+
+msgid "Edit WireGuard peer"
+msgstr "แก้ไขเพียร์ WireGuard"
+
+msgid "_Apply"
+msgstr "เริ่มใ_ช้"
+
+msgid "_Public key"
+msgstr "กุญแจ_สาธารณะ"
+
+msgid "Allowed _IPs"
+msgstr "IP ที่_อนุญาต"
+
+msgid "_Endpoint"
+msgstr "_ปลายทาง"
+
+msgid "Pre_shared key"
+msgstr "กุญแจที่แ_บ่งปันไว้ล่วงหน้า"
+
+msgid "Persistent _keepalive"
+msgstr "ส่งข้อมูล_คงการเชื่อมต่อ"
+
+msgid "A base64 public key calculated by 'wg pubkey' from a private key."
+msgstr "กุญแจสาธารณะแบบ base64 ที่คำนวณจากกุญแจส่วนตัวด้วย 'wg pubkey'"
+
+msgid ""
+"Comma-separated list of IP (v4 or v6) addresses with CIDR masks from which "
+"incoming traffic for this peer is allowed and to which outgoing traffic for "
+"this peer is directed."
+msgstr ""
+"รายการที่อยู่ IP (v4 หรือ v6) พร้อมมาสก์ CIDR คั่นด้วยจุลภาค "
+"ซึ่งอนุญาตให้รับข้อมูลเข้าจากเพียร์นี้และส่งข้อมูลออกไปหาเพียร์นี้"
+
+msgid ""
+"An endpoint IP or hostname, followed by a colon, and then a port number."
+msgstr "IP หรือชื่อโฮสต์ปลายทาง ตามด้วยทวิภาคและหมายเลขพอร์ต"
+
+msgid ""
+"A base64 preshared key generated by 'wg genpsk'. Optional, and may be "
+"omitted. Adds an additional layer of symmetric-key cryptography to be mixed "
+"into the already existing public-key cryptography, for post-quantum "
+"resistance."
+msgstr ""
+"กุญแจแบบ base64 ที่สร้างด้วย 'wg genpsk' จะไม่ใส่ก็ได้ "
+"ช่วยเพิ่มการเข้ารหัสแบบสมมาตรอีกชั้นจากการเข้ารหัสด้วยกุญแจสาธารณะ "
+"เพื่อรับมือคอมพิวเตอร์ควอนตัม"
+
+msgid ""
+"How often to send an authenticated empty packet to the peer for the purpose "
+"of keeping a stateful firewall or NAT mapping valid. This is optional and "
+"not recommended outside of specific setups."
+msgstr ""
+"ความถี่ในการส่งแพ็กเก็ตว่างที่ยืนยันตัวตนแล้วไปยังเพียร์ "
+"เพื่อให้ไฟร์วอลล์หรือ NAT ยังจำการเชื่อมต่อไว้ จะไม่ใส่ก็ได้ "
+"และไม่แนะนำถ้าไม่จำเป็น"
+
+msgid "seconds"
+msgstr "วินาที"
+
+msgid "Sho_w preshared key"
+msgstr "แสดงกุญแจที่แบ่งปันไว้_ล่วงหน้า"
+
+msgid "The name of the wireguard interface to create."
+msgstr "ชื่ออินเทอร์เฟซ WireGuard ที่จะสร้าง"
+
+msgid "Private _key"
+msgstr "_กุญแจส่วนตัว"
+
+msgid "The 256 bit private key in base64 encoding"
+msgstr "กุญแจส่วนตัว 256 บิตเข้ารหัสแบบ base64"
+
+msgid "_Listen port"
+msgstr "_พอร์ตรอรับ"
+
+msgid ""
+"A port to listen on. If set to 'automatic', the port will be chosen randomly"
+" when the interface comes up."
+msgstr ""
+"พอร์ตที่จะรอรับ ถ้าตั้งเป็น 'automatic' "
+"จะสุ่มพอร์ตเมื่ออินเทอร์เฟซเริ่มทำงาน"
+
+msgid "Add peer _routes"
+msgstr "เพิ่มเ_ส้นทางของเพียร์"
+
+msgid ""
+"Whether to automatically add routes for the AllowedIPs ranges of the peers"
+msgstr "กำหนดว่าจะเพิ่มเส้นทางของช่วง AllowedIPs ของเพียร์โดยอัตโนมัติหรือไม่"
+
+msgid ""
+"A 32-bit fwmark for outgoing packets. Leave it to 'off' to disable fwmark."
+msgstr "fwmark 32 บิตสำหรับแพ็กเก็ตขาออก ตั้งเป็น 'off' เพื่อไม่ใช้"
+
+msgid "_Show private key"
+msgstr "แ_สดงกุญแจส่วนตัว"
+
+msgid "<b>_Peers</b>"
+msgstr "<b>เ_พียร์</b>"
+
+msgid "off"
+msgstr "ปิด"
+
+msgid "unspecified error"
+msgstr "ข้อผิดพลาดที่ไม่ระบุ"
+
+msgid "Preserve"
+msgstr "คงไว้"
+
+msgid "Permanent"
+msgstr "ถาวร"
+
+msgid "Random"
+msgstr "สุ่ม"
+
+msgid "Stable"
+msgstr "คงที่"
+
+msgid "Stable per SSID"
+msgstr "คงที่ตาม SSID"
+
+msgid ""
+"The MAC address entered here will be used as hardware address for the "
+"network device this connection is activated on. This feature is known as MAC"
+" cloning or spoofing. Example: 00:11:22:33:44:55"
+msgstr ""
+"ที่อยู่ MAC "
+"ที่ป้อนจะใช้เป็นที่อยู่ฮาร์ดแวร์ของอุปกรณ์เครือข่ายที่ใช้การเชื่อมต่อนี้ "
+"เรียกว่าการเลียนแบบ MAC ตัวอย่าง: 00:11:22:33:44:55"
+
+msgid "MAC address"
+msgstr "ที่อยู่ MAC"
+
+msgid "HW address"
+msgstr "ที่อยู่ฮาร์ดแวร์"
+
+#, c-format
+msgid "invalid %s for %s (%s)"
+msgstr "%s ไม่ถูกต้องสำหรับ %s (%s)"
+
+#, c-format
+msgid "invalid %s (%s)"
+msgstr "%s ไม่ถูกต้อง (%s)"
+
+#, c-format
+msgid "invalid interface-name for %s (%s): "
+msgstr "ชื่ออินเทอร์เฟซไม่ถูกต้องสำหรับ %s (%s): "
+
+#, c-format
+msgid "invalid interface-name (%s): "
+msgstr "ชื่ออินเทอร์เฟซไม่ถูกต้อง (%s): "
+
+msgid "can’t parse device name"
+msgstr "อ่านชื่ออุปกรณ์ไม่ได้"
+
+msgid "invalid hardware address"
+msgstr "ที่อยู่ฮาร์ดแวร์ไม่ถูกต้อง"
+
+#, c-format
+msgid "invalid %s (%s): "
+msgstr "%s ไม่ถูกต้อง (%s): "
+
+msgid "device"
+msgstr "อุปกรณ์"
+
+#, c-format
+msgid "invalid %s (%s) "
+msgstr "%s ไม่ถูกต้อง (%s) "
+
+msgid ""
+"IP addresses identify your computer on the network. Click the “Add” button "
+"to add static IP address to be configured in addition to the automatic ones."
+msgstr ""
+"ที่อยู่ IP ใช้ระบุเครื่องของคุณบนเครือข่าย กดปุ่ม “เพิ่ม” เพื่อเพิ่มที่อยู่ "
+"IP แบบคงที่นอกเหนือจากที่ได้มาอัตโนมัติ"
+
+msgid ""
+"The IP address identify your computer on the network and determines the "
+"address range distributed to other computers. Click the “Add” button to add "
+"an IP address. If no address is provided, range will be determined "
+"automatically."
+msgstr ""
+"ที่อยู่ IP ใช้ระบุเครื่องของคุณบนเครือข่าย "
+"และกำหนดช่วงที่อยู่ที่จะแจกให้เครื่องอื่น กดปุ่ม “เพิ่ม” เพื่อเพิ่มที่อยู่ "
+"IP ถ้าไม่ระบุ จะกำหนดช่วงให้อัตโนมัติ"
+
+msgid "Additional static addresses"
+msgstr "ที่อยู่คงที่เพิ่มเติม"
+
+msgid "Address (optional)"
+msgstr "ที่อยู่ (ไม่บังคับ)"
+
+msgid "No polkit authorization to perform the action"
+msgstr "ไม่มีสิทธิ์จาก polkit ให้ทำรายการนี้"
+
+msgid ""
+"In most cases, the provider’s PPP servers will support all authentication "
+"methods. If connections fail, try disabling support for some methods."
+msgstr ""
+"โดยทั่วไปเซิร์ฟเวอร์ PPP ของผู้ให้บริการรองรับวิธียืนยันตัวตนทุกแบบ "
+"ถ้าเชื่อมต่อไม่สำเร็จ ลองปิดบางวิธี"
+
+msgid "Bluetooth"
+msgstr "บลูทูธ"
+
+msgid "Bond"
+msgstr "ผูกรวม (Bond)"
+
+msgid "Team"
+msgstr "รวมทีม (Team)"
+
+msgid "Bridge"
+msgstr "บริดจ์"
+
+msgid "IP tunnel"
+msgstr "อุโมงค์ IP"
+
+#, c-format
+msgid "VPN plugin “%s” not found"
+msgstr "ไม่พบปลั๊กอิน VPN “%s”"
+
+msgid "No VPN service type."
+msgstr "ไม่มีชนิดบริการ VPN"
+
+msgid "The VPN plugin failed to import the VPN connection correctly: "
+msgstr "ปลั๊กอิน VPN นำเข้าการเชื่อมต่อ VPN ไม่สำเร็จ: "
+
+msgid "_Open"
+msgstr "_เปิด"
+
+msgid "Hardware"
+msgstr "ฮาร์ดแวร์"
+
+msgid "Virtual"
+msgstr "เสมือน"
+
+msgid "Import a saved VPN configuration…"
+msgstr "นำเข้าค่าตั้ง VPN ที่บันทึกไว้…"
+
+msgid "_New Connection"
+msgstr "_การเชื่อมต่อใหม่"
+
+msgid "_Quit"
+msgstr "_ออก"
+
+msgid "Missing connection name"
+msgstr "ไม่มีชื่อการเชื่อมต่อ"
+
+msgid "Editor initializing…"
+msgstr "กำลังเตรียมตัวแก้ไข…"
+
+msgid "Connection cannot be modified"
+msgstr "แก้ไขการเชื่อมต่อไม่ได้"
+
+#, c-format
+msgid "Invalid setting %s: %s"
+msgstr "ค่าตั้ง %s ไม่ถูกต้อง: %s"
+
+msgid "Could not create connection"
+msgstr "สร้างการเชื่อมต่อไม่ได้"
+
+msgid "Unknown error creating connection editor dialog."
+msgstr "ข้อผิดพลาดไม่ทราบสาเหตุขณะสร้างหน้าต่างแก้ไขการเชื่อมต่อ"
+
+msgid ""
+"Warning: the connection contains some properties not supported by the "
+"editor. They will be cleared upon save."
+msgstr ""
+"คำเตือน: การเชื่อมต่อนี้มีคุณสมบัติบางอย่างที่ตัวแก้ไขไม่รองรับ "
+"คุณสมบัติเหล่านั้นจะถูกล้างเมื่อบันทึก"
+
+msgid "Fix"
+msgstr "แก้ไขให้ถูกต้อง"
+
+msgid ""
+"Security labels may prevent some files from being used with certificate "
+"authentication."
+msgstr "ป้ายความปลอดภัยอาจทำให้ใช้บางแฟ้มยืนยันตัวตนด้วยใบรับรองไม่ได้"
+
+msgid "Connection _name"
+msgstr "_ชื่อการเชื่อมต่อ"
+
+msgid "_Export…"
+msgstr "_ส่งออก…"
+
+msgid "File Relabel"
+msgstr "เปลี่ยนป้ายแฟ้ม"
+
+msgid "_Relabel"
+msgstr "เ_ปลี่ยนป้าย"
+
+msgid ""
+"The following files are not labelled for use with certificate "
+"authentication. Do you wish to adjust the labels?"
+msgstr ""
+"แฟ้มต่อไปนี้ไม่มีป้ายสำหรับใช้ยืนยันตัวตนด้วยใบรับรอง "
+"ต้องการปรับป้ายหรือไม่?"
+
+msgid "Relabel"
+msgstr "เปลี่ยนป้าย"
+
+msgid "Filename"
+msgstr "ชื่อแฟ้ม"
+
+msgid "Connection cannot be deleted"
+msgstr "ลบการเชื่อมต่อไม่ได้"
+
+msgid "Select a connection to edit"
+msgstr "เลือกการเชื่อมต่อที่จะแก้ไข"
+
+msgid "Select a connection to delete"
+msgstr "เลือกการเชื่อมต่อที่จะลบ"
+
+msgid "Unrecognized connection type"
+msgstr "ไม่รู้จักชนิดการเชื่อมต่อ"
+
+#, c-format
+msgid "Don’t know how to import “%s” connections"
+msgstr "ไม่รู้วิธีนำเข้าการเชื่อมต่อ “%s”"
+
+msgid "Error importing connection"
+msgstr "นำเข้าการเชื่อมต่อผิดพลาด"
+
+msgid "Connection type not specified."
+msgstr "ไม่ได้ระบุชนิดการเชื่อมต่อ"
+
+msgid "No VPN plugins are installed."
+msgstr "ไม่มีปลั๊กอิน VPN ติดตั้งอยู่"
+
+#, c-format
+msgid "Don’t know how to create “%s” connections"
+msgstr "ไม่รู้วิธีสร้างการเชื่อมต่อ “%s”"
+
+#, c-format
+msgid "Did not find a connection with UUID “%s”"
+msgstr "ไม่พบการเชื่อมต่อที่มี UUID “%s”"
+
+msgid "Add a new connection"
+msgstr "เพิ่มการเชื่อมต่อใหม่"
+
+msgid "Could not load 802.1X Security user interface."
+msgstr "โหลดหน้าตั้งค่าความปลอดภัย 802.1X ไม่ได้"
+
+msgid "MAC address of the Bluetooth device. Example: 00:11:22:33:44:55"
+msgstr "ที่อยู่ MAC ของอุปกรณ์บลูทูธ ตัวอย่าง: 00:11:22:33:44:55"
+
+msgid "Could not load Bluetooth user interface."
+msgstr "โหลดหน้าตั้งค่าบลูทูธไม่ได้"
+
+#, c-format
+msgid "invalid Bluetooth device (%s)"
+msgstr "อุปกรณ์บลูทูธไม่ถูกต้อง (%s)"
+
+#, c-format
+msgid "Bluetooth connection %d"
+msgstr "การเชื่อมต่อบลูทูธ %d"
+
+msgid "Bluetooth Type"
+msgstr "ชนิดของบลูทูธ"
+
+msgid "Select the type of the Bluetooth connection profile."
+msgstr "เลือกชนิดของโพรไฟล์การเชื่อมต่อบลูทูธ"
+
+msgid "_Personal Area Network"
+msgstr "เครือข่ายส่วน_บุคคล (PAN)"
+
+msgid "_Dial-Up Network"
+msgstr "เครือข่ายแบบโ_ทรเข้า (DUN)"
+
+msgid "Could not load bond user interface."
+msgstr "โหลดหน้าตั้งค่าการผูกรวมไม่ได้"
+
+msgid "primary"
+msgstr "หลัก"
+
+#, c-format
+msgid "Bond connection %d"
+msgstr "การเชื่อมต่อผูกรวม %d"
+
+msgid "Bridge Port"
+msgstr "พอร์ตบริดจ์"
+
+msgid "Could not load bridge port user interface."
+msgstr "โหลดหน้าตั้งค่าพอร์ตบริดจ์ไม่ได้"
+
+msgid "Could not load bridge user interface."
+msgstr "โหลดหน้าตั้งค่าบริดจ์ไม่ได้"
+
+#, c-format
+msgid "Bridge connection %d"
+msgstr "การเชื่อมต่อบริดจ์ %d"
+
+msgid "Could not load DCB user interface."
+msgstr "โหลดหน้าตั้งค่า DCB ไม่ได้"
+
+msgid "missing parent interface"
+msgstr "ไม่มีอินเทอร์เฟซแม่"
+
+msgid ""
+"This option locks this connection to the network device specified either by "
+"its interface name or permanent MAC or both. Examples: “em1”, "
+"“3C:97:0E:42:1A:19”, “em1 (3C:97:0E:42:1A:19)”"
+msgstr ""
+"ตัวเลือกนี้ผูกการเชื่อมต่อกับอุปกรณ์เครือข่ายที่ระบุด้วยชื่ออินเทอร์เฟซ หรือ"
+" MAC ถาวร หรือทั้งสองอย่าง ตัวอย่าง: “em1”, “3C:97:0E:42:1A:19”, “em1 "
+"(3C:97:0E:42:1A:19)”"
+
+msgid "ignored"
+msgstr "ไม่สนใจ"
+
+msgid "Could not load ethernet user interface."
+msgstr "โหลดหน้าตั้งค่าเครือข่ายแบบสายไม่ได้"
+
+msgid "Ethernet device"
+msgstr "อุปกรณ์เครือข่ายแบบสาย"
+
+msgid "cloned MAC"
+msgstr "MAC ที่เลียนแบบ"
+
+msgid "Wake-on-LAN password"
+msgstr "รหัสผ่านปลุกเครื่องผ่าน LAN"
+
+#, c-format
+msgid "Ethernet connection %d"
+msgstr "การเชื่อมต่อแบบสาย %d"
+
+msgid ""
+"The zone defines the trust level of the connection. Default is not a regular"
+" zone, selecting it results in the use of the default zone set in the "
+"firewall. Only usable if firewalld is active."
+msgstr ""
+"โซนกำหนดระดับความน่าเชื่อถือของการเชื่อมต่อ \"ค่าปริยาย\" ไม่ใช่โซนจริง "
+"แต่หมายถึงใช้โซนปริยายที่ตั้งไว้ในไฟร์วอลล์ ใช้ได้เมื่อ firewalld "
+"ทำงานอยู่เท่านั้น"
+
+msgid "Could not load General user interface."
+msgstr "โหลดหน้าตั้งค่าทั่วไปไม่ได้"
+
+msgid ""
+"This option locks this connection to the network device specified either by "
+"its interface name or permanent MAC or both. Examples: “ib0”, "
+"“80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65”, “ib0 "
+"(80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65)”"
+msgstr ""
+"ตัวเลือกนี้ผูกการเชื่อมต่อกับอุปกรณ์เครือข่ายที่ระบุด้วยชื่ออินเทอร์เฟซ หรือ"
+" MAC ถาวร หรือทั้งสองอย่าง ตัวอย่าง: “ib0”, "
+"“80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65”, “ib0 "
+"(80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65)”"
+
+msgid "Could not load InfiniBand user interface."
+msgstr "โหลดหน้าตั้งค่า InfiniBand ไม่ได้"
+
+msgid "infiniband device"
+msgstr "อุปกรณ์ InfiniBand"
+
+#, c-format
+msgid "InfiniBand connection %d"
+msgstr "การเชื่อมต่อ InfiniBand %d"
+
+msgid "Could not load IP tunnel user interface."
+msgstr "โหลดหน้าตั้งค่าอุโมงค์ IP ไม่ได้"
+
+#, c-format
+msgid "IP tunnel connection %d"
+msgstr "การเชื่อมต่ออุโมงค์ IP %d"
+
+msgid "Additional DNS ser_vers"
+msgstr "เ_ซิร์ฟเวอร์ DNS เพิ่มเติม"
+
+msgid "Additional s_earch domains"
+msgstr "โดเมน_ค้นหาเพิ่มเติม"
+
+#, c-format
+msgid "IPv4 address “%s” invalid"
+msgstr "ที่อยู่ IPv4 “%s” ไม่ถูกต้อง"
+
+#, c-format
+msgid "IPv4 address netmask “%s” invalid"
+msgstr "เน็ตมาสก์ IPv4 “%s” ไม่ถูกต้อง"
+
+#, c-format
+msgid "IPv4 gateway “%s” invalid"
+msgstr "เกตเวย์ IPv4 “%s” ไม่ถูกต้อง"
+
+#, c-format
+msgid "IPv4 DNS server “%s” invalid"
+msgstr "เซิร์ฟเวอร์ DNS IPv4 “%s” ไม่ถูกต้อง"
+
+#, c-format
+msgid "IPv6 address “%s” invalid"
+msgstr "ที่อยู่ IPv6 “%s” ไม่ถูกต้อง"
+
+#, c-format
+msgid "IPv6 prefix “%s” invalid"
+msgstr "คำนำหน้า IPv6 “%s” ไม่ถูกต้อง"
+
+#, c-format
+msgid "IPv6 gateway “%s” invalid"
+msgstr "เกตเวย์ IPv6 “%s” ไม่ถูกต้อง"
+
+#, c-format
+msgid "IPv6 DNS server “%s” invalid"
+msgstr "เซิร์ฟเวอร์ DNS IPv6 “%s” ไม่ถูกต้อง"
+
+msgid "Could not load MACsec user interface."
+msgstr "โหลดหน้าตั้งค่า MACsec ไม่ได้"
+
+#, c-format
+msgid "MACSEC connection %d"
+msgstr "การเชื่อมต่อ MACSEC %d"
+
+msgid "Duplicate ports"
+msgstr "พอร์ตซ้ำกัน"
+
+#, c-format
+msgid "Ports “%s” and “%s” both apply to device “%s”"
+msgstr "พอร์ต “%s” และ “%s” ใช้กับอุปกรณ์ “%s” เหมือนกัน"
+
+#, c-format
+msgid ""
+"Ports “%s” and “%s” apply to different virtual ports (“%s” and “%s”) of the "
+"same physical device."
+msgstr ""
+"พอร์ต “%s” และ “%s” ใช้กับพอร์ตเสมือนต่างกัน (“%s” และ “%s”) "
+"ของอุปกรณ์จริงตัวเดียวกัน"
+
+#, c-format
+msgid "%s port %d"
+msgstr "%s พอร์ต %d"
+
+msgid ""
+"Select the technology your mobile broadband provider uses. If you are "
+"unsure, ask your provider."
+msgstr ""
+"เลือกเทคโนโลยีที่ผู้ให้บริการอินเทอร์เน็ตมือถือใช้ "
+"ถ้าไม่แน่ใจให้สอบถามผู้ให้บริการ"
+
+msgid "Proxy"
+msgstr "พร็อกซี"
+
+msgid "Could not load proxy user interface."
+msgstr "โหลดหน้าตั้งค่าพร็อกซีไม่ได้"
+
+msgid "Error: file doesn’t contain a valid JSON configuration"
+msgstr "ข้อผิดพลาด: แฟ้มไม่มีค่าตั้ง JSON ที่ถูกต้อง"
+
+msgid "Team Port"
+msgstr "พอร์ตทีม"
+
+msgid "Could not load team port user interface."
+msgstr "โหลดหน้าตั้งค่าพอร์ตทีมไม่ได้"
+
+msgid "Could not load team user interface."
+msgstr "โหลดหน้าตั้งค่าทีมไม่ได้"
+
+#, c-format
+msgid "Team connection %d"
+msgstr "การเชื่อมต่อทีม %d"
+
+#, c-format
+msgid "%s (via “%s”)"
+msgstr "%s (ผ่าน “%s”)"
+
+msgid "New connection…"
+msgstr "การเชื่อมต่อใหม่…"
+
+msgid "Could not load vlan user interface."
+msgstr "โหลดหน้าตั้งค่า VLAN ไม่ได้"
+
+msgid "vlan parent"
+msgstr "แม่ของ VLAN"
+
+#, c-format
+msgid "VLAN connection %d"
+msgstr "การเชื่อมต่อ VLAN %d"
+
+#, c-format
+msgid "Could not load editor VPN plugin for “%s” (%s)."
+msgstr "โหลดปลั๊กอินแก้ไข VPN สำหรับ “%s” ไม่ได้ (%s)"
+
+msgid "unknown failure"
+msgstr "ล้มเหลวโดยไม่ทราบสาเหตุ"
+
+#, c-format
+msgid "Could not find VPN plugin for “%s”."
+msgstr "ไม่พบปลั๊กอิน VPN สำหรับ “%s”"
+
+msgid ""
+"Select the type of VPN you wish to use for the new connection. If the type "
+"of VPN connection you wish to create does not appear in the list, you may "
+"not have the correct VPN plugin installed."
+msgstr ""
+"เลือกชนิด VPN ที่จะใช้กับการเชื่อมต่อใหม่ ถ้าไม่มีชนิดที่ต้องการในรายการ "
+"อาจเป็นเพราะยังไม่ได้ติดตั้งปลั๊กอิน VPN ที่ถูกต้อง"
+
+msgid "WPA/WPA2/WPA3 Personal"
+msgstr "WPA/WPA2/WPA3 ส่วนบุคคล"
+
+msgid "WPA/WPA2 Enterprise"
+msgstr "WPA/WPA2 องค์กร"
+
+msgid "WPA3 Personal"
+msgstr "WPA3 ส่วนบุคคล"
+
+msgid "Could not load Wi-Fi security user interface; missing Wi-Fi setting."
+msgstr "โหลดหน้าตั้งค่าความปลอดภัย Wi-Fi ไม่ได้ ไม่มีค่าตั้ง Wi-Fi"
+
+msgid "Wi-Fi Security"
+msgstr "ความปลอดภัย Wi-Fi"
+
+msgid "Could not load Wi-Fi security user interface."
+msgstr "โหลดหน้าตั้งค่าความปลอดภัย Wi-Fi ไม่ได้"
+
+msgid "missing SSID"
+msgstr "ไม่มี SSID"
+
+msgid "Security not compatible with Ad-Hoc mode"
+msgstr "ความปลอดภัยนี้ใช้กับโหมดเฉพาะกิจไม่ได้"
+
+msgid ""
+"This option locks this connection to the Wi-Fi access point (AP) specified "
+"by the BSSID entered here. Example: 00:11:22:33:44:55"
+msgstr ""
+"ตัวเลือกนี้ผูกการเชื่อมต่อกับจุดเชื่อมต่อ Wi-Fi (AP) ที่ระบุด้วย BSSID "
+"ตัวอย่าง: 00:11:22:33:44:55"
+
+msgid ""
+"This option locks this connection to the network device specified either by "
+"its interface name or permanent MAC or both. Examples: “wlan0”, "
+"“3C:97:0E:42:1A:19”, “wlan0 (3C:97:0E:42:1A:19)”"
+msgstr ""
+"ตัวเลือกนี้ผูกการเชื่อมต่อกับอุปกรณ์เครือข่ายที่ระบุด้วยชื่ออินเทอร์เฟซ หรือ"
+" MAC ถาวร หรือทั้งสองอย่าง ตัวอย่าง: “wlan0”, “3C:97:0E:42:1A:19”, “wlan0 "
+"(3C:97:0E:42:1A:19)”"
+
+msgid "Could not load Wi-Fi user interface."
+msgstr "โหลดหน้าตั้งค่า Wi-Fi ไม่ได้"
+
+msgid "Wi-Fi device"
+msgstr "อุปกรณ์ Wi-Fi"
+
+#, c-format
+msgid "Wi-Fi connection %d"
+msgstr "การเชื่อมต่อ Wi-Fi %d"
+
+msgid "Public key"
+msgstr "กุญแจสาธารณะ"
+
+msgid "Allowed IPs"
+msgstr "IP ที่อนุญาต"
+
+msgid "Could not load WireGuard user interface."
+msgstr "โหลดหน้าตั้งค่า WireGuard ไม่ได้"
+
+#, c-format
+msgid "WireGuard connection %d"
+msgstr "การเชื่อมต่อ WireGuard %d"
+
+#, c-format
+msgid "A file named “%s” already exists."
+msgstr "มีแฟ้มชื่อ “%s” อยู่แล้ว"
+
+#, c-format
+msgid ""
+"The VPN connection “%s” could not be exported to %s.\n"
+"\n"
+"Error: %s."
+msgstr ""
+"ส่งออกการเชื่อมต่อ VPN “%s” ไปยัง %s ไม่ได้\n"
+"\n"
+"ข้อผิดพลาด: %s"
+
+msgid "Export VPN connection…"
+msgstr "ส่งออกการเชื่อมต่อ VPN…"
+
+msgid "_Close"
+msgstr "ปิ_ด"
+
+msgid ""
+"This program is a component of NetworkManager (https://networkmanager.dev)."
+msgstr ""
+"โปรแกรมนี้เป็นส่วนหนึ่งของ NetworkManager (https://networkmanager.dev)"
+
+#, c-format
+msgid "PIN code for SIM card “%s” on “%s”"
+msgstr "รหัส PIN ของซิมการ์ด “%s” ใน “%s”"
+
+#, c-format
+msgid "Mobile broadband connection “%s” active: (%d%%%s%s)"
+msgstr "การเชื่อมต่ออินเทอร์เน็ตมือถือ “%s” ทำงานอยู่: (%d%%%s%s)"
+
+msgid "PEM certificates (*.pem, *.crt, *.cer)"
+msgstr "ใบรับรอง PEM (*.pem, *.crt, *.cer)"
+
+msgid "DER, PEM, or PKCS#12 private keys (*.der, *.pem, *.p12, *.key)"
+msgstr "กุญแจส่วนตัว DER, PEM หรือ PKCS#12 (*.der, *.pem, *.p12, *.key)"

@@ -1,0 +1,4 @@
+#!/bin/sh
+# วางไอคอนตัวติดตั้งบนเดสก์ท็อป เฉพาะตอนใช้งานแบบ live
+[ -d /run/live/medium ] || exit 0
+exec krajib-desktop-icons krajib-install

@@ -1,0 +1,12 @@
+# ค่าตั้งต้นของ Krajib OS: VLC จะเขียนค่าอื่นเพิ่มเองเมื่อผู้ใช้กดบันทึกการปรับแต่ง
+[qt]
+# ชุดสีมืด
+qt-dark-palette=1
+
+[freetype]
+# ฟอนต์ซับไตเติล
+freetype-font=Lomaputta
+
+[subsdec]
+# ซับที่ไม่ใช่ UTF-8 ให้อ่านเป็นไทย (ซับ UTF-8 ยังตรวจพบเองตามปกติ)
+subsdec-encoding=Windows-874

@@ -1,0 +1,105 @@
+#!/usr/bin/python3
+"""เติมคำแปลไทยที่โปรแกรมของ Debian ยังไม่มี: krajib-l10n [โฟลเดอร์ราก]
+
+อ่าน /usr/share/krajib/l10n แล้วเติมเฉพาะข้อความที่ยังไม่มีคำแปล ไม่ทับของเดิม
+รันซ้ำได้ และ apt เรียกให้เองหลังอัปเดต เพราะแพ็กเกจเขียนทับแฟ้มภาษา
+"""
+import glob, os, re, struct, sys, tempfile
+from xml.sax.saxutils import escape, unescape
+
+root = sys.argv[1].rstrip('/') if len(sys.argv) > 1 else ''
+data = root + '/usr/share/krajib/l10n'
+
+
+def write(path, content):
+    """เขียนแบบสลับแฟ้มทันที โปรแกรมที่เปิดอยู่จึงไม่เห็นแฟ้มครึ่ง ๆ กลาง ๆ"""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=os.path.dirname(path))
+    with os.fdopen(fd, 'wb') as f:
+        f.write(content)
+    os.chmod(tmp, 0o644)
+    os.replace(tmp, path)
+
+
+def read_mo(path):
+    b = open(path, 'rb').read()
+    e = '<' if b[:4] == b'\xde\x12\x04\x95' else '>'
+    n, o, t = struct.unpack(e + '3I', b[8:20])
+    def item(at):
+        size, pos = struct.unpack(e + '2I', b[at:at + 8])
+        return b[pos:pos + size]
+    return {item(o + 8 * i): item(t + 8 * i) for i in range(n)}
+
+
+def make_mo(cat):
+    keys = sorted(cat)
+    pos = 28 + 16 * len(keys)
+    tables, blob = [], b''
+    for texts in (keys, [cat[k] for k in keys]):
+        for s in texts:
+            tables.append(struct.pack('<2I', len(s), pos + len(blob)))
+            blob += s + b'\0'
+    head = struct.pack('<7I', 0x950412de, 0, len(keys), 28, 28 + 8 * len(keys), 0, pos)
+    return head + b''.join(tables) + blob
+
+
+def merge_mo(src):
+    dst = f'{root}/usr/share/locale/th/LC_MESSAGES/{os.path.basename(src)}'
+    old = read_mo(dst) if os.path.exists(dst) else {}
+    new = {**read_mo(src), **{k: v for k, v in old.items() if v.strip(b'\0')}}
+    if new != old:
+        write(dst, make_mo(new))
+
+
+def fix_desktop(text, th):
+    out = []
+    for group in re.split(r'(?m)^(?=\[)', text):
+        def add(m):
+            if m[2] not in th or re.search(rf'(?m)^{m[1]}\[th\]=', group):
+                return m[0]
+            return f'{m[0]}\n{m[1]}[th]={th[m[2]]}'
+        out.append(re.sub(r'(?m)^(Name|GenericName|Comment)=(.*)$', add, group))
+    return ''.join(out)
+
+
+def fix_policy(text, th):
+    def action(a):
+        def add(m):
+            s = unescape(m[3].strip(), {'&quot;': '"', '&apos;': "'"})
+            if s not in th or re.search(rf'<{m[2]} xml:lang="th"', a[0]):
+                return m[0]
+            return f'{m[0]}{m[1]}<{m[2]} xml:lang="th">{escape(th[s])}</{m[2]}>'
+        return re.sub(r'(\s*)<(description|message)>(.*?)</\2>', add, a[0], flags=re.S)
+    return re.sub(r'<action .*?</action>', action, text, flags=re.S)
+
+
+def main():
+    failed = 0
+    th = {}
+    for line in open(data + '/messages.tsv', encoding='utf-8'):
+        if '\t' in line and not line.startswith('#'):
+            k, v = line.rstrip('\n').split('\t')
+            th[k] = v
+    jobs = [(merge_mo, f) for f in glob.glob(data + '/*.mo')]
+    def text_job(fix):
+        def run(path):
+            old = open(path, encoding='utf-8').read()
+            new = fix(old, th)
+            if new != old:
+                write(path, new.encode())
+        return run
+    for pattern, fix in (('/usr/share/applications/*.desktop', fix_desktop),
+                         ('/usr/share/desktop-directories/*.directory', fix_desktop),
+                         ('/usr/share/xfce4/panel/plugins/*.desktop', fix_desktop),
+                         ('/usr/share/polkit-1/actions/*.policy', fix_policy)):
+        jobs += [(text_job(fix), f) for f in glob.glob(root + pattern) if not os.path.islink(f)]
+    for job, path in jobs:
+        try:
+            job(path)
+        except (OSError, ValueError, struct.error) as e:
+            print(f'krajib-l10n: ข้าม {path}: {e}', file=sys.stderr)
+            failed = 1
+    return failed
+
+
+sys.exit(main())

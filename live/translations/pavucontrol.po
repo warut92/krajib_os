@@ -1,0 +1,231 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pavucontrol\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Adjust device and app volumes"
+msgstr "ปรับระดับเสียงของอุปกรณ์และโปรแกรม"
+
+msgid "The PulseAudio Developers"
+msgstr "ผู้พัฒนา PulseAudio"
+
+msgid ""
+"PulseAudio Volume Control (pavucontrol) is a volume control tool (“mixer”) "
+"for the PulseAudio sound server. In contrast to classic mixer tools, this "
+"one allows you to control both the volume of hardware devices and of each "
+"playback stream separately."
+msgstr ""
+"PulseAudio Volume Control (pavucontrol) เป็นเครื่องมือปรับเสียง (“มิกเซอร์”)"
+" สำหรับเซิร์ฟเวอร์เสียง PulseAudio "
+"ใช้ปรับได้ทั้งระดับเสียงของอุปกรณ์และของเสียงแต่ละรายการที่กำลังเล่นแยกกัน "
+"ต่างจากมิกเซอร์ทั่วไป"
+
+msgid "The “Playback” tab"
+msgstr "แท็บ “เล่นเสียง”"
+
+msgid "The “Recording” tab"
+msgstr "แท็บ “อัดเสียง”"
+
+msgid "The “Output” tab"
+msgstr "แท็บ “ขาออก”"
+
+msgid "The “Input” tab"
+msgstr "แท็บ “ขาเข้า”"
+
+msgid "The “Configuration” tab"
+msgstr "แท็บ “การตั้งค่า”"
+
+msgid ""
+"pavucontrol;Microphone;Volume;Fade;Balance;Headset;Speakers;Headphones;Audio;Mixer;Output;Input;Devices;Playback;Recording;System"
+" Sounds;Sound Card;Settings;Preferences;"
+msgstr ""
+"pavucontrol;Microphone;Volume;Fade;Balance;Headset;Speakers;Headphones;Audio;Mixer;Output;Input;Devices;Playback;Recording;System"
+" Sounds;Sound "
+"Card;Settings;Preferences;เสียง;ไมโครโฟน;ลำโพง;หูฟัง;ระดับเสียง;"
+
+msgid "All Streams"
+msgstr "เสียงทุกรายการ"
+
+msgid "Applications"
+msgstr "โปรแกรม"
+
+msgid "Virtual Streams"
+msgstr "เสียงเสมือน"
+
+msgid "All Output Devices"
+msgstr "อุปกรณ์ขาออกทั้งหมด"
+
+msgid "Hardware Output Devices"
+msgstr "อุปกรณ์ขาออกที่เป็นฮาร์ดแวร์"
+
+msgid "Virtual Output Devices"
+msgstr "อุปกรณ์ขาออกเสมือน"
+
+msgid "All Input Devices"
+msgstr "อุปกรณ์ขาเข้าทั้งหมด"
+
+msgid "All Except Monitors"
+msgstr "ทั้งหมดยกเว้นตัวเฝ้าฟัง"
+
+msgid "Hardware Input Devices"
+msgstr "อุปกรณ์ขาเข้าที่เป็นฮาร์ดแวร์"
+
+msgid "Virtual Input Devices"
+msgstr "อุปกรณ์ขาเข้าเสมือน"
+
+msgid "Monitors"
+msgstr "ตัวเฝ้าฟัง"
+
+msgid "Show volume meters"
+msgstr "แสดงมาตรวัดเสียง"
+
+msgid "_Configuration"
+msgstr "_การตั้งค่า"
+
+msgid "Lock card to this profile"
+msgstr "ตรึงการ์ดไว้กับโพรไฟล์นี้"
+
+msgid "<b>Codec:</b>"
+msgstr "<b>ตัวเข้ารหัส:</b>"
+
+msgid "<b>Rename device to:</b>"
+msgstr "<b>เปลี่ยนชื่ออุปกรณ์เป็น:</b>"
+
+msgid "_Cancel"
+msgstr "_ยกเลิก"
+
+msgid "_Ok"
+msgstr "_ตกลง"
+
+msgid "direction"
+msgstr "ทิศทาง"
+
+msgid "Device Title"
+msgstr "ชื่ออุปกรณ์"
+
+msgid "Set as default"
+msgstr "ตั้งเป็นค่าปริยาย"
+
+msgid "<b>Port:</b>"
+msgstr "<b>พอร์ต:</b>"
+
+msgid "<b>Latency offset:</b>"
+msgstr "<b>ชดเชยเวลาหน่วง:</b>"
+
+msgid "ms"
+msgstr "มิลลิวินาที"
+
+msgid "Advanced"
+msgstr "ขั้นสูง"
+
+msgid "Connection failed, attempting reconnect"
+msgstr "เชื่อมต่อไม่สำเร็จ กำลังพยายามเชื่อมต่อใหม่"
+
+msgid ""
+"Connection to PulseAudio failed. Automatic retry in 5s\n"
+"\n"
+"In this case this is likely because PULSE_SERVER in the Environment/X11 Root Window Properties\n"
+"or default-server in client.conf is misconfigured.\n"
+"This situation can also arise when PulseAudio crashed and left stale details in the X11 Root Window.\n"
+"If this is the case, then PulseAudio should autospawn again, or if this is not configured you should\n"
+"run start-pulseaudio-x11 manually."
+msgstr ""
+"เชื่อมต่อกับ PulseAudio ไม่สำเร็จ จะลองใหม่อัตโนมัติใน 5 วินาที\n"
+"\n"
+"สาเหตุอาจเป็นเพราะตั้งค่า PULSE_SERVER ในสภาพแวดล้อมหรือหน้าต่างรากของ X11\n"
+"หรือ default-server ใน client.conf ไม่ถูกต้อง\n"
+"หรืออาจเกิดจาก PulseAudio ขัดข้องแล้วทิ้งข้อมูลเก่าไว้ในหน้าต่างรากของ X11\n"
+"ถ้าเป็นเช่นนั้น PulseAudio ควรเริ่มใหม่เอง ถ้าไม่ได้ตั้งไว้ให้เริ่มเอง\n"
+"ให้เรียก start-pulseaudio-x11 ด้วยตนเอง"
+
+msgid "<small>Silence</small>"
+msgstr "<small>เงียบ</small>"
+
+msgid "<small>Min</small>"
+msgstr "<small>ต่ำสุด</small>"
+
+msgid "<small><i>Base</i></small>"
+msgstr "<small><i>ฐาน</i></small>"
+
+msgid "Rename Device..."
+msgstr "เปลี่ยนชื่ออุปกรณ์..."
+
+msgid "Sorry, but device renaming is not supported."
+msgstr "ขออภัย ไม่รองรับการเปลี่ยนชื่ออุปกรณ์"
+
+msgid ""
+"You need to load module-device-manager in the PulseAudio server in order to "
+"rename devices"
+msgstr ""
+"ต้องโหลด module-device-manager ในเซิร์ฟเวอร์ PulseAudio ก่อน "
+"จึงจะเปลี่ยนชื่ออุปกรณ์ได้"
+
+#, c-format
+msgid "Error reading config file %s: %s"
+msgstr "อ่านแฟ้มตั้งค่า %s ผิดพลาด: %s"
+
+msgid "Error saving preferences"
+msgstr "บันทึกค่าปรับแต่งผิดพลาด"
+
+#, c-format
+msgid "Error writing config file %s"
+msgstr "เขียนแฟ้มตั้งค่า %s ผิดพลาด"
+
+msgid " (plugged in)"
+msgstr " (เสียบอยู่)"
+
+msgid " (unavailable)"
+msgstr " (ไม่พร้อมใช้)"
+
+msgid " (unplugged)"
+msgstr " (ไม่ได้เสียบ)"
+
+msgid "Failed to create monitoring stream"
+msgstr "สร้างช่องสัญญาณเฝ้าฟังไม่สำเร็จ"
+
+msgid "Failed to connect monitoring stream"
+msgstr "เชื่อมต่อช่องสัญญาณเฝ้าฟังไม่สำเร็จ"
+
+msgid "Establishing connection to PulseAudio. Please wait..."
+msgstr "กำลังเชื่อมต่อกับ PulseAudio กรุณารอสักครู่..."
+
+msgid "on"
+msgstr "บน"
+
+msgid "Terminate Playback"
+msgstr "หยุดการเล่นเสียง"
+
+msgid "Unknown output"
+msgstr "ไม่ทราบอุปกรณ์ขาออก"
+
+msgid "Volume Control Feedback Sound"
+msgstr "เสียงตอบรับเมื่อปรับระดับเสียง"
+
+msgid "from"
+msgstr "จาก"
+
+msgid "Terminate Recording"
+msgstr "หยุดการอัดเสียง"
+
+msgid "Unknown input"
+msgstr "ไม่ทราบอุปกรณ์ขาเข้า"
+
+msgid "Select a specific tab on load."
+msgstr "เลือกแท็บที่จะเปิดเมื่อเริ่มโปรแกรม"
+
+msgid "number"
+msgstr "หมายเลข"
+
+msgid "Retry forever if pa quits (every 5 seconds)."
+msgstr "ลองใหม่เรื่อย ๆ ถ้า PulseAudio หยุดทำงาน (ทุก 5 วินาที)"
+
+msgid "Maximize the window."
+msgstr "ขยายหน้าต่างให้เต็ม"
+
+msgid "Show version."
+msgstr "แสดงรุ่น"

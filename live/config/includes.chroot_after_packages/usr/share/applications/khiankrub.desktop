@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=KhianKrub
+Name[th]=เขียนครับ
+Comment=Write documents on the web
+Comment[th]=พิมพ์เอกสารบนเว็บ
+Keywords=word;document;writer;เอกสาร;พิมพ์งาน;
+Exec=exo-open --launch WebBrowser https://khiankrub.app/
+Icon=khiankrub
+Categories=Office;
+StartupNotify=false

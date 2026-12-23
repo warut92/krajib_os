@@ -1,0 +1,7 @@
+#!/bin/sh
+# เปิดตัวติดตั้ง: ซ่อน fstab ของระบบ live ชั่วคราว เพราะทำให้ตัวจัดการพาร์ทิชันสับสน
+[ ! -f /etc/fstab ] || sudo mv /etc/fstab /etc/fstab.live
+xhost +si:localuser:root >/dev/null
+pkexec calamares
+xhost -si:localuser:root >/dev/null
+[ ! -f /etc/fstab.live ] || sudo mv /etc/fstab.live /etc/fstab

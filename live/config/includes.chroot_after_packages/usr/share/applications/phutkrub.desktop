@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=PhutKrub
+Name[th]=พูดครับ
+Comment=Presentations on the web
+Comment[th]=งานนำเสนอบนเว็บ
+Keywords=powerpoint;presentation;slides;นำเสนอ;สไลด์;
+Exec=exo-open --launch WebBrowser https://phutkrub.app/
+Icon=phutkrub
+Categories=Office;
+StartupNotify=false

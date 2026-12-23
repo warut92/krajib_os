@@ -1,0 +1,74 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-power-manager\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "_Screensaver Management"
+msgstr "จัดการโปรแกรม_รักษาหน้าจอ"
+
+msgid "<b>Power profile</b>"
+msgstr "<b>โพรไฟล์พลังงาน</b>"
+
+msgid ""
+"Let the power manager handle display power management (DPMS) instead of the "
+"display server"
+msgstr ""
+"ให้โปรแกรมจัดการพลังงานดูแลการประหยัดพลังงานจอภาพ (DPMS) "
+"แทนดิสเพลย์เซิร์ฟเวอร์"
+
+msgid "Automatically lock the session:"
+msgstr "ล็อคหน้าจออัตโนมัติ:"
+
+msgid "Delay locking after screensaver for"
+msgstr "หน่วงเวลาล็อคหลังโปรแกรมรักษาหน้าจอทำงาน"
+
+msgid "Security"
+msgstr "การรักษาความปลอดภัย"
+
+msgid "One hour"
+msgstr "หนึ่งชั่วโมง"
+
+msgid "one minute"
+msgstr "หนึ่งนาที"
+
+msgid "hours"
+msgstr "ชั่วโมง"
+
+msgid "Energy rate"
+msgstr "อัตราพลังงาน"
+
+msgid "Failed to load power manager configuration, using defaults"
+msgstr "โหลดค่าตั้งโปรแกรมจัดการพลังงานไม่สำเร็จ จะใช้ค่าปริยาย"
+
+msgid "_Cancel"
+msgstr "_ยกเลิก"
+
+msgid "Hibernate not supported"
+msgstr "ไม่รองรับการจำศีล"
+
+msgid "Modify the laptop display brightness"
+msgstr "ปรับความสว่างจอแล็ปท็อป"
+
+msgid "Authentication is required to modify the laptop display brightness"
+msgstr "ต้องยืนยันตัวบุคคลเพื่อปรับความสว่างจอแล็ปท็อป"
+
+msgid "Suspend or hibernate the system"
+msgstr "พักหรือจำศีลเครื่อง"
+
+msgid ""
+"Authentication is required to place the system in suspend or hibernate mode"
+msgstr "ต้องยืนยันตัวบุคคลเพื่อพักหรือจำศีลเครื่อง"
+
+msgid "Xfce power manager"
+msgstr "โปรแกรมจัดการพลังงานของ Xfce"
+
+msgid "Manage and reduce power consumption of computer and devices"
+msgstr "จัดการและลดการใช้พลังงานของคอมพิวเตอร์และอุปกรณ์"
+
+msgid "Screenshot of the Xfce Power Manager User Interface"
+msgstr "ภาพหน้าจอของโปรแกรมจัดการพลังงาน Xfce"

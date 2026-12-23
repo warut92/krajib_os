@@ -1,0 +1,19 @@
+#!/bin/sh
+# วางไอคอนโปรแกรมบนเดสก์ท็อป
+#   krajib-desktop-icons            วางชุดเริ่มต้นครั้งแรกที่ผู้ใช้เข้าสู่ระบบเท่านั้น ลบแล้วจึงไม่กลับมา
+#   krajib-desktop-icons ชื่อ...     วางโปรแกรมที่ระบุ (ชื่อแฟ้มใน /usr/share/applications ไม่ต้องใส่ .desktop)
+if [ $# = 0 ]; then
+    done=${XDG_CONFIG_HOME:-$HOME/.config}/krajib/desktop-icons
+    [ ! -e "$done" ] || exit 0
+    mkdir -p "${done%/*}" && touch "$done"
+    set -- org.xfce.mousepad khiankrub
+fi
+xdg-user-dirs-update
+for app; do
+    f=$(xdg-user-dir DESKTOP)/$app.desktop
+    cp "/usr/share/applications/$app.desktop" "$f" || continue
+    chmod +x "$f"
+    # บอก Xfce ว่าเชื่อถือแฟ้มนี้ จะได้ไม่ถามก่อนเปิด
+    gio set "$f" metadata::xfce-exe-checksum "$(sha256sum "$f" | cut -d' ' -f1)"
+    touch "$f"
+done

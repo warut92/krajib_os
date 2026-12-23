@@ -1,0 +1,32 @@
+#!/bin/sh
+# เพิ่มสิ่งที่ xkb-data ของ Debian ยังไม่มี: ปุ่ม ~ สลับภาษา และแป้นมนูญชัย
+# รันซ้ำได้ และ apt เรียกให้เองหลังอัปเดต เพราะ xkb-data เขียนทับไฟล์ rules
+set -e
+xkb=${1:-/usr/share/X11/xkb}
+dir=$xkb/rules
+mnc=${2:-/usr/share/krajib/xkb-manoonchai}
+
+# แป้นมนูญชัย: ข้ามเองเมื่อ Debian มีมาให้แล้ว
+grep -q '"mnc"' "$xkb/symbols/th" || cat "$mnc" >> "$xkb/symbols/th"
+for f in "$dir/evdev.lst" "$dir/base.lst"; do
+    [ -f "$f" ] || continue
+    grep -qE '^ *mnc +th:' "$f" ||
+        sed -i -E '/^ *pat +th:/a\  mnc             th: Thai (Manoonchai)' "$f"
+done
+for f in "$dir/evdev.xml" "$dir/base.xml"; do
+    [ -f "$f" ] || continue
+    grep -q '<name>mnc</name>' "$f" ||
+        sed -i '/<description>Thai (Pattachote)<\/description>/{n;n;s|$|\n        <variant>\n          <configItem>\n            <name>mnc</name>\n            <description>Thai (Manoonchai)</description>\n          </configItem>\n        </variant>|}' "$f"
+done
+
+for f in "$dir/evdev" "$dir/base"; do
+    [ -f "$f" ] || continue
+    grep -q 'grp:grave_toggle' "$f" ||
+        sed -i -E '/^[[:space:]]*\*[[:space:]]+grp:toggle[[:space:]]+=/i\  *\t\t\tgrp:grave_toggle\t= +krajib(grave_toggle)' "$f"
+    grep -q 'grp:grave_toggle' "$f" || { echo "krajib-xkb: แก้ $f ไม่สำเร็จ" >&2; exit 1; }
+done
+for f in "$dir/evdev.lst" "$dir/base.lst"; do
+    [ -f "$f" ] || continue
+    grep -q 'grp:grave_toggle' "$f" ||
+        sed -i -E '/^[[:space:]]*grp:toggle[[:space:]]/i\  grp:grave_toggle     Grave (~)' "$f"
+done

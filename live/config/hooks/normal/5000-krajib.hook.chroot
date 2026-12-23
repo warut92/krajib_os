@@ -1,0 +1,54 @@
+#!/bin/sh
+# ปรับ Debian ให้เป็น Krajib OS
+set -e
+. /etc/krajib.conf
+
+# ภาษาและเวลา
+sed -i -E 's/^# *((th_TH|en_US)\.UTF-8 UTF-8)/\1/' /etc/locale.gen
+locale-gen
+# hook 1020 ของ live-build เขียน C.UTF-8 ทับไว้ จึงต้องตั้งใหม่ตรงนี้
+echo 'LANG=th_TH.UTF-8' > /etc/locale.conf
+echo 'LANG=th_TH.UTF-8' > /etc/default/locale
+ln -sf /usr/share/zoneinfo/Asia/Bangkok /etc/localtime
+echo Asia/Bangkok > /etc/timezone
+
+# ปุ่ม ~ สลับภาษา
+/usr/local/sbin/krajib-xkb
+
+# เติมคำแปลไทยที่ขาด
+/usr/local/sbin/krajib-l10n
+fc-cache -f
+[ "$(fc-match -f '%{family}' sans-serif:lang=th)" = Lomaputta ] || { echo "krajib: ฟอนต์ปริยายไม่ใช่ Lomaputta" >&2; exit 1; }
+
+# ชื่อระบบ: divert ไว้เพื่อไม่ให้การอัปเดต base-files เขียนทับ
+dpkg-divert --quiet --local --rename --add /usr/lib/os-release
+cat > /usr/lib/os-release <<EOF
+PRETTY_NAME="$OS_NAME $OS_VERSION ($OS_NAME_TH)"
+NAME="$OS_NAME"
+ID=$OS_ID
+ID_LIKE=debian
+VERSION_ID="$OS_VERSION"
+VERSION="$OS_VERSION"
+VERSION_CODENAME=$DEBIAN_SUITE
+DEBIAN_CODENAME=$DEBIAN_SUITE
+EOF
+
+# ตัวติดตั้ง: ใส่ชื่อระบบ และเก็บแพ็กเกจ GRUB ไว้ให้ติดตั้งได้โดยไม่ต่อเน็ต
+sed -i "s/@OS_NAME@/$OS_NAME/g; s/@OS_VERSION@/$OS_VERSION/g" /etc/calamares/branding/krajib/branding.desc
+mkdir -p /usr/share/krajib/debs
+(cd /usr/share/krajib/debs && apt-get -o APT::Sandbox::User=root download grub-pc grub-efi-amd64)
+# ต้องติดตั้งได้ด้วยไฟล์ที่มีใน ISO เท่านั้น ถ้าขาดแพ็กเกจอื่นให้ build ล้มตรงนี้
+for deb in /usr/share/krajib/debs/*.deb; do
+    n=$(apt-get install -s --no-install-recommends "$deb" | grep -c '^Inst')
+    [ "$n" = 1 ] || { echo "krajib: $deb ต้องใช้แพ็กเกจอื่นที่ไม่มีใน ISO" >&2; exit 1; }
+done
+rm -f /usr/share/applications/calamares.desktop
+
+# วอลเปเปอร์ตั้งต้นของ Xfce และค่าตั้งต้นของโปรแกรม
+bg=/usr/share/backgrounds/xfce/xfce-x.svg
+dpkg-divert --quiet --local --rename --add $bg
+ln -s /usr/share/backgrounds/krajib/krajib.svg $bg
+glib-compile-schemas /usr/share/glib-2.0/schemas
+gtk-update-icon-cache -qf /usr/share/icons/hicolor 2>/dev/null || true
+
+echo "$OS_NAME $OS_VERSION \\n \\l" > /etc/issue

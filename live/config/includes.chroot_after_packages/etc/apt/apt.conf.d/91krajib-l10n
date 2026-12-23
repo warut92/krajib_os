@@ -1,0 +1,1 @@
+DPkg::Post-Invoke { "[ ! -x /usr/local/sbin/krajib-l10n ] || /usr/local/sbin/krajib-l10n || true"; };

@@ -1,0 +1,138 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-screenshooter\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Not supported in Wayland"
+msgstr "ไม่รองรับใน Wayland"
+
+msgid "Save the screenshot to a file"
+msgstr "บันทึกภาพหน้าจอลงแฟ้ม"
+
+msgid "Show in Folder"
+msgstr "แสดงในโฟลเดอร์"
+
+msgid "Shows the saved file in the folder"
+msgstr "แสดงแฟ้มที่บันทึกแล้วในโฟลเดอร์"
+
+msgid "Custom Action:"
+msgstr "การกระทำที่กำหนดเอง:"
+
+msgid "Execute the selected custom action"
+msgstr "เรียกการกระทำที่กำหนดเองที่เลือก"
+
+msgid "Custom action to execute"
+msgstr "การกระทำที่กำหนดเองที่จะเรียก"
+
+msgid "<span weight=\"bold\" stretch=\"semiexpanded\">Custom Actions</span>"
+msgstr "<span weight=\"bold\" stretch=\"semiexpanded\">การกระทำที่กำหนดเอง</span>"
+
+msgid ""
+"You can configure custom actions that will be available to handle "
+"screenshots after they are captured."
+msgstr "ตั้งค่าการกระทำที่กำหนดเอง เพื่อใช้จัดการภาพหน้าจอหลังจับภาพได้"
+
+msgid "Custom Action"
+msgstr "การกระทำที่กำหนดเอง"
+
+msgid "Add custom action"
+msgstr "เพิ่มการกระทำที่กำหนดเอง"
+
+msgid "Remove selected custom action"
+msgstr "ลบการกระทำที่กำหนดเองที่เลือก"
+
+msgid "Name of the action that will be displayed in Actions dialog"
+msgstr "ชื่อการกระทำที่จะแสดงในหน้าต่างการกระทำ"
+
+msgid "Command that will be executed for this custom action"
+msgstr "คำสั่งที่จะเรียกสำหรับการกระทำนี้"
+
+#, c-format
+msgid "Use %f as a placeholder for location of the screenshot captured"
+msgstr "ใช้ %f แทนตำแหน่งของภาพหน้าจอที่จับไว้"
+
+msgid "Unable to execute the custom action"
+msgstr "เรียกการกระทำที่กำหนดเองไม่ได้"
+
+msgid "Invalid custom action selected"
+msgstr "การกระทำที่กำหนดเองที่เลือกไม่ถูกต้อง"
+
+#, c-format
+msgid "Failed to run the custom action %s"
+msgstr "เรียกการกระทำที่กำหนดเอง %s ไม่สำเร็จ"
+
+msgid "JPEG File"
+msgstr "แฟ้ม JPEG"
+
+msgid "WebP File"
+msgstr "แฟ้ม WebP"
+
+msgid "JPEG XL File"
+msgstr "แฟ้ม JPEG XL"
+
+msgid "AVIF File"
+msgstr "แฟ้ม AVIF"
+
+msgid "Failed to capture screencopy frame"
+msgstr "จับเฟรม screencopy ไม่สำเร็จ"
+
+msgid "Failed to create file descriptor"
+msgstr "สร้างตัวบ่งชี้แฟ้มไม่สำเร็จ"
+
+msgid "Failed to map memory"
+msgstr "แมปหน่วยความจำไม่สำเร็จ"
+
+msgid "Required Wayland interfaces are missing"
+msgstr "ไม่มีอินเทอร์เฟซ Wayland ที่ต้องใช้"
+
+msgid "Compositor is missing wl_shm"
+msgstr "คอมโพซิเตอร์ไม่มี wl_shm"
+
+msgid "Compositor does not support wlr-screencopy-unstable-v1"
+msgstr "คอมโพซิเตอร์ไม่รองรับ wlr-screencopy-unstable-v1"
+
+#, c-format
+msgid "Unsupported pixel format: %d"
+msgstr "ไม่รองรับรูปแบบพิกเซล: %d"
+
+msgid "The selected mode is not supported in Wayland"
+msgstr "โหมดที่เลือกไม่รองรับใน Wayland"
+
+msgid "Failed to capture"
+msgstr "จับภาพไม่สำเร็จ"
+
+msgid ""
+"File path or directory where the screenshot will be saved, accepts png, jpg "
+"and bmp extensions. webp, jxl and avif are only supported if their "
+"respective pixbuf loaders are installed."
+msgstr ""
+"พาธแฟ้มหรือไดเรกทอรีที่จะบันทึกภาพหน้าจอ รองรับนามสกุล png, jpg และ bmp ส่วน"
+" webp, jxl และ avif ใช้ได้เมื่อติดตั้งตัวโหลด pixbuf ของรูปแบบนั้น"
+
+msgid "Show the saved file in the folder."
+msgstr "แสดงแฟ้มที่บันทึกแล้วในโฟลเดอร์"
+
+msgid ""
+"Lists supported image formats, results can vary depending on installed "
+"pixbuf loaders"
+msgstr ""
+"แสดงรายการรูปแบบภาพที่รองรับ ผลอาจต่างกันตามตัวโหลด pixbuf ที่ติดตั้งไว้"
+
+msgid "Application and panel plugin to take screenshots"
+msgstr "โปรแกรมและปลั๊กอินพาเนลสำหรับจับภาพหน้าจอ"
+
+msgid ""
+"Allows you to capture the entire screen, the active window or a selected "
+"region. You can set the delay that elapses before the screenshot is taken "
+"and the action that will be done with the screenshot: save it to a file, "
+"copy it to the clipboard, open it using another application, or use your "
+"creativity with custom actions."
+msgstr ""
+"ใช้จับภาพทั้งหน้าจอ หน้าต่างที่ใช้งานอยู่ หรือบริเวณที่เลือก "
+"ตั้งเวลาหน่วงก่อนจับภาพได้ และเลือกได้ว่าจะบันทึกลงแฟ้ม คัดลอกลงคลิปบอร์ด "
+"เปิดด้วยโปรแกรมอื่น หรือใช้การกระทำที่กำหนดเอง"

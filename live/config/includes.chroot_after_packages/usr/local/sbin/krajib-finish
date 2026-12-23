@@ -1,0 +1,22 @@
+#!/bin/sh
+# รันในระบบที่เพิ่งติดตั้ง (chroot) โดย Calamares: krajib-finish kedmanee|manoonchai
+set -e
+export DEBIAN_FRONTEND=noninteractive LC_ALL=C.UTF-8
+
+/usr/local/bin/krajib-keyboard --system "${1:-kedmanee}"
+
+# ติดตั้ง GRUB จากไฟล์ที่ติดมาใน ISO จึงไม่ต้องต่ออินเทอร์เน็ต
+if [ -d /sys/firmware/efi ]; then
+    dpkg -i /usr/share/krajib/debs/grub-efi-amd64_*.deb
+else
+    echo 'grub-pc grub-pc/install_devices_empty boolean true' | debconf-set-selections
+    dpkg -i /usr/share/krajib/debs/grub-pc_*.deb
+fi
+
+# เอาส่วนของ live และตัวติดตั้งออก
+# shellcheck disable=SC2046
+apt-get purge -y calamares qt6-svg-plugins $(dpkg-query -W -f '${db:Status-Abbrev} ${Package}\n' 'live-*' | awk '$1=="ii"{print $2}')
+apt-get autoremove --purge -y
+rm -rf /usr/share/krajib/debs /etc/calamares
+rm -f /usr/local/bin/krajib-install /usr/local/bin/krajib-live-icon /etc/xdg/autostart/krajib-live-icon.desktop \
+    /usr/share/applications/krajib-install.desktop /usr/local/sbin/krajib-finish

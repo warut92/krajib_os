@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Krub Office
+Name[th]=ครับออฟฟิศ
+Comment=Thai office suite on the web
+Comment[th]=ชุดโปรแกรมสำนักงานภาษาไทยบนเว็บ
+Keywords=office;สำนักงาน;ออฟฟิศ;
+Exec=exo-open --launch WebBrowser https://kruboffice.app/
+Icon=krub-office
+Categories=Office;
+StartupNotify=false

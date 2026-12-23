@@ -1,0 +1,370 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libnma\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Password"
+msgstr "รหัสผ่าน"
+
+msgid "Scan with your phone or <a href=\"nma:print\">Print</a>"
+msgstr "สแกนด้วยโทรศัพท์ หรือ<a href=\"nma:print\">พิมพ์</a>"
+
+msgid "No certificate set"
+msgstr "ไม่ได้ตั้งใบรับรอง"
+
+msgid "No key set"
+msgstr "ไม่ได้ตั้งกุญแจ"
+
+#, c-format
+msgid "Choose a %s Certificate"
+msgstr "เลือกใบรับรอง %s"
+
+#, c-format
+msgid "%s _certificate"
+msgstr "ใ_บรับรอง %s"
+
+#, c-format
+msgid "%s certificate _password"
+msgstr "_รหัสผ่านใบรับรอง %s"
+
+#, c-format
+msgid "Choose a key for %s Certificate"
+msgstr "เลือกกุญแจสำหรับใบรับรอง %s"
+
+#, c-format
+msgid "%s private _key"
+msgstr "_กุญแจส่วนตัว %s"
+
+#, c-format
+msgid "%s key _password"
+msgstr "_รหัสผ่านกุญแจ %s"
+
+#, c-format
+msgid "Key in %s"
+msgstr "กุญแจใน %s"
+
+#, c-format
+msgid "Certificate in %s"
+msgstr "ใบรับรองใน %s"
+
+msgid "Select"
+msgstr "เลือก"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "(None)"
+msgstr "(ไม่มี)"
+
+msgid "(Unknown)"
+msgstr "(ไม่ทราบ)"
+
+msgid "Select from file…"
+msgstr "เลือกจากแฟ้ม…"
+
+msgid "Kosovo"
+msgstr "คอซอวอ"
+
+msgid "My plan is not listed…"
+msgstr "ไม่มีแพ็กเกจของฉันในรายการ…"
+
+msgid "Your broadband provider’s name"
+msgstr "ชื่อผู้ให้บริการอินเทอร์เน็ตมือถือ"
+
+msgid "Country or region:"
+msgstr "ประเทศหรือภูมิภาค:"
+
+msgid "Choose your Provider’s Country or Region"
+msgstr "เลือกประเทศหรือภูมิภาคของผู้ให้บริการ"
+
+msgid ""
+"I can’t find my provider and I wish to set up the connection _manually:"
+msgstr "ไม่พบผู้ให้บริการของฉัน และต้องการตั้งค่าการเชื่อมต่อ_ด้วยตนเอง:"
+
+msgid ""
+"Warning: Selecting an incorrect plan may result in billing issues for your broadband account or may prevent connectivity.\n"
+"\n"
+"If you are unsure of your plan please ask your provider for your plan’s APN."
+msgstr ""
+"คำเตือน: ถ้าเลือกแพ็กเกจไม่ถูกต้อง อาจมีปัญหาเรื่องค่าบริการ หรืออาจเชื่อมต่อไม่ได้\n"
+"\n"
+"ถ้าไม่แน่ใจว่าใช้แพ็กเกจใด กรุณาสอบถาม APN จากผู้ให้บริการ"
+
+msgid ""
+"A connection will now be made to your mobile broadband provider using the "
+"settings you selected. If the connection fails or you cannot access network "
+"resources, double-check your settings. To modify your mobile broadband "
+"connection settings, choose “Network Connections” from the System → "
+"Preferences menu."
+msgstr ""
+"จะเชื่อมต่อกับผู้ให้บริการอินเทอร์เน็ตมือถือด้วยค่าที่เลือกไว้ "
+"ถ้าเชื่อมต่อไม่สำเร็จหรือใช้เครือข่ายไม่ได้ ให้ตรวจสอบค่าตั้งอีกครั้ง "
+"แก้ไขค่าตั้งได้ที่ “การเชื่อมต่อเครือข่าย” ในเมนู ระบบ → ปรับแต่ง"
+
+msgid "Error logging in: "
+msgstr "เข้าสู่ระบบผิดพลาด: "
+
+msgid "Error opening a session: "
+msgstr "เปิดวาระผิดพลาด: "
+
+msgid "_Unlock token"
+msgstr "_ปลดล็อคโทเค็น"
+
+msgid "Issued By"
+msgstr "ออกโดย"
+
+#, c-format
+msgid "Enter %s PIN"
+msgstr "ป้อน PIN ของ %s"
+
+msgid "_Cancel"
+msgstr "_ยกเลิก"
+
+msgid "_Login"
+msgstr "เ_ข้าสู่ระบบ"
+
+msgid "_Remember PIN"
+msgstr "_จำ PIN"
+
+msgid "Store the password only for this user"
+msgstr "เก็บรหัสผ่านสำหรับผู้ใช้นี้เท่านั้น"
+
+msgid "Store the password for all users"
+msgstr "เก็บรหัสผ่านสำหรับผู้ใช้ทุกคน"
+
+msgid "Ask for this password every time"
+msgstr "ถามรหัสผ่านนี้ทุกครั้ง"
+
+msgid "The password is not required"
+msgstr "ไม่ต้องใช้รหัสผ่าน"
+
+msgid "_OK"
+msgstr "_ตกลง"
+
+msgid "Sh_ow passwords"
+msgstr "แสดงรหัส_ผ่าน"
+
+msgid "_Tertiary Password:"
+msgstr "รหัสผ่านที่_สาม:"
+
+msgid "_Secondary Password:"
+msgstr "รหัสผ่านที่_สอง:"
+
+msgid "Click to connect"
+msgstr "คลิกเพื่อเชื่อมต่อ"
+
+msgid "New…"
+msgstr "ใหม่…"
+
+msgid "Dynamic WEP (802.1x)"
+msgstr "WEP แบบไดนามิก (802.1x)"
+
+msgid "WPA3 Personal"
+msgstr "WPA3 ส่วนบุคคล"
+
+#, c-format
+msgid ""
+"Passwords or encryption keys are required to access the Wi-Fi network “%s”."
+msgstr "ต้องใช้รหัสผ่านหรือกุญแจเข้ารหัสเพื่อเข้าใช้เครือข่าย Wi-Fi “%s”"
+
+msgid "Wi-Fi Network Authentication Required"
+msgstr "เครือข่าย Wi-Fi ต้องยืนยันตัวตน"
+
+msgid "Authentication required by Wi-Fi network"
+msgstr "เครือข่าย Wi-Fi ต้องการการยืนยันตัวตน"
+
+msgid "Create New Wi-Fi Network"
+msgstr "สร้างเครือข่าย Wi-Fi ใหม่"
+
+msgid "New Wi-Fi network"
+msgstr "เครือข่าย Wi-Fi ใหม่"
+
+msgid "Enter a name for the Wi-Fi network you wish to create."
+msgstr "ป้อนชื่อเครือข่าย Wi-Fi ที่ต้องการสร้าง"
+
+msgid "Connect to Hidden Wi-Fi Network"
+msgstr "เชื่อมต่อกับเครือข่าย Wi-Fi ที่ซ่อนอยู่"
+
+msgid "Hidden Wi-Fi network"
+msgstr "เครือข่าย Wi-Fi ที่ซ่อนอยู่"
+
+msgid ""
+"Enter the name and security details of the hidden Wi-Fi network you wish to "
+"connect to."
+msgstr ""
+"ป้อนชื่อและรายละเอียดความปลอดภัยของเครือข่าย Wi-Fi "
+"ที่ซ่อนอยู่ซึ่งต้องการเชื่อมต่อ"
+
+msgid "missing EAP-FAST PAC file"
+msgstr "ไม่มีแฟ้ม PAC ของ EAP-FAST"
+
+msgid "Choose a PAC file"
+msgstr "เลือกแฟ้ม PAC"
+
+msgid "_Open"
+msgstr "_เปิด"
+
+msgid "Anony_mous identity"
+msgstr "ตัวตน_นิรนาม"
+
+msgid "PAC _file"
+msgstr "แ_ฟ้ม PAC"
+
+msgid "_Inner authentication"
+msgstr "การยืนยันตัวตน_ชั้นใน"
+
+msgid "missing EAP-LEAP username"
+msgstr "ไม่มีชื่อผู้ใช้ EAP-LEAP"
+
+msgid "missing EAP-LEAP password"
+msgstr "ไม่มีรหัสผ่าน EAP-LEAP"
+
+msgid "_Username"
+msgstr "ชื่_อผู้ใช้"
+
+msgid "_Password"
+msgstr "_รหัสผ่าน"
+
+msgid "No CA certificate is _required"
+msgstr "ไม่_ต้องใช้ใบรับรอง CA"
+
+msgid "PEAP _version"
+msgstr "_รุ่นของ PEAP"
+
+msgid "Suffix of the server certificate name."
+msgstr "ส่วนท้ายของชื่อในใบรับรองเซิร์ฟเวอร์"
+
+msgid "_Domain"
+msgstr "โ_ดเมน"
+
+msgid "missing EAP username"
+msgstr "ไม่มีชื่อผู้ใช้ EAP"
+
+msgid "missing EAP password"
+msgstr "ไม่มีรหัสผ่าน EAP"
+
+msgid "missing EAP client Private Key passphrase"
+msgstr "ไม่มีวลีรหัสผ่านของกุญแจส่วนตัวของไคลเอนต์ EAP"
+
+msgid "P_rivate Key Passphrase"
+msgstr "วลีรหัสผ่านของกุญแจ_ส่วนตัว"
+
+msgid "Sh_ow passphrase"
+msgstr "แสดงวลีรหัส_ผ่าน"
+
+msgid "missing EAP-TLS identity"
+msgstr "ไม่มีตัวตน EAP-TLS"
+
+msgid "no user certificate selected"
+msgstr "ไม่ได้เลือกใบรับรองผู้ใช้"
+
+msgid "selected user certificate file does not exist"
+msgstr "ไม่มีแฟ้มใบรับรองผู้ใช้ที่เลือก"
+
+msgid "no key selected"
+msgstr "ไม่ได้เลือกกุญแจ"
+
+msgid "selected key file does not exist"
+msgstr "ไม่มีแฟ้มกุญแจที่เลือก"
+
+msgid "I_dentity"
+msgstr "_ตัวตน"
+
+msgid "MSCHAPv2 (no EAP)"
+msgstr "MSCHAPv2 (ไม่ใช้ EAP)"
+
+msgid "undefined error in 802.1X security (wpa-eap)"
+msgstr "ข้อผิดพลาดที่ไม่ระบุในความปลอดภัย 802.1X (wpa-eap)"
+
+msgid "no CA certificate selected"
+msgstr "ไม่ได้เลือกใบรับรอง CA"
+
+msgid "selected CA certificate file does not exist"
+msgstr "ไม่มีแฟ้มใบรับรอง CA ที่เลือก"
+
+msgid "Externally configured"
+msgstr "ตั้งค่าจากภายนอก"
+
+msgid "Au_thentication"
+msgstr "การ_ยืนยันตัวตน"
+
+msgid "missing leap-username"
+msgstr "ไม่มีชื่อผู้ใช้ LEAP"
+
+msgid "missing leap-password"
+msgstr "ไม่มีรหัสผ่าน LEAP"
+
+msgid "missing password"
+msgstr "ไม่มีรหัสผ่าน"
+
+msgid "_Type"
+msgstr "_ชนิด"
+
+msgid "missing wep-key"
+msgstr "ไม่มีกุญแจ WEP"
+
+#, c-format
+msgid "invalid wep-key: key with a length of %zu must contain only hex-digits"
+msgstr "กุญแจ WEP ไม่ถูกต้อง: กุญแจยาว %zu ตัวต้องใช้เลขฐานสิบหกเท่านั้น"
+
+#, c-format
+msgid ""
+"invalid wep-key: key with a length of %zu must contain only ascii characters"
+msgstr "กุญแจ WEP ไม่ถูกต้อง: กุญแจยาว %zu ตัวต้องใช้อักขระ ASCII เท่านั้น"
+
+#, c-format
+msgid ""
+"invalid wep-key: wrong key length %zu. A key must be either of length 5/13 "
+"(ascii) or 10/26 (hex)"
+msgstr ""
+"กุญแจ WEP ไม่ถูกต้อง: ความยาว %zu ผิด ต้องยาว 5/13 ตัว (ascii) หรือ 10/26 "
+"ตัว (hex)"
+
+msgid "invalid wep-key: passphrase must be non-empty"
+msgstr "กุญแจ WEP ไม่ถูกต้อง: วลีรหัสผ่านต้องไม่ว่าง"
+
+msgid "invalid wep-key: passphrase must be shorter than 64 characters"
+msgstr "กุญแจ WEP ไม่ถูกต้อง: วลีรหัสผ่านต้องสั้นกว่า 64 อักขระ"
+
+msgid "_Key"
+msgstr "_กุญแจ"
+
+msgid "WEP inde_x"
+msgstr "_ดัชนี WEP"
+
+#, c-format
+msgid ""
+"invalid wpa-psk: invalid key-length %zu. Must be [8,63] bytes or 64 hex "
+"digits"
+msgstr ""
+"รหัส WPA ไม่ถูกต้อง: ความยาว %zu ผิด ต้องยาว [8,63] ไบต์ หรือเลขฐานสิบหก 64 "
+"หลัก"
+
+msgid "invalid wpa-psk: cannot interpret key with 64 bytes as hex"
+msgstr "รหัส WPA ไม่ถูกต้อง: อ่านกุญแจ 64 ไบต์เป็นเลขฐานสิบหกไม่ได้"
+
+msgid "Unknown error validating 802.1X security"
+msgstr "ข้อผิดพลาดไม่ทราบสาเหตุขณะตรวจสอบความปลอดภัย 802.1X"
+
+msgid "PEM certificates (*.pem, *.crt, *.cer)"
+msgstr "ใบรับรอง PEM (*.pem, *.crt, *.cer)"
+
+msgid "DER, PEM, or PKCS#12 private keys (*.der, *.pem, *.p12, *.key)"
+msgstr "กุญแจส่วนตัว DER, PEM หรือ PKCS#12 (*.der, *.pem, *.p12, *.key)"
+
+msgid "Wi-Fi _security"
+msgstr "_ความปลอดภัยของ Wi-Fi"
+
+msgid "_Network name"
+msgstr "_ชื่อเครือข่าย"
+
+msgid "C_onnection"
+msgstr "_การเชื่อมต่อ"
+
+msgid "Wi-Fi _adapter"
+msgstr "_อะแดปเตอร์ Wi-Fi"

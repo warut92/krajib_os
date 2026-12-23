@@ -1,0 +1,93 @@
+# ข้อความในแฟ้ม .desktop และหน้าต่างขอสิทธิ์: อังกฤษ<TAB>ไทย
+Authentication is required to mount the filesystem	ต้องยืนยันตัวบุคคลเพื่อเมานท์ระบบแฟ้ม
+Authentication is required to mount/unmount the filesystem	ต้องยืนยันตัวบุคคลเพื่อเมานท์หรือเลิกเมานท์ระบบแฟ้ม
+Authentication is required to unmount a filesystem mounted by another user	ต้องยืนยันตัวบุคคลเพื่อเลิกเมานท์ระบบแฟ้มที่ผู้ใช้อื่นเมานท์ไว้
+Authentication is required to take ownership of a filesystem.	ต้องยืนยันตัวบุคคลเพื่อเป็นเจ้าของระบบแฟ้ม
+Authentication is required to unlock an encrypted device	ต้องยืนยันตัวบุคคลเพื่อปลดล็อคอุปกรณ์ที่เข้ารหัสไว้
+Authentication is required to lock an encrypted device unlocked by another user	ต้องยืนยันตัวบุคคลเพื่อล็อคอุปกรณ์เข้ารหัสที่ผู้ใช้อื่นปลดล็อคไว้
+Authentication is required to change the passphrase for an encrypted device	ต้องยืนยันตัวบุคคลเพื่อเปลี่ยนวลีรหัสผ่านของอุปกรณ์ที่เข้ารหัสไว้
+Authentication is required to set up a loop device	ต้องยืนยันตัวบุคคลเพื่อสร้างอุปกรณ์วนรอบ
+Authentication is required to delete a loop device set up by another user	ต้องยืนยันตัวบุคคลเพื่อลบอุปกรณ์วนรอบที่ผู้ใช้อื่นสร้างไว้
+Authentication is required to modify a loop device set up by another user	ต้องยืนยันตัวบุคคลเพื่อแก้ไขอุปกรณ์วนรอบที่ผู้ใช้อื่นสร้างไว้
+Authentication is required to manage swapspace	ต้องยืนยันตัวบุคคลเพื่อจัดการพื้นที่สลับ
+Authentication is required to manage RAID arrays	ต้องยืนยันตัวบุคคลเพื่อจัดการชุดดิสก์ RAID
+Authentication is required to power off a drive	ต้องยืนยันตัวบุคคลเพื่อปิดไฟเลี้ยงไดรฟ์
+Authentication is required to power off a drive plugged into another seat	ต้องยืนยันตัวบุคคลเพื่อปิดไฟเลี้ยงไดรฟ์ที่ต่ออยู่กับที่นั่งอื่น
+Authentication is required to eject media	ต้องยืนยันตัวบุคคลเพื่อดันสื่อออก
+Authentication is required to eject media from a drive plugged into another seat	ต้องยืนยันตัวบุคคลเพื่อดันสื่อออกจากไดรฟ์ที่ต่ออยู่กับที่นั่งอื่น
+Authentication is required to modify a device	ต้องยืนยันตัวบุคคลเพื่อแก้ไขอุปกรณ์
+Authentication is required to modify a device plugged into another seat	ต้องยืนยันตัวบุคคลเพื่อแก้ไขอุปกรณ์ที่ต่ออยู่กับที่นั่งอื่น
+Authentication is required to rescan a device	ต้องยืนยันตัวบุคคลเพื่อสแกนอุปกรณ์ใหม่
+Authentication is required to open a device	ต้องยืนยันตัวบุคคลเพื่อเปิดอุปกรณ์
+Authentication is required to modify system-wide configuration	ต้องยืนยันตัวบุคคลเพื่อแก้ไขค่าตั้งของทั้งระบบ
+Authentication is required to retrieve secrets from system-wide configuration	ต้องยืนยันตัวบุคคลเพื่ออ่านรหัสลับจากค่าตั้งของทั้งระบบ
+Authentication is required to modify drive settings	ต้องยืนยันตัวบุคคลเพื่อแก้ไขค่าตั้งของไดรฟ์
+Authentication is required to update SMART data	ต้องยืนยันตัวบุคคลเพื่อปรับข้อมูล SMART
+Authentication is required to set SMART data from blob	ต้องยืนยันตัวบุคคลเพื่อตั้งข้อมูล SMART จากข้อมูลดิบ
+Authentication is required to run a SMART self-test	ต้องยืนยันตัวบุคคลเพื่อให้ไดรฟ์ทดสอบตัวเองด้วย SMART
+Authentication is required to enable/disable SMART	ต้องยืนยันตัวบุคคลเพื่อเปิดหรือปิด SMART
+Authentication is required to check the power state	ต้องยืนยันตัวบุคคลเพื่อตรวจสอบสถานะพลังงาน
+Authentication is required to put a drive into standby mode	ต้องยืนยันตัวบุคคลเพื่อพักการทำงานของไดรฟ์
+Authentication is required to securely erase a hard disk	ต้องยืนยันตัวบุคคลเพื่อลบข้อมูลในฮาร์ดดิสก์อย่างปลอดภัย
+Authentication is required to run a device self-test	ต้องยืนยันตัวบุคคลเพื่อให้อุปกรณ์ทดสอบตัวเอง
+Authentication is required to perform a sanitize operation	ต้องยืนยันตัวบุคคลเพื่อล้างข้อมูลในอุปกรณ์
+Authentication is required to format a namespace	ต้องยืนยันตัวบุคคลเพื่อฟอร์แมตเนมสเปซ
+Authentication is required to connect to an NVMe over Fabrics controller	ต้องยืนยันตัวบุคคลเพื่อเชื่อมต่อกับตัวควบคุม NVMe over Fabrics
+Authentication is required to disconnect a NVMe over Fabrics controller	ต้องยืนยันตัวบุคคลเพื่อตัดการเชื่อมต่อตัวควบคุม NVMe over Fabrics
+Authentication is required to set NVMe Host NQN or Host ID	ต้องยืนยันตัวบุคคลเพื่อตั้ง NQN หรือรหัสของโฮสต์ NVMe
+Authentication is required to cancel a job	ต้องยืนยันตัวบุคคลเพื่อยกเลิกงาน
+Authentication is required to cancel a job started by another user	ต้องยืนยันตัวบุคคลเพื่อยกเลิกงานที่ผู้ใช้อื่นเริ่มไว้
+Authentication is required to change your own user data	ต้องยืนยันตัวบุคคลเพื่อเปลี่ยนข้อมูลผู้ใช้ของคุณ
+Authentication is required to change your own user password	ต้องยืนยันตัวบุคคลเพื่อเปลี่ยนรหัสผ่านของคุณ
+Authentication is required to change user data	ต้องยืนยันตัวบุคคลเพื่อเปลี่ยนข้อมูลผู้ใช้
+Authentication is required to change the login screen configuration	ต้องยืนยันตัวบุคคลเพื่อเปลี่ยนค่าตั้งหน้าจอเข้าสู่ระบบ
+Authentication is required to set one's own greeter properties.	ต้องยืนยันตัวบุคคลเพื่อตั้งค่าหน้าจอเข้าสู่ระบบของตนเอง
+Authentication is required to get another user's greeter properties.	ต้องยืนยันตัวบุคคลเพื่ออ่านค่าหน้าจอเข้าสู่ระบบของผู้ใช้อื่น
+Authentication is required to set another user's greeter properties.	ต้องยืนยันตัวบุคคลเพื่อตั้งค่าหน้าจอเข้าสู่ระบบของผู้ใช้อื่น
+Authentication is required to run a program as another user	ต้องยืนยันตัวบุคคลเพื่อเรียกโปรแกรมในนามผู้ใช้อื่น
+Authentication is required to modify the laptop display brightness	ต้องยืนยันตัวบุคคลเพื่อปรับความสว่างจอแล็ปท็อป
+Authentication is required to place the system in suspend or hibernate mode	ต้องยืนยันตัวบุคคลเพื่อพักหรือจำศีลเครื่อง
+Authentication is required to shutdown, restart, suspend, or hibernate the system.	ต้องยืนยันตัวบุคคลเพื่อปิดเครื่อง เริ่มเปิดเครื่องใหม่ พักเครื่อง หรือจำศีลเครื่อง
+Authentication is required to run Thunar as root.	ต้องยืนยันตัวบุคคลเพื่อเรียก Thunar ในนามผู้ดูแลระบบ
+Authentication is required to run the installation program	ต้องยืนยันตัวบุคคลเพื่อเรียกโปรแกรมติดตั้ง
+System policy prevents enabling or disabling system networking	นโยบายของระบบไม่อนุญาตให้เปิดหรือปิดระบบเครือข่าย
+System policy prevents reloading NetworkManager	นโยบายของระบบไม่อนุญาตให้โหลด NetworkManager ใหม่
+System policy prevents putting NetworkManager to sleep or waking it up	นโยบายของระบบไม่อนุญาตให้พักหรือปลุก NetworkManager
+System policy prevents enabling or disabling Wi-Fi devices	นโยบายของระบบไม่อนุญาตให้เปิดหรือปิดอุปกรณ์ Wi-Fi
+System policy prevents enabling or disabling mobile broadband devices	นโยบายของระบบไม่อนุญาตให้เปิดหรือปิดอุปกรณ์อินเทอร์เน็ตมือถือ
+System policy prevents enabling or disabling WiMAX mobile broadband devices	นโยบายของระบบไม่อนุญาตให้เปิดหรือปิดอุปกรณ์อินเทอร์เน็ตมือถือ WiMAX
+System policy prevents control of network connections	นโยบายของระบบไม่อนุญาตให้ควบคุมการเชื่อมต่อเครือข่าย
+System policy prevents Wi-Fi scans	นโยบายของระบบไม่อนุญาตให้สแกนหา Wi-Fi
+System policy prevents sharing connections via a protected Wi-Fi network	นโยบายของระบบไม่อนุญาตให้แบ่งปันการเชื่อมต่อผ่านเครือข่าย Wi-Fi ที่มีรหัสผ่าน
+System policy prevents sharing connections via an open Wi-Fi network	นโยบายของระบบไม่อนุญาตให้แบ่งปันการเชื่อมต่อผ่านเครือข่าย Wi-Fi แบบเปิด
+System policy prevents modification of personal network settings	นโยบายของระบบไม่อนุญาตให้แก้ไขค่าตั้งเครือข่ายส่วนตัว
+System policy prevents modification of network settings for all users	นโยบายของระบบไม่อนุญาตให้แก้ไขค่าตั้งเครือข่ายของผู้ใช้ทุกคน
+System policy prevents modification of the persistent system hostname	นโยบายของระบบไม่อนุญาตให้แก้ไขชื่อเครื่องแบบถาวร
+System policy prevents modification of the persistent global DNS configuration	นโยบายของระบบไม่อนุญาตให้แก้ไขค่าตั้ง DNS ส่วนกลางแบบถาวร
+System policy prevents the creation of a checkpoint or its rollback	นโยบายของระบบไม่อนุญาตให้สร้างจุดตรวจหรือย้อนกลับ
+System policy prevents enabling or disabling device statistics	นโยบายของระบบไม่อนุญาตให้เปิดหรือปิดสถิติของอุปกรณ์
+System policy prevents enabling or disabling connectivity checking	นโยบายของระบบไม่อนุญาตให้เปิดหรือปิดการตรวจสอบการเชื่อมต่อ
+Authenticate to manage disks.	ยืนยันตัวบุคคลเพื่อจัดการดิสก์
+Configuring networking requires privileges	ต้องมีสิทธิ์ผู้ดูแลจึงจะตั้งค่าเครือข่ายได้
+Launching DHCP client requires privileges	ต้องมีสิทธิ์ผู้ดูแลจึงจะเรียกไคลเอนต์ DHCP ได้
+Launching PPP daemon requires privileges	ต้องมีสิทธิ์ผู้ดูแลจึงจะเรียกดีมอน PPP ได้
+Setting RfKill State requires privileges	ต้องมีสิทธิ์ผู้ดูแลจึงจะตั้งสถานะ RfKill ได้
+Run Installer	เรียกตัวติดตั้ง
+Bluetooth Adapters	อะแดปเตอร์บลูทูธ
+Set Bluetooth Adapter Properties	ตั้งคุณสมบัติของอะแดปเตอร์บลูทูธ
+Bluetooth Manager	ตัวจัดการบลูทูธ
+Blueman Bluetooth Manager	ตัวจัดการบลูทูธ Blueman
+Blueman Applet	แอปเพล็ต Blueman
+User folders update	ปรับชื่อโฟลเดอร์ของผู้ใช้
+Browse the World Wide Web	ท่องเว็บ
+Web Browser	เว็บเบราว์เซอร์
+Advanced Network Configuration	ตั้งค่าเครือข่ายขั้นสูง
+Thunar Preferences	ปรับแต่ง Thunar
+Text Editor	โปรแกรมแก้ไขข้อความ
+Create, extract and modify archives	สร้าง แตก และแก้ไขแฟ้มจัดเก็บ
+Icon Browser	โปรแกรมดูไอคอน
+Inspect GTK Icon Theme	ดูชุดไอคอนของ GTK
+Science	วิทยาศาสตร์
+Scientific software	โปรแกรมด้านวิทยาศาสตร์
+Whisker Menu	เมนู Whisker
+Show a menu to easily access installed applications	แสดงเมนูเพื่อเรียกใช้โปรแกรมที่ติดตั้งไว้ได้ง่าย

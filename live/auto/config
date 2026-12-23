@@ -1,0 +1,33 @@
+#!/bin/sh
+# ตั้งค่า live-build (รันใน VM โดย builder/make-iso.sh)
+set -e
+. ../krajib.conf
+mkdir -p config/includes.chroot_after_packages/etc
+cp ../krajib.conf config/includes.chroot_after_packages/etc/krajib.conf
+
+lb config noauto \
+  --distribution "$DEBIAN_SUITE" \
+  --architectures amd64 \
+  --archive-areas "main non-free-firmware" \
+  --mirror-bootstrap https://deb.debian.org/debian/ \
+  --mirror-chroot-security https://security.debian.org/debian-security/ \
+  --mirror-binary https://deb.debian.org/debian/ \
+  --mirror-binary-security https://security.debian.org/debian-security/ \
+  --debootstrap-options "--include=ca-certificates" \
+  --apt-recommends false \
+  --apt-indices false \
+  --apt-options "--yes -o Acquire::Retries=10" \
+  --firmware-chroot false \
+  --firmware-binary false \
+  --debian-installer none \
+  --memtest none \
+  --bootloaders "grub-pc grub-efi" \
+  --binary-images iso-hybrid \
+  --chroot-squashfs-compression-type "${KRAJIB_COMP:-xz}" \
+  $([ "${KRAJIB_COMP:-xz}" != zstd ] || echo --chroot-squashfs-compression-level 3) \
+  --image-name "$OS_ID-$OS_VERSION" \
+  --iso-application "$OS_NAME" \
+  --iso-publisher "$OS_NAME" \
+  --iso-volume "KRAJIB_$(echo "$OS_VERSION" | tr . _)" \
+  --bootappend-live "boot=live components quiet username=$OS_ID user-fullname=$OS_ID hostname=$OS_ID locales=th_TH.UTF-8 timezone=Asia/Bangkok keyboard-layouts=us,th keyboard-options=grp:grave_toggle,grp:win_space_toggle" \
+  "$@"

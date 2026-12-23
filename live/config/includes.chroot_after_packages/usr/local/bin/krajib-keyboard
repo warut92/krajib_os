@@ -1,0 +1,33 @@
+#!/bin/sh
+# เลือกแป้นพิมพ์ไทยของทั้งเครื่อง
+#   krajib-keyboard                                  เปิดหน้าต่างให้เลือก
+#   krajib-keyboard kedmanee|manoonchai              เปลี่ยนและใช้ทันที
+#   krajib-keyboard --system kedmanee|manoonchai     แก้ไฟล์ของระบบ (ต้องเป็น root)
+set -e
+conf=/etc/default/keyboard
+variant() {
+    case "$1" in kedmanee) echo , ;; manoonchai) echo ,mnc ;; *) echo "ไม่รู้จักแป้น: $1" >&2; return 1 ;; esac
+}
+if [ "${1:-}" = --system ]; then
+    v=$(variant "${2:-}")
+    sed -i "s/^XKBLAYOUT=.*/XKBLAYOUT=\"us,th\"/; s/^XKBVARIANT=.*/XKBVARIANT=\"$v\"/" $conf
+    # ให้คีย์บอร์ดที่เสียบใหม่และหน้าล็อกอินใช้แป้นเดียวกัน
+    [ ! -S /run/udev/control ] || udevadm trigger --subsystem-match=input --action=change || true
+    exit 0
+fi
+choice=${1:-}
+if [ -z "$choice" ]; then
+    . $conf
+    k=TRUE; m=FALSE; [ "$XKBVARIANT" != ,mnc ] || { k=FALSE; m=TRUE; }
+    choice=$(yad --title="แป้นพิมพ์ไทย" --window-icon=krajib --width=440 --height=220 --center \
+        --text="เลือกแป้นพิมพ์ไทย\nสลับไทย/อังกฤษด้วยปุ่ม ~ หรือ Win+Space" \
+        --list --radiolist --no-headers --print-column=2 --hide-column=2 --separator= \
+        --column=x:RD --column=id --column=name \
+        $k kedmanee "เกษมณี (แป้นมาตรฐาน)" $m manoonchai "มนูญชัย (แป้นสมัยใหม่)" \
+        --button="ยกเลิก:1" --button="ตกลง:0") || exit 0
+fi
+v=$(variant "$choice")
+pkexec /usr/local/bin/krajib-keyboard --system "$choice"
+. $conf
+sleep 1   # รอ X รับค่าจาก udev ก่อนตั้งค่าของ session
+setxkbmap -layout us,th -variant "$v" -option "" -option "$XKBOPTIONS"

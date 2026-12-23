@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>Krajib OS นกกระจิบ</title>
+<meta name="claude:search" content="หน้าแนะนำ Krajib OS (นกกระจิบ) ระบบปฏิบัติการลินุกซ์ขนาดเล็กที่ใช้ภาษาไทยเป็นหลัก ดูที่มาของชื่อ จุดเด่น เทียบผังแป้นเกษมณีกับมนูญชัย ภาพหน้าจอตัวติดตั้ง รายชื่อโปรแกรมที่มีมาให้ และวิธีลองใช้ มีภาษาไทย อังกฤษ ญี่ปุ่น และเอสเปรันโต (Thai, English, Japanese, Esperanto) พื้นเขียวเข้มพร้อมภาพนกบนกิ่งไม้ Product landing page for a Thai Linux distro.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@400;600&family=Mitr:wght@400;500&family=Noto+Sans+JP:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d2123);--ink:light-dark(#17302c,#e6efe6);--soft:light-dark(#4b625d,#a9beb5);--key:light-dark(#fff,#173537);--line:light-dark(#b9c8bf,#35575a);--tint:light-dark(#e9f1e4,#12292b);--hot:light-dark(#b04d1e,#f0935f);--deep:#1f4a43}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "IBM Plex Sans Thai Looped","Noto Sans JP",Lomaputta,Loma,"Noto Sans Thai",sans-serif;overflow-x:clip}
+h1,h2,h3,nav b,.big{font-family:Mitr,"IBM Plex Sans Thai Looped","Noto Sans JP",sans-serif;font-weight:500;line-height:1.25;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,54px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:21px}
+h1 span,h2 span,.nb{white-space:nowrap}
+p{margin:.6em 0 0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%;height:auto}
+.band{padding:clamp(48px,7vw,92px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.top{background:var(--deep);color:#fff;overflow:hidden;padding-block:20px 0}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px}
+nav b{display:flex;align-items:center;gap:10px;font-size:20px;margin-right:auto}nav img{width:36px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+#lang{min-height:44px;padding:0 10px;border:1px solid #ffffff80;border-radius:8px;background:#1f4a43;color:#fff;font:16px "IBM Plex Sans Thai Looped","Noto Sans JP",sans-serif}:lang(ja) :is(h1,h2,h3,p,li,dd,.nums div,footer div){word-break:auto-phrase}:lang(ja) :is(h1,h2,h3,.big){font-weight:600}.hero>div{padding:24px 0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:20px}
+.hero p{color:#dbe8dd;font-size:19px}
+.scene{display:block;width:100%;overflow:visible}
+.go{display:inline-flex;align-items:center;min-height:50px;margin-top:26px;padding:0 26px;border-radius:25px;background:#c04f1c;color:#fff;font-weight:600;text-decoration:none}.go:hover{background:#a84215}
+:focus-visible{outline:3px solid #f0935f;outline-offset:3px}
+.nums{background:#c04f1c;color:#fff;padding-block:26px}
+.nums .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.big{display:block;font-size:clamp(26px,3.4vw,38px)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.thai{margin-top:34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 40px}
+.thai p,.shots p,small{color:var(--soft)}
+.tint{background:var(--tint)}
+.apps ul{list-style:none;margin:12px 0 0;padding:0}@media(min-width:1000px){.apps{grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 32px}}
+.apps li{padding:9px 0;border-top:1px solid var(--line);color:var(--soft)}.apps li b{display:block;color:var(--ink)}.more{margin-top:30px}
+.pick{display:flex;gap:10px;margin:24px 0 18px}
+.pick button{min-height:46px;padding:0 24px;border:2px solid var(--line);border-radius:23px;background:none;color:inherit;font:600 17px "IBM Plex Sans Thai Looped",sans-serif;cursor:pointer}
+.pick [aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.kb{display:grid;gap:.7cqw;container-type:inline-size;max-width:980px}
+.kb div{display:flex;gap:.7cqw}.kb div:nth-child(2){margin-left:3.4cqw}.kb div:nth-child(3){margin-left:5cqw}.kb div:nth-child(4){margin-left:8.4cqw}
+.kb span{position:relative;width:7.2cqw;height:7.6cqw;border:1px solid var(--line);border-radius:1cqw;background:var(--key);font-size:clamp(13px,3.1cqw,28px);line-height:1}
+.kb b{position:absolute;left:14%;bottom:14%;font-weight:600}.kb i{position:absolute;right:12%;top:10%;font-style:normal;font-size:.68em;color:var(--hot)}
+kbd{font:600 .92em "IBM Plex Sans Thai Looped",sans-serif;padding:1px 9px;border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;background:var(--key);white-space:nowrap}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 32px;margin-top:34px}
+figure{margin:0}.shots img,.two img{border-radius:10px;box-shadow:0 12px 34px #0a1f1c40}figcaption{margin-top:14px}
+.try{background:var(--deep);color:#fff}.try p,.try li{color:#dbe8dd}
+ol{margin:22px 0 0;padding-left:1.4em}li{padding:5px 0 5px 6px}li b,.try strong{color:#fff}
+.box{background:#173a35;border-radius:14px;padding:26px 28px}
+code{font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px;margin:14px 0 0}dt{color:#a9c4b6}dd{margin:0}
+.not{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 48px;margin:26px 0 0;padding-left:1.2em}
+footer{padding:30px max(5vw,16px);font-size:15px;color:var(--soft)}
+@media(max-width:760px){.hero,.two,.thai,.shots,.not{grid-template-columns:minmax(0,1fr)}.nums .in{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-top:18px}.kb span{height:9.6cqw}.kb b{left:8%;bottom:8%}.kb i{font-size:10px;right:6%;top:6%}}
+@media(max-width:480px){.kb i{display:none}.kb b{left:0;right:0;bottom:28%;text-align:center}nav a{font-size:15px}nav{column-gap:16px}nav b{flex-basis:100%}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="in">
+<nav aria-label="เมนูหลัก" data-a="menu"><b><img src="img/logo.png" alt="" width="36" height="36">Krajib OS</b><a href="#thai" data-t="nThai">ภาษาไทย</a><a href="#desk" data-t="nDesk">หน้าตา</a><a href="#keys" data-t="nKeys">แป้นพิมพ์</a><a href="#install" data-t="nInst">การติดตั้ง</a><a href="#apps" data-t="nApps">โปรแกรม</a><a href="#try" data-t="nTry">ลองใช้</a><select id="lang" aria-label="ภาษา / Language"><option value="th" lang="th">ไทย</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="eo" lang="eo">Esperanto</option></select></nav>
+<div class="hero"><div><h1 data-t="h1">นกกระจิบ <span>ระบบปฏิบัติการ</span>ที่พูดไทยตั้งแต่เปิดเครื่อง</h1><p data-t="lead">Krajib OS เป็นลินุกซ์ขนาดเล็กสำหรับพีซีและโน้ตบุ๊ก ลองจาก USB ได้ก่อน ถ้าชอบค่อยติดตั้ง</p><a class="go" href="#try" data-t="go">ดูวิธีลองใช้</a></div>
+<svg class="scene" viewBox="0 0 1000 760" role="img" aria-label="นกกระจิบหัวสีส้มแดงเกาะบนกิ่งไม้" data-a="bird"><circle cx="560" cy="330" r="300" fill="#2b6257"/><path d="M-20 660C330 600 700 640 1400 500" stroke="#6b4a33" stroke-width="20" fill="none" stroke-linecap="round"/><path transform="translate(130 636) rotate(-62) scale(1)" d="M0 0C40-60 150-70 230 0 150 50 50 50 0 0ZM0 0H225" fill="#3f7a55" stroke="#fff" stroke-opacity=".12" stroke-width="3"/><path transform="translate(250 622) rotate(38) scale(0.8)" d="M0 0C40-60 150-70 230 0 150 50 50 50 0 0ZM0 0H225" fill="#2f6448" stroke="#fff" stroke-opacity=".12" stroke-width="3"/><path transform="translate(800 606) rotate(-42) scale(1.05)" d="M0 0C40-60 150-70 230 0 150 50 50 50 0 0ZM0 0H225" fill="#3f7a55" stroke="#fff" stroke-opacity=".12" stroke-width="3"/><path transform="translate(880 594) rotate(32) scale(0.9)" d="M0 0C40-60 150-70 230 0 150 50 50 50 0 0ZM0 0H225" fill="#2f6448" stroke="#fff" stroke-opacity=".12" stroke-width="3"/><path transform="translate(0 656) rotate(172) scale(0.6)" d="M0 0C40-60 150-70 230 0 150 50 50 50 0 0ZM0 0H225" fill="#4d8c5e" stroke="#fff" stroke-opacity=".12" stroke-width="3"/><g transform="translate(310 166) scale(2)"><g stroke-linecap="round" stroke-linejoin="round">
+<path d="M118 118 L40 28 L58 22 L146 96 Z" fill="#5d7a3a"/><path d="M58 22 L74 20 L156 92 L140 100 Z" fill="#7c9a4b"/>
+<path d="M168 186 l-8 34 m-12 4 l12 -4 l14 5 M200 188 l2 33 m-13 4 l13 -4 l13 5" stroke="#b9773f" stroke-width="6" fill="none"/>
+<ellipse cx="178" cy="134" rx="72" ry="60" fill="#f4efdf"/>
+<path d="M106 128 C104 74 160 54 206 78 C222 92 214 128 176 146 C146 160 112 160 106 128 Z" fill="#8aa653"/>
+<path d="M112 122 C132 108 172 110 184 126 C168 152 126 156 112 122 Z" fill="#5d7a3a"/>
+<circle cx="222" cy="86" r="42" fill="#f4efdf"/><path d="M181 80 C184 36 246 30 262 74 C240 66 214 82 181 92 Z" fill="#c8602d"/>
+<path d="M260 80 L312 88 L261 97 Z" fill="#4a3b32"/><circle cx="236" cy="84" r="8" fill="#22262a"/><circle cx="239" cy="81" r="2.6" fill="#fff"/></g></g></svg></div></div></header>
+<section class="band nums" aria-label="ตัวเลขสำคัญ" data-a="numsL"><div class="in">
+<div data-t="n1"><span class="big">ราว 1 GB</span>ขนาดไฟล์ติดตั้ง</div><div data-t="n2"><span class="big">ราว 520 MB</span>RAM ที่ใช้หลังเข้า<span class="nb">เดสก์ท็อป</span></div><div data-t="n3"><span class="big">ราว 3 GB</span>พื้นที่ดิสก์หลังติดตั้ง</div><div data-t="n4"><span class="big">ราว 5 นาที</span>เวลาคัดลอกและติดตั้ง</div></div></section>
+<main>
+<section class="band tint" id="name"><div class="in"><h2 data-t="h2Name">ทำไมถึงชื่อ “กระจิบ”</h2><p data-t="nameP">นกกระจิบเป็นนกตัวเล็กที่คนไทยคุ้นเคย พบได้ตามสวนและพุ่มไม้ใกล้บ้าน ชื่อนี้จึงบอกได้ทั้งความเป็นไทยและแบบของระบบที่เราอยากทำ</p>
+<div class="thai">
+<div><h3 data-t="w1">ตัวเล็ก</h3><p data-t="w1p">ระบบก็เล็กเหมือนกัน ไฟล์ติดตั้งราว 1 GB และใส่มาเฉพาะโปรแกรมที่ใช้บ่อย</p></div>
+<div><h3 data-t="w2">คล่องแคล่ว</h3><p data-t="w2p">นกกระจิบกระโดดไปมาอย่างว่องไว ระบบก็ตั้งใจให้เบา ใช้ RAM น้อย และไม่มีขั้นตอนเกินจำเป็น</p></div>
+<div><h3 data-t="w3">เย็บรังเอง</h3><p data-t="w3p">นกกระจิบหลายชนิดเย็บใบไม้เข้าด้วยกันเพื่อทำรัง ใบไม้และกิ่งไม้ในภาพของเราก็มาจากบ้านของนกตัวนี้</p></div>
+</div></div></section>
+<section class="band" id="thai"><div class="in"><h2 data-t="h2Thai">ไม่ต้องตั้งค่าภาษาไทยเอง</h2><p data-t="note" hidden></p>
+<div class="thai">
+<div><h3 data-t="t1">เมนูและโปรแกรม</h3><p data-t="t1p">เดสก์ท็อป Xfce, Firefox, VLC, ตัวติดตั้ง และหน้าล็อกอินเป็นภาษาไทย เราแปลส่วนที่ขาดเพิ่มให้แล้ว แต่บางจุดยังมีภาษาอังกฤษปนอยู่บ้าง</p></div>
+<div><h3 data-t="t2">อ่านและตัดคำ</h3><p data-t="t2p">ใช้ฟอนต์ Lomaputta ทั้งระบบ และตัดบรรทัดตามคำไทย ไม่ตัดกลางคำ</p></div>
+<div><h3 data-t="t3">วันที่แบบไทย</h3><p data-t="t3p">นาฬิกาแสดงวัน เดือน และปี พ.ศ. ตั้งเขตเวลากรุงเทพฯ ไว้แล้ว</p></div>
+</div></div></section>
+<section class="band tint" id="desk"><div class="in"><h2 data-t="h2Desk">ธีมมืด สบายตา ใช้ได้ทันที</h2><p data-t="deskP">แถบงานอยู่ด้านบน ไอคอนเป็นชุด Papirus และบนเดสก์ท็อปมีบ้าน ถังขยะ Mousepad และเขียนครับวางไว้ให้แล้ว</p>
+<div class="shots">
+<figure><img src="img/desktop.png" width="1024" height="768" alt="เดสก์ท็อป Krajib OS ธีมมืด แถบงานด้านบน และไอคอนบ้าน ถังขยะ เขียนครับ Mousepad" data-a="p1a"><figcaption><h3 data-t="p1">เดสก์ท็อปพร้อมใช้</h3></figcaption></figure>
+<figure><img src="img/office.png" width="1024" height="768" alt="เมนูหลักหมวดสำนักงาน แสดงแอปในชุดครับออฟฟิศ" data-a="p2a"><figcaption><h3 data-t="p2">ครับออฟฟิศในหมวดสำนักงาน</h3></figcaption></figure>
+</div></div></section>
+<section class="band" id="keys"><div class="in"><h2 data-t="h2Keys">เลือกได้ทั้ง<span>เกษมณี</span>และ<span>มนูญชัย</span></h2><p data-t="keysP">สลับไทย/อังกฤษด้วยปุ่ม <kbd>~</kbd> หรือ <kbd>Win</kbd> + <kbd>Space</kbd> แถบด้านบนมีธงชาติบอกว่ากำลังพิมพ์ภาษาไหน เลือกแป้นได้ตอนติดตั้ง และเปลี่ยนทีหลังได้จากเมนู “แป้นพิมพ์ไทย”</p>
+<div class="pick"><button id="k" aria-pressed="false" data-t="k">เกษมณี</button><button id="m" aria-pressed="true" data-t="m">มนูญชัย</button></div>
+<div class="kb" id="kb" lang="th" role="img" aria-label="ผังแป้นพิมพ์"></div><p id="about" aria-live="polite">แป้นสมัยใหม่ที่ออกแบบให้พิมพ์สบายขึ้น ตำแหน่งไม่ตรงกับตัวอักษรที่พิมพ์บนปุ่ม</p></div></section>
+<section class="band tint" id="install"><div class="in"><h2 data-t="h2Inst">ติดตั้งเป็นภาษาไทย โดยไม่ต้องต่อเน็ต</h2><p data-t="instP">ตอบคำถามไม่กี่หน้า แล้วระบบจะเตรียมส่วนที่เหลือให้ ภาพหน้าจอบนเว็บนี้ถ่ายจากรุ่น 0.4 ระหว่างพัฒนา</p>
+<div class="shots">
+<figure><img src="img/welcome.png" width="1024" height="768" alt="หน้าต้อนรับของตัวติดตั้ง Krajib OS 0.4 เป็นภาษาไทย" data-a="s1a"><figcaption><h3 data-t="s1">เปิดตัวติดตั้งจากเดสก์ท็อป</h3></figcaption></figure>
+<figure><img src="img/keyboard.png" width="1024" height="768" alt="หน้าเลือกแป้นพิมพ์ไทย แสดงผังมนูญชัย" data-a="s2a"><figcaption><h3 data-t="s2">เลือกแป้น โดยดูผังก่อนได้</h3></figcaption></figure>
+<figure><img src="img/disk.png" width="1024" height="768" alt="หน้าเลือกดิสก์ แสดงพื้นที่ก่อนและหลังติดตั้ง" data-a="s3a"><figcaption><h3 data-t="s3">เห็นดิสก์ก่อนและหลังติดตั้ง</h3></figcaption></figure>
+<figure><img src="img/login.png" width="1024" height="768" alt="หน้าล็อกอินภาษาไทย พื้นหลังเป็นนกกระจิบ" data-a="s4a"><figcaption><h3 data-t="s4">เปิดเครื่องใหม่แล้วเข้าใช้ได้เลย</h3></figcaption></figure>
+</div></div></section>
+<section class="band" id="apps"><div class="in"><h2 data-t="h2Apps">โปรแกรมที่มีมาให้</h2><p data-t="appsP">เลือกมาเฉพาะที่ใช้บ่อย เพื่อให้ระบบเล็กและเปิดใช้ได้ทันที</p>
+<div class="thai apps">
+<div><h3 data-t="g1">ใช้งานประจำวัน</h3><ul><li><b>Firefox ESR</b><span data-t="a1">ท่องเว็บ เมนูภาษาไทย</span></li><li><b>Thunar</b><span data-t="a2">จัดการไฟล์และ USB</span></li><li><b>Mousepad</b><span data-t="a3">จดและแก้ไขข้อความ</span></li><li><b>Atril</b><span data-t="a4">อ่าน PDF</span></li><li><b>Ristretto</b><span data-t="a5">ดูรูปภาพ</span></li><li><b>VLC</b><span data-t="a7">เล่นเพลงและวิดีโอ</span></li><li><b>Xarchiver</b><span data-t="a6">เปิดและแตกไฟล์ ZIP</span></li></ul></div>
+<div><h3 data-t="g4">งานเอกสารบนเว็บ (ต้องต่อเน็ต)</h3><ul><li><b><a href="https://kruboffice.app/" lang="th">ครับออฟฟิศ</a></b><span data-t="e1">ชุดโปรแกรมสำนักงานภาษาไทย</span></li><li><b><a href="https://khiankrub.app/" lang="th">เขียนครับ</a></b><span data-t="e2">พิมพ์เอกสาร</span></li><li><b><a href="https://khitkrub.app/" lang="th">คิดครับ</a></b><span data-t="e3">ตารางคำนวณ</span></li><li><b><a href="https://phutkrub.app/" lang="th">พูดครับ</a></b><span data-t="e4">งานนำเสนอ</span></li><li><b><a href="https://beta.kaekrub.pages.dev/" lang="th">แก้ครับ</a></b><span data-t="e5">แก้ไข PDF (รุ่นทดสอบ)</span></li></ul></div>
+<div><h3 data-t="g2">เครื่องมือ</h3><ul><li><b>Xfce Terminal</b><span data-t="b1">พิมพ์คำสั่ง</span></li><li><b>Xfce Screenshooter</b><span data-t="b2">จับภาพหน้าจอ</span></li><li><b>Whisker Menu</b><span data-t="b3">เมนูหลัก ค้นหาโปรแกรมได้</span></li><li><b>แป้นพิมพ์ไทย</b><span data-t="b4">สลับเกษมณีกับมนูญชัย</span></li></ul></div>
+<div><h3 data-t="g3">ตั้งค่าเครื่อง</h3><ul><li><b data-t="c0">ตัวจัดการตั้งค่า Xfce</b><span data-t="c1">หน้าจอ เมาส์ และหน้าตา</span></li><li><b>NetworkManager</b><span data-t="c2">Wi-Fi และสาย LAN</span></li><li><b>Blueman</b><span data-t="c3">บลูทูธ</span></li><li><b>PulseAudio Volume Control</b><span data-t="c4">เสียงและไมโครโฟน</span></li><li><b>Xfce Power Manager</b><span data-t="c5">แบตเตอรี่และการพักเครื่อง</span></li></ul></div>
+</div>
+<p class="more" data-t="more"><b>ยังไม่มีมาให้:</b> โปรแกรมสำนักงานที่ใช้ได้โดยไม่ต่อเน็ต เครื่องคิดเลข และร้านค้าแอป เมื่อต่อเน็ตแล้ว ติดตั้งเพิ่มจากคลังของ Debian ได้ทางเทอร์มินัล เช่น LibreOffice ภาษาไทย</p>
+<p><code>sudo apt update &amp;&amp; sudo apt install libreoffice libreoffice-l10n-th</code></p></div></section>
+<section class="band try" id="try"><div class="in two"><div><h2 data-t="h2Try">ลองจาก USB ก่อนติดตั้ง</h2>
+<ol><li data-t="l1"><b>เตรียม USB</b> ขนาด 2 GB ขึ้นไป ข้อมูลเดิมใน USB จะหายทั้งหมด</li><li data-t="l2"><b>เขียนไฟล์ ISO ลง USB</b> ด้วย balenaEtcher หรือโหมด DD ของ Rufus</li><li data-t="l3"><b>เปิดเครื่องจาก USB</b> แล้วลอง Wi-Fi เสียง และการพิมพ์</li><li data-t="l4"><b>สำรองข้อมูล</b> แล้วเปิด “ติดตั้ง Krajib OS” บนเดสก์ท็อป</li></ol></div>
+<div class="box"><h3 data-t="file">ไฟล์รุ่น 0.4</h3><dl><dt data-t="d1">ชื่อไฟล์</dt><dd><code>krajib-0.4-amd64.iso</code></dd><dt data-t="d2">เครื่อง</dt><dd data-t="d2v">พีซี 64 บิต (Intel หรือ AMD)</dd><dt>RAM</dt><dd data-t="d3v">อย่างน้อย 1 GB</dd><dt data-t="d4">ดิสก์</dt><dd data-t="d4v">อย่างน้อย 8 GB</dd><dt>SHA-256</dt><dd data-t="shaV">ดูในไฟล์ .sha256 ที่มากับ ISO</dd></dl></div></div></section>
+<section class="band tint"><div class="in"><h2 data-t="h2Exp">รุ่น 0.4 ยังเป็นรุ่นทดลอง</h2><p data-t="expP">รุ่น 0.2 ผ่านการทดสอบติดตั้งทั้งแบบ BIOS และ UEFI ในเครื่องจำลอง ส่วนรุ่น 0.4 ยังไม่ได้ทดสอบการติดตั้ง ไม่ควรใช้กับเครื่องที่มีข้อมูลสำคัญ</p>
+<ul class="not"><li data-t="x1">ยังไม่ได้ทดสอบบนเครื่องจริง รวมถึง Wi-Fi เสียง และ Secure Boot</li><li data-t="x2">ยังไม่ได้ทดสอบการติดตั้งคู่กับ Windows</li><li data-t="x3">ตัวติดตั้งยังแบ่งพาร์ทิชันเองไม่ได้</li><li data-t="x4">ยังเข้ารหัสดิสก์ตอนติดตั้งไม่ได้</li></ul></div></section>
+</main>
+<footer><div class="in" data-t="foot">Krajib OS สร้างจาก Debian 13 และ Xfce แต่ไม่ใช่โครงการทางการของ Debian ผังมนูญชัยมาจากโครงการ Manoonchai ผ่าน xkeyboard-config<br>ตัวเลข RAM และเวลาวัดจากรุ่น 0.2 ในเครื่องจำลองที่มี RAM 1.8 GB ส่วนขนาดไฟล์และพื้นที่ดิสก์ของรุ่น 0.4 เป็นค่าประมาณ</div></footer>
+<script src="lang.js"></script>
+<script>
+{
+const keys={"k":[[["ๅ","+"],["/","๑"],["-","๒"],["ภ","๓"],["ถ","๔"],["◌ุ","◌ู"],["◌ึ","฿"],["ค","๕"],["ต","๖"],["จ","๗"],["ข","๘"],["ช","๙"]],[["ๆ","๐"],["ไ","\""],["ำ","ฎ"],["พ","ฑ"],["ะ","ธ"],["◌ั","◌ํ"],["◌ี","◌๊"],["ร","ณ"],["น","ฯ"],["ย","ญ"],["บ","ฐ"],["ล",","]],[["ฟ","ฤ"],["ห","ฆ"],["ก","ฏ"],["ด","โ"],["เ","ฌ"],["◌้","◌็"],["◌่","◌๋"],["า","ษ"],["ส","ศ"],["ว","ซ"],["ง","."]],[["ผ","("],["ป",")"],["แ","ฉ"],["อ","ฮ"],["◌ิ","◌ฺ"],["◌ื","◌์"],["ท","?"],["ม","ฒ"],["ใ","ฬ"],["ฝ","ฦ"]]],"m":[[["1","!"],["2","@"],["3","#"],["4","$"],["5","%"],["6","^"],["7","&"],["8","*"],["9","("],["0",")"],["-","_"],["=","+"]],[["ใ","ฒ"],["ต","ฏ"],["ห","ซ"],["ล","ญ"],["ส","ฟ"],["ป","ฉ"],["◌ั","◌ึ"],["ก","ธ"],["◌ิ","ฐ"],["บ","ฎ"],["◌็","ฆ"],["ฬ","ฑ"]],[["ง","ษ"],["เ","ถ"],["ร","แ"],["น","ช"],["ม","พ"],["อ","ผ"],["า","ำ"],["◌่","ข"],["◌้","โ"],["ว","ภ"],["◌ื","\""]],[["◌ุ","ฤ"],["ไ","ฝ"],["ท","ๆ"],["ย","ณ"],["จ","◌๊"],["ค","◌๋"],["◌ี","◌์"],["ด","ศ"],["ะ","ฮ"],["◌ู","?"]]]};
+const el=i=>document.getElementById(i),esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),all=q=>[...document.querySelectorAll(q)];
+const attr=e=>e.hasAttribute('alt')?'alt':'aria-label';
+const text={th:{title:document.title,chart:'ผังแป้น',kAbout:'แป้นมาตรฐานที่พิมพ์อยู่บนคีย์บอร์ดทั่วไป ถ้าไม่แน่ใจให้เลือกแป้นนี้',mAbout:'แป้นสมัยใหม่ที่ออกแบบให้พิมพ์สบายขึ้น ตำแหน่งไม่ตรงกับตัวอักษรที่พิมพ์บนปุ่ม'},...LANG};
+for(const e of all('[data-t]'))text.th[e.dataset.t]=e.innerHTML;
+for(const e of all('[data-a]'))text.th[e.dataset.a]=e.getAttribute(attr(e));
+let now='th',board='m';
+const show=v=>{board=v;el('kb').innerHTML=keys[v].map(r=>'<div>'+r.map(([a,b])=>`<span><b>${esc(a)}</b><i>${esc(b)}</i></span>`).join('')+'</div>').join('');
+el('kb').setAttribute('aria-label',text[now].chart+el(v).textContent);el('about').textContent=text[now][v+'About'];for(const x of 'km')el(x).setAttribute('aria-pressed',x===v)};
+for(const x of 'km')el(x).addEventListener('click',()=>show(x));
+const speak=l=>{now=l;const d=text[l];document.documentElement.lang=l;document.title=d.title;el('lang').value=l;
+for(const e of all('[data-t]')){e.innerHTML=d[e.dataset.t];e.hidden=!d[e.dataset.t]}
+for(const e of all('[data-a]'))e.setAttribute(attr(e),d[e.dataset.a]);show(board)};
+// ลำดับ: ลิงก์ เช่น #en, ภาษาที่เคยเลือก, ภาษาของเบราว์เซอร์ (มีภาษาไทยอยู่ในรายการก็ใช้ไทย), อังกฤษ
+const known=l=>Object.hasOwn(text,l),hash=()=>location.hash.slice(1);
+const saved=()=>{try{return localStorage.getItem('lang')||''}catch{return ''}};
+const wants=navigator.languages.map(l=>l.slice(0,2).toLowerCase());
+speak([hash(),saved(),wants.includes('th')?'th':'',...wants].find(known)||'en');
+el('lang').addEventListener('change',e=>{const l=e.target.value;speak(l);try{localStorage.setItem('lang',l)}catch{}history.replaceState(null,'','#'+l)});
+addEventListener('hashchange',()=>{if(known(hash()))speak(hash())});
+}
+</script>
+</body>
+</html>

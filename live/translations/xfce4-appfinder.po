@@ -1,0 +1,39 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-appfinder\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Application has no command"
+msgstr "โปรแกรมไม่มีคำสั่ง"
+
+msgid "Confirm"
+msgstr "ยืนยัน"
+
+msgid "Toggle window visibility of background service"
+msgstr "เปิดหรือซ่อนหน้าต่างของบริการเบื้องหลัง"
+
+msgid "Close window when _focus is lost"
+msgstr "ปิดหน้าต่างเมื่อเสียโ_ฟกัส"
+
+msgid "When the focus is lost to another window, appfinder should be closed."
+msgstr "ปิดโปรแกรมค้นหาเมื่อโฟกัสย้ายไปหน้าต่างอื่น"
+
+msgid "Single-click selects and launches items"
+msgstr "คลิกครั้งเดียวเพื่อเลือกและเปิดรายการ"
+
+msgid "Items are selected and launched with only a single-click."
+msgstr "เลือกและเปิดรายการด้วยการคลิกครั้งเดียว"
+
+msgid "Hide window decorations"
+msgstr "ซ่อนกรอบหน้าต่าง"
+
+msgid "Hide window decorations such as title bar and borders."
+msgstr "ซ่อนกรอบหน้าต่าง เช่น แถบชื่อและขอบ"
+
+msgid "Show generic application _names"
+msgstr "แสดง_ชื่อทั่วไปของโปรแกรม"

@@ -1,0 +1,67 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libxfce4windowing\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "The provided window does not have a _NET_WM_ICON or WMHints icon"
+msgstr "หน้าต่างที่ให้มาไม่มีไอคอน _NET_WM_ICON หรือ WMHints"
+
+msgid "Failed to find or load an icon for the window"
+msgstr "หาหรือโหลดไอคอนของหน้าต่างไม่สำเร็จ"
+
+msgid "Workspace 0"
+msgstr "พื้นที่ทำงาน 0"
+
+msgid "_Move"
+msgstr "_ย้าย"
+
+msgid "_Resize"
+msgstr "_ปรับขนาด"
+
+msgid "Always on _Top"
+msgstr "อยู่_บนสุด"
+
+msgid "_Always on Visible Workspace"
+msgstr "แสดงในทุก_พื้นที่ทำงาน"
+
+msgid "_Only on This Workspace"
+msgstr "แสดงเ_ฉพาะพื้นที่ทำงานนี้"
+
+msgid "Move to Workspace _Left"
+msgstr "ย้ายไปพื้นที่ทำงานทาง_ซ้าย"
+
+msgid "Move to Workspace R_ight"
+msgstr "ย้ายไปพื้นที่ทำงานทาง_ขวา"
+
+msgid "Move to Workspace _Up"
+msgstr "ย้ายไปพื้นที่ทำงานข้าง_บน"
+
+msgid "Move to Workspace _Down"
+msgstr "ย้ายไปพื้นที่ทำงานข้าง_ล่าง"
+
+msgid "Move to Another _Workspace"
+msgstr "ย้ายไปพื้นที่ทำงานอื่_น"
+
+msgid "_Close"
+msgstr "ปิ_ด"
+
+#, c-format
+msgid "Workspace %d"
+msgstr "พื้นที่ทำงาน %d"
+
+msgid "Mi_nimize"
+msgstr "ย่_อเก็บ"
+
+msgid "Unmi_nimize"
+msgstr "เลิก_ย่อเก็บ"
+
+msgid "Ma_ximize"
+msgstr "ขย_ายแผ่"
+
+msgid "Unma_ximize"
+msgstr "เลิกขย_ายแผ่"

@@ -1,0 +1,217 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfdesktop\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Activate _Primary Menu"
+msgstr "เปิดเมนู_หลัก"
+
+msgid "Activate _Secondary Menu"
+msgstr "เปิดเมนู_รอง"
+
+msgid "Cycle Next Background"
+msgstr "เปลี่ยนเป็นภาพพื้นหลังถัดไป"
+
+msgid "_Activate Icon"
+msgstr "เ_ปิดไอคอน"
+
+msgid "_Toggle Cursor Icon"
+msgstr "_สลับการเลือกไอคอนที่เคอร์เซอร์"
+
+msgid "Select _All"
+msgstr "เลือกทั้ง_หมด"
+
+msgid "U_nselect All"
+msgstr "ไ_ม่เลือกทั้งหมด"
+
+msgid "A_rrange Icons"
+msgstr "_จัดเรียงไอคอน"
+
+msgid "Un_minimize Window"
+msgstr "เลิก_ย่อเก็บหน้าต่าง"
+
+msgid "Create _Folder"
+msgstr "สร้างโ_ฟลเดอร์"
+
+msgid "Ope_n With Other Application"
+msgstr "เปิดด้วยโปรแกรม_อื่น"
+
+msgid "Open _Filesystem"
+msgstr "เปิด_ระบบแฟ้ม"
+
+msgid "Open _Home"
+msgstr "เปิด_บ้าน"
+
+msgid "Open _Trash"
+msgstr "เปิด_ถังขยะ"
+
+msgid "Paste _Into Folder"
+msgstr "แปะ_ลงในโฟลเดอร์"
+
+msgid "desktop;background;wallpaper;settings;xfce;"
+msgstr ""
+"desktop;background;wallpaper;settings;xfce;พื้นโต๊ะ;ภาพพื้นหลัง;วอลเปเปอร์;ตั้งค่า;"
+
+#, c-format
+msgid "Unable to load images from folder \"%s\""
+msgstr "โหลดรูปภาพจากโฟลเดอร์ \"%s\" ไม่ได้"
+
+msgid "Removable Disks and Drives"
+msgstr "ดิสก์และไดรฟ์ที่ถอดได้"
+
+msgid "Fixed Disks and Drives"
+msgstr "ดิสก์และไดรฟ์ในเครื่อง"
+
+msgid "Window Icons"
+msgstr "ไอคอนหน้าต่าง"
+
+msgid "File Icons"
+msgstr "ไอคอนแฟ้ม"
+
+msgid "List windows on a_ll workspaces"
+msgstr "แสดงหน้าต่างของพื้นที่ทำงาน_ทั้งหมด"
+
+msgid "Show a section listing all _urgent windows on other workspaces"
+msgstr "แสดงส่วนที่รวมหน้าต่าง_ด่วนในพื้นที่ทำงานอื่น"
+
+msgid "Fo_nt size:"
+msgstr "_ขนาดตัวอักษร:"
+
+msgid "Show icon toolt_ips. Size:"
+msgstr "แสดงคำ_อธิบายไอคอน ขนาด:"
+
+msgid "Font co_lor:"
+msgstr "_สีตัวอักษร:"
+
+msgid "Label bac_kground color:"
+msgstr "สี_พื้นหลังป้ายชื่อ:"
+
+msgid "Placement _direction:"
+msgstr "_ทิศทางการวาง:"
+
+msgid "Show icons only on _primary display"
+msgstr "แสดงไอคอนเฉพาะบนจอ_หลัก"
+
+msgid "Single click to _activate items"
+msgstr "คลิกครั้งเดียวเพื่อเ_ปิดรายการ"
+
+msgid "_Underline text on hover"
+msgstr "_ขีดเส้นใต้ข้อความเมื่อชี้"
+
+msgid "Show confirmation dialog before arran_ging icons"
+msgstr "ถามยืนยันก่อน_จัดเรียงไอคอน"
+
+msgid "Desktop _Icons"
+msgstr "ไ_อคอนบนพื้นโต๊ะ"
+
+msgid ""
+"File/Launcher icons are not enabled. You can enable them from the \"Desktop "
+"Icons\" tab."
+msgstr "ไม่ได้เปิดใช้ไอคอนแฟ้มและปุ่มเรียก เปิดใช้ได้จากแท็บ \"ไอคอนบนพื้นโต๊ะ\""
+
+msgid "Show \"Delete\" option in file context menu"
+msgstr "แสดงตัวเลือก \"ลบ\" ในเมนูคลิกขวาของแฟ้ม"
+
+msgid "_Arrange folders before files"
+msgstr "_จัดโฟลเดอร์ไว้ก่อนแฟ้ม"
+
+msgid "Default Icons"
+msgstr "ไอคอนปริยาย"
+
+msgid "_File/Launcher Icons"
+msgstr "ไอคอนแ_ฟ้มและปุ่มเรียก"
+
+msgid "_Keyboard Shortcuts"
+msgstr "ปุ่ม_ลัด"
+
+#, c-format
+msgid ""
+"Would you like to assign an existing desktop icon layout to monitor "
+"<b>%s</b>?"
+msgstr "ต้องการใช้ผังไอคอนพื้นโต๊ะที่มีอยู่กับจอภาพ <b>%s</b> หรือไม่?"
+
+msgid "Monitors"
+msgstr "ตัวเฝ้าฟัง"
+
+msgid "_Open All"
+msgstr "เ_ปิดทั้งหมด"
+
+msgid "Edit _Launcher"
+msgstr "แก้ไขปุ่มเ_รียก"
+
+msgid "Ope_n With"
+msgstr "เปิด_ด้วย"
+
+msgid "Ope_n With Other Application..."
+msgstr "เปิดด้วยโปรแกรม_อื่น..."
+
+msgid "Set Defa_ult Application..."
+msgstr "ตั้งโปรแกรมป_ริยาย..."
+
+#, c-format
+msgid "Failed to save dropped file to '%s'"
+msgstr "บันทึกแฟ้มที่วางไปยัง '%s' ไม่สำเร็จ"
+
+msgid "Drop Failure"
+msgstr "วางไม่สำเร็จ"
+
+msgid "A desktop file icon error occurred"
+msgstr "เกิดข้อผิดพลาดกับไอคอนแฟ้มบนพื้นโต๊ะ"
+
+#, c-format
+msgid "Unable to create new file \"%1$s\" from template file \"%2$s\": %3$s"
+msgstr "สร้างแฟ้มใหม่ \"%1$s\" จากแฟ้มแม่แบบ \"%2$s\" ไม่ได้: %3$s"
+
+#, c-format
+msgid "Unable to create new folder \"%1$s\": %2$s"
+msgstr "สร้างโฟลเดอร์ใหม่ \"%1$s\" ไม่ได้: %2$s"
+
+msgid "Could not create a new folder"
+msgstr "สร้างโฟลเดอร์ใหม่ไม่ได้"
+
+msgid "Arrange Icons"
+msgstr "จัดเรียงไอคอน"
+
+msgid ""
+"This will reorder all desktop items and place them on different screen positions.\n"
+"Are you sure?"
+msgstr ""
+"จะจัดลำดับทุกรายการบนพื้นโต๊ะใหม่และวางในตำแหน่งต่างจากเดิม\n"
+"ต้องการทำหรือไม่?"
+
+msgid "(not mounted)"
+msgstr "(ไม่ได้เมานท์)"
+
+#, c-format
+msgid ""
+"Name: %s\n"
+"Type: %s\n"
+"Mounted at: %s\n"
+"Size: %s\n"
+"Free Space: %s"
+msgstr ""
+"ชื่อ: %s\n"
+"ชนิด: %s\n"
+"เมานท์ที่: %s\n"
+"ขนาด: %s\n"
+"เนื้อที่ว่าง: %s"
+
+msgid "Removable Volume"
+msgstr "สื่อที่ถอดได้"
+
+msgid "Safely _Remove Volume"
+msgstr "ถอดสื่ออย่าง_ปลอดภัย"
+
+msgid "Stop the _Multi-Disk Drive"
+msgstr "หยุดไดรฟ์แบบ_หลายดิสก์"
+
+msgid "_Eject Volume"
+msgstr "_ดันสื่อออก"
+
+msgid "_Run Program..."
+msgstr "เ_รียกโปรแกรม..."

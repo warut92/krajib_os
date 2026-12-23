@@ -1,0 +1,12 @@
+# ไดรเวอร์ Wi-Fi จอ และเสียง กินที่มาก แต่ตัดออกแล้วเครื่องจริงจำนวนมากจะใช้ไม่ได้
+firmware-iwlwifi
+firmware-realtek
+firmware-atheros
+firmware-brcm80211
+firmware-mediatek
+firmware-amd-graphics
+firmware-intel-graphics
+firmware-intel-misc
+firmware-sof-signed
+intel-microcode
+amd64-microcode
